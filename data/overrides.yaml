@@ -47,6 +47,7 @@ patch:
     review: verified
     link_status: 已核验·在线（2026-11 联网检索核验仍在运营）
     verified_note: 冲突修正：docx '暂缓收录'说法过时，多源确认仍在运营（2016 起）。
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
   res-cases-gg:
     review: verified
     as_of: '2026-11-30'
@@ -57,6 +58,7 @@ patch:
     key_params: 覆盖实物等奖品，与 Valve 游戏内开箱分属不同服务
     verified_note: 官网可辨识品牌和商品类型，仅核对公开页面，未验证履约、奖品或资金情况。
     review_sources: [https://cases.gg/]
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
   res-csfloat-com-csfloat-market-checker:
     aliases: [CSFloat Float Checker 扩展, CSFloat 扩展]
     url: github.com/csfloat/extension
@@ -194,6 +196,41 @@ patch:
     features: 历史域名记录
     verified_note: 直接核对原域名的 HTTP 状态及 Location 响应头；没有据此推断停运日期、运营主体或资金处置。
     review_sources: [https://wtfskins.com/]
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+  res-88dog-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。上号型代开或代购需提供 Steam 账号密码与令牌，账号风险极高。
+  res-casehug-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。存在成瘾与资金损失风险，依赖第三方机器人提取饰品亦有账号风险。
+  res-clash-gg:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+  res-csgofast-gg:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。存在成瘾与资金损失风险，依赖第三方机器人提取饰品亦有账号风险。
+  res-csgoluck-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。存在成瘾与资金损失风险，依赖第三方机器人提取饰品亦有账号风险。
+  res-csgoroll-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+    tagline: 第三方开箱与对战站点
+    key_params: 该站的提款速度与用户规模未获独立核实
+    features: 站内虚拟箱
+  res-datdrop-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+  res-farmskins-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+  res-hellcase-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+  res-hypedrop-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+  res-key-drop-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。第三方充值另有账户与资金安全、平台合规风险。
+  res-skin-club:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。
+    tagline: 第三方虚拟开箱站点
+  res-skinsluck-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。存在成瘾与资金损失风险，依赖第三方机器人提取饰品亦有账号风险。
+  res-wtcsgo-com:
+    risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。上号型代开或代购需提供 Steam 账号密码与令牌，账号风险极高。
+  res-skinpay-com:
+    risk: 账户与资金安全、平台合规风险；交易还涉及接入该网关的第三方站点。
 
 remove:
   - res-github-com-laihoe-demoparser-demoparser

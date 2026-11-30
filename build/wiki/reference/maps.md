@@ -1,6 +1,8 @@
 # CS2 现役竞技地图与核心点位
 
-> 当前口径：Premier Season 5（约 2026-07 起） · 现役 Active Duty 7 图口径综合自社区与赛事整理（2026-11-30），实际匹配池随赛季轮换，请以 Valve 官方更新日志为准。（核验日期：2026-11-30）
+> 当前口径：Premier Season 5（约 2026-07 起） · 第 5 赛季 Cache 替换 Overpass 的依据为 Valve 公告。中英报点和俗称来自社区与赛事用语。（核验日期：2026-11-30）
+
+[资料 1](https://store.steampowered.com/news/app/730/view/1836506165581827)
 
 ## Mirage（荒漠迷城） { #map-mirage }
 

@@ -51,7 +51,8 @@ for p in sorted(glob.glob(os.path.join(ROOT, "content", "*", "*.md"))):
     rel_md = ""
     if fm.get("related_resources"):
         rel_md = "\n\n## 相关资源\n" + "\n".join(
-            f"- [{RES[r]['name']}](https://{re.sub('^https?://','',RES[r]['url']).split('（')[0]}) — {RES[r].get('tagline','')}"
+            (f"- {RES[r]['name']} — {RES[r].get('risk', '')}" if RES[r]["taxonomy"] == "risky" else
+             f"- [{RES[r]['name']}](https://{re.sub('^https?://','',RES[r]['url']).split('（')[0]}) — {RES[r].get('tagline','')}")
             for r in fm["related_resources"] if r in RES)
     meta_line = f"\n\n---\n*核验日期：{fm['as_of']} · 置信度：{fm['confidence']} · 易变性：{fm['volatility']}*"
     if fm.get("disclaimer"):
@@ -102,7 +103,9 @@ os.makedirs(resdir, exist_ok=True)
 bytax = {}
 for r in data["resources"]:
     bytax.setdefault(r["taxonomy"], []).append(r)
-    parts = [f"「{r['name']}」是{r.get('tagline') or r.get('use','')}。资料地址：{r['url']}。分类：{TAX.get(r['taxonomy'], r['taxonomy'])}。"]
+    risky = r["taxonomy"] == "risky"
+    address = "" if risky else f"资料地址：{r['url']}。"
+    parts = [f"「{r['name']}」是{r.get('tagline') or r.get('use','')}。{address}分类：{TAX.get(r['taxonomy'], r['taxonomy'])}。"]
     if r.get("use"): parts.append(f"主要用途：{r['use']}。")
     if r.get("key_params"): parts.append(f"关键参数：{r['key_params']}。")
     if r.get("features"): parts.append(f"特色：{r['features']}。")
@@ -110,26 +113,39 @@ for r in data["resources"]:
     if r.get("as_of"): parts.append(f"时效：{r['as_of']}。")
     if r.get("verified_note"): parts.append(f"复核记录：{r['verified_note']}")
     if r.get("review") in ("needs_review", "conflict"): parts.append("（该条目数据待复核。）")
-    add(r["id"], "resource", r["name"], "".join(parts),
-        {"taxonomy": r["taxonomy"], "review": r.get("review"), "url": r["url"],
-         "path": f"resources/{r['taxonomy']}.md#{anchor_id(r['id'])}", "review_sources": r.get("review_sources", [])})
+    meta = {"taxonomy": r["taxonomy"], "review": r.get("review"),
+            "path": f"resources/{r['taxonomy']}.md#{anchor_id(r['id'])}"}
+    if not risky:
+        meta.update(url=r["url"], review_sources=r.get("review_sources", []))
+    add(r["id"], "resource", r["name"], "".join(parts), meta)
 for tx, lst in bytax.items():
-    lines = [f"# {TAX.get(tx, tx)}\n", "| 名称 | 网址 | 定位 | 关键参数 | 风险 | 状态 |", "|---|---|---|---|---|---|"]
+    headers = ["名称", "定位", "关键参数", "风险", "状态"]
+    if tx != "risky":
+        headers.insert(1, "网址")
+    lines = [f"# {TAX.get(tx, tx)}\n", "| " + " | ".join(headers) + " |", "|" + "---|" * len(headers)]
     for r in lst:
         c = lambda s: (s or "").replace("|", "\\|").replace("\n", " ")
-        lines.append(f"| <span id='{anchor_id(r['id'])}'>{c(r['name'])}</span> | {c(r['url'])} | {c(r.get('tagline'))} | {c(r.get('key_params'))} | {c(r.get('risk'))} | {r.get('review')} |")
+        cells = [f"<span id='{anchor_id(r['id'])}'>{c(r['name'])}</span>", c(r.get('tagline')),
+                 c(r.get('key_params')), c(r.get('risk')), r.get('review')]
+        if tx != "risky":
+            cells.insert(1, c(r["url"]))
+        lines.append("| " + " | ".join(cells) + " |")
     reviewed = [r for r in lst if r.get("review_sources")]
     if reviewed:
         lines.append("\n## 复核记录\n")
         for r in reviewed:
-            sources = " · ".join(f"[来源 {i}]({url})" for i, url in enumerate(r["review_sources"], 1))
-            lines.append(f"- **{r['name']}**（{r.get('as_of', '')}）：{r.get('verified_note', '')} {sources}")
+            sources = "" if tx == "risky" else " · ".join(f"[来源 {i}]({url})" for i, url in enumerate(r["review_sources"], 1))
+            lines.append(f"- **{r['name']}**（{r.get('as_of', '')}）：{r.get('verified_note', '')} {sources}".rstrip())
     open(os.path.join(resdir, f"{tx}.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 # ---- reference data: weapons / maps / updates ----
 refdir = os.path.join(OUT, "wiki", "reference")
 os.makedirs(refdir, exist_ok=True)
 esc = lambda s: ("" if s is None else str(s)).replace("|", "\\|").replace("\n", " ")
+
+def source_links(sources):
+    return " · ".join(f"[资料 {i}]({url})" for i, url in enumerate(sources, 1))
+
 
 # 1. weapons
 wpn_path = os.path.join(ROOT, "data", "weapons.yaml")
@@ -139,6 +155,7 @@ if os.path.exists(wpn_path):
     CAT_CN = {"rifle": "步枪", "sniper": "狙击枪", "pistol": "手枪", "smg": "冲锋枪", "shotgun": "霰弹枪", "mg": "机枪"}
     w_lines = [f"# CS2 武器、投掷物与装备数据表\n", f"> {wpn_data.get('note', '')}（核验日期：{w_as_of}）\n",
                "## 武器\n", "| 武器 | 中文名 | 类别 | 阵营 | 价格 | 击杀奖励 | 基础伤害 | 穿甲率 | 射速(RPM) | 弹匣 | 特点 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    w_lines.insert(2, source_links(wpn_data["sources"]) + "\n")
     for w in wpn_data.get("weapons", []):
         cat_zh = CAT_CN.get(w["category"], w["category"])
         rpm_txt = f"{w['rpm']} RPM" if w.get("rpm") else "—"
@@ -148,7 +165,7 @@ if os.path.exists(wpn_path):
                 f"价格 ${w['price']:,}，击杀奖励 ${w['kill_reward']}，基础身体伤害 {w['damage']}，穿甲率 {w['armor_pen']}，"
                 f"{rpm_part}弹匣容量 {w['mag']} 发。特点：{w['notes']}（核验于 {w_as_of}）")
         add(w["id"], "weapon", f"{w['name']}（{w['zh_name']}）", text,
-            {"category": w["category"], "side": w["side"], "price": w["price"], "as_of": str(w_as_of)})
+            {"category": w["category"], "side": w["side"], "price": w["price"], "as_of": str(w_as_of), "sources": wpn_data["sources"]})
 
     w_lines.extend(["\n## 投掷物\n", "| 道具 | 中文名 | 阵营 | 价格 | 持续时间 | 效果与机制 |", "|---|---|---|---|---|---|"])
     for g in wpn_data.get("grenades", []):
@@ -156,7 +173,7 @@ if os.path.exists(wpn_path):
         text = (f"【投掷物数据 / {g['name']}（{g['zh_name']}）】{g['name']}（{g['zh_name']}，{g['side']} 方）："
                 f"价格 ${g['price']}，持续 {g['duration']}。效果：{g['effect']}（核验于 {w_as_of}）")
         add(g["id"], "weapon", f"{g['name']}（{g['zh_name']}）", text,
-            {"category": "grenade", "side": g["side"], "price": g["price"], "as_of": str(w_as_of)})
+            {"category": "grenade", "side": g["side"], "price": g["price"], "as_of": str(w_as_of), "sources": wpn_data["sources"]})
 
     w_lines.extend(["\n## 护甲与装备\n", "| 装备 | 中文名 | 阵营 | 价格 | 作用与机制 |", "|---|---|---|---|---|"])
     for gr in wpn_data.get("gear", []):
@@ -164,7 +181,7 @@ if os.path.exists(wpn_path):
         text = (f"【装备数据 / {gr['name']}（{gr['zh_name']}）】{gr['name']}（{gr['zh_name']}，{gr['side']} 方）："
                 f"价格 ${gr['price']}。作用：{gr['effect']}（核验于 {w_as_of}）")
         add(gr["id"], "weapon", f"{gr['name']}（{gr['zh_name']}）", text,
-            {"category": "gear", "side": gr["side"], "price": gr["price"], "as_of": str(w_as_of)})
+            {"category": "gear", "side": gr["side"], "price": gr["price"], "as_of": str(w_as_of), "sources": wpn_data["sources"]})
     open(os.path.join(refdir, "weapons.md"), "w", encoding="utf-8").write("\n".join(w_lines) + "\n")
 
 # 2. maps
@@ -174,6 +191,7 @@ if os.path.exists(map_path):
     m_as_of = map_data.get("as_of", "")
     m_lines = [f"# CS2 现役竞技地图与核心点位\n",
                f"> 当前口径：{map_data.get('active_duty_season', '')} · {map_data.get('note', '')}（核验日期：{m_as_of}）\n"]
+    m_lines.append(source_links(map_data["sources"]) + "\n")
     for mp in map_data.get("maps", []):
         m_lines.append(f"## {mp['name']}（{mp['zh_name']}） {{ #{anchor_id(mp['id'])} }}\n")
         m_lines.append(f"- 图池状态：{mp['pool']}（{mp['rotation_note']}）\n- 地图简介：{mp['summary']}\n")
@@ -187,7 +205,7 @@ if os.path.exists(map_path):
         text = (f"【地图点位 / {mp['name']}（{mp['zh_name']}）】图池：{mp['pool']}（{mp['rotation_note']}）。"
                 f"简介：{mp['summary']} 核心报点：{' '.join(c_parts)}（核验于 {m_as_of}）")
         add(mp["id"], "map", f"{mp['name']}（{mp['zh_name']}）", text,
-            {"pool": mp["pool"], "as_of": str(m_as_of)})
+            {"pool": mp["pool"], "as_of": str(m_as_of), "sources": map_data["sources"]})
     open(os.path.join(refdir, "maps.md"), "w", encoding="utf-8").write("\n".join(m_lines) + "\n")
 
 # 3. updates

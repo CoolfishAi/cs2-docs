@@ -1,0 +1,333 @@
+"""Check source contracts and verify links against a fresh build in a temporary checkout."""
+import json
+import re
+import shutil
+import subprocess
+import sys
+import warnings
+from collections import Counter
+from datetime import date
+from html.parser import HTMLParser
+from pathlib import Path, PurePosixPath
+from urllib.parse import unquote, urlsplit
+
+import markdown
+import pytest
+import yaml
+from mkdocs.config import load_config
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SCHEMAS = {
+    "facts": {"facts": "id topic statement sources as_of refresh"},
+    "maps": {"maps": "id name zh_name pool rotation_note summary callouts"},
+    "resources": {"resources": "id name url taxonomy sources as_of review category_src risk tagline "
+                               "key_params use features language link_status audience"},
+    "updates": {"milestones": "id date title category summary impact sources confidence"},
+    "weapons": {
+        "weapons": "id name zh_name category side price kill_reward damage armor_pen mag notes",
+        "grenades": "id name zh_name side price duration effect",
+        "gear": "id name zh_name side price effect",
+    },
+    "glossary": {"terms": "term en zh def scenario"},
+    "questions": {"questions": "q must truth"},
+}
+OPENING_WARNINGS = ("监管灰色地带", "未成年人不可参与", "非 Valve 官方玩法", "饰品价值与退款无官方保障", "不构成使用推荐")
+PROMOTION = re.compile(r"推荐|划算|首选|靠谱|稳赚|强推|必玩|首推|(?:立即|赶快|点击|(?<!不)建议)(?:注册|参与|充值|使用|体验)|(?:输入|使用)(?:优惠码|推广码|邀请码)")
+# Negative disclosures must remain visible even though they contain the word 推荐.
+DISCLAIMER = re.compile(r"不(?:构成(?:使用)?|作(?:使用)?|予|建议)?推荐")
+
+
+def check_mapping_tokens(node, where):
+    # A stray comma in an inline mapping silently creates another key with an
+    # implicit null value. An unquoted colon can create a mapping inside a list.
+    if isinstance(node, yaml.MappingNode):
+        keys = []
+        for key, value in node.value:
+            assert isinstance(key, yaml.ScalarNode), where
+            keys.append(key.value)
+            assert not (value.tag == "tag:yaml.org,2002:null" and value.value == ""), (
+                f"{where}:{key.start_mark.line + 1}: missing value for {key.value!r}; "
+                "quote text containing a comma in a flow mapping or write null explicitly"
+            )
+            check_mapping_tokens(value, where)
+        unique(keys, where)
+    elif isinstance(node, yaml.SequenceNode):
+        for child in node.value:
+            check_mapping_tokens(child, where)
+
+
+def parse_yaml(text, where):
+    value = yaml.safe_load(text)
+    assert isinstance(value, dict) and value, where
+    check_mapping_tokens(yaml.compose(text, Loader=yaml.SafeLoader), where)
+    return value
+
+
+def read_yaml(path):
+    return parse_yaml(path.read_text(encoding="utf-8-sig"), path)
+
+
+def required(row, fields, where):
+    assert isinstance(row, dict), where
+    for key in fields.split():
+        assert key in row and row[key] is not None, f"{where}: missing {key}"
+        value = row[key]
+        if isinstance(value, str):
+            assert value.strip(), f"{where}: blank {key}"
+        if isinstance(value, (list, dict)):
+            assert value, f"{where}: empty {key}"
+
+
+def strings(value, where, *, allow_empty=False):
+    assert isinstance(value, list) and (allow_empty or value), where
+    assert all(isinstance(word, str) and word.strip() for word in value), where
+
+
+def iso_date(value, where):
+    assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(value)), where
+    return date.fromisoformat(str(value))
+
+
+def unique(values, where):
+    duplicates = [key for key, count in Counter(values).items() if count > 1]
+    assert not duplicates, f"{where}: duplicate IDs {duplicates}"
+
+
+def test_flow_mapping_cannot_silently_truncate_a_definition():
+    broken = "terms: [{term: Demo, def: First half, second half}]"
+    assert yaml.safe_load(broken)["terms"][0]["def"] == "First half"
+    with pytest.raises(AssertionError, match="missing value for 'second half'"):
+        parse_yaml(broken, "glossary.yaml")
+    assert parse_yaml('terms: [{term: Demo, def: "First half, second half"}]', "glossary.yaml")
+
+
+@pytest.mark.parametrize(("copy", "promoted"), [
+    ("仅作记录，不构成使用推荐；不建议参与", False),
+    ("生态记录，不作推荐", False),
+    ("建议参与", True),
+    ("不构成使用推荐，但这个站点划算、靠谱", True),
+    ("首选平台，点击注册", True),
+])
+def test_risky_wording_distinguishes_cautions_from_promotions(copy, promoted):
+    assert bool(PROMOTION.search(DISCLAIMER.sub("", copy))) is promoted
+
+
+@pytest.fixture(scope="module")
+def resources():
+    return read_yaml(ROOT / "data/resources.yaml")["resources"]
+
+
+def test_resource_outputs_reproduce_from_source_documents_and_overrides(tmp_path):
+    (tmp_path / "scripts").mkdir()
+    (tmp_path / "data").mkdir()
+    shutil.copytree(ROOT / "docs/glm", tmp_path / "docs/glm")
+    shutil.copyfile(ROOT / "scripts/merge_resources.py", tmp_path / "scripts/merge_resources.py")
+    shutil.copyfile(ROOT / "data/overrides.yaml", tmp_path / "data/overrides.yaml")
+    result = subprocess.run([sys.executable, "scripts/merge_resources.py"], cwd=tmp_path,
+                            capture_output=True, text=True, encoding="utf-8")
+    assert result.returncode == 0, result.stderr
+    assert not re.search(r"^WARN\b", result.stdout, re.M), result.stdout
+    for name in ("resources.yaml", "resources.csv", "conflicts.md"):
+        expected = (tmp_path / "data" / name).read_text(encoding="utf-8")
+        committed = (ROOT / "data" / name).read_text(encoding="utf-8")
+        assert committed == expected, f"data/{name} differs from scripts/merge_resources.py output"
+
+
+def test_structured_sources_have_required_records_and_fields():
+    inputs = [*sorted((ROOT / "data").rglob("*.yaml")), ROOT / "content/glossary.yaml"]
+    assert {p.stem for p in inputs} == set(SCHEMAS) | {"overrides"}, "Add a schema for each source dataset"
+    for path in inputs:
+        doc = read_yaml(path)
+        if path.stem == "overrides":
+            assert isinstance(doc["patch"], dict)
+            assert all(isinstance(k, str) and isinstance(v, dict) and v for k, v in doc["patch"].items())
+            strings(doc["remove"], path, allow_empty=True)
+            assert isinstance(doc["add"], list), path
+            for row in doc["add"]:
+                required(row, SCHEMAS["resources"]["resources"], path)
+            continue
+        if path.stem in ("maps", "weapons", "updates"):
+            required(doc, "as_of note", path)
+            iso_date(doc["as_of"], path)
+        if path.stem in ("maps", "weapons"):
+            strings(doc.get("sources") or doc.get("review_sources"), path)
+        if path.stem == "maps":
+            required(doc, "active_duty_season", path)
+        if path.stem == "resources":
+            assert isinstance(doc["taxonomy"], dict) and doc["taxonomy"], path
+        for collection, fields in SCHEMAS[path.stem].items():
+            rows = doc[collection]
+            assert isinstance(rows, list) and rows, f"{path}:{collection}"
+            id_field = {"questions": "q", "terms": "term"}.get(collection, "id")
+            for i, row in enumerate(rows, 1):
+                where = f"{path.name}:{collection}[{i}]"
+                required(row, fields, where)
+                for key in fields.split():
+                    if key not in {"sources", "category_src", "must", "callouts"}:
+                        assert not isinstance(row[key], (list, dict)), f"{where}.{key}: expected scalar"
+                for key in ("sources", "review_sources", "category_src", "must"):
+                    if key in row:
+                        strings(row[key], f"{where}.{key}")
+                if collection == "resources":
+                    assert row["taxonomy"] in doc["taxonomy"], where
+                    assert row["review"] in {"verified", "ok", "needs_review", "conflict"}, where
+                    for key in ("aliases", "tags"):
+                        strings(row.get(key), f"{where}.{key}", allow_empty=True)
+                if collection == "facts":
+                    iso_date(row["as_of"], where)
+                if collection == "maps":
+                    assert isinstance(row["callouts"], list), where
+                    for callout in row["callouts"]:
+                        required(callout, "zh en desc", where)
+                if collection == "weapons":
+                    assert "rpm" in row, where  # null is valid for a manually cycled weapon.
+            unique((r[id_field] for r in rows), f"{path}:{collection}")
+
+
+def test_article_metadata_and_resource_references(resources):
+    ids = []
+    known = {r["id"] for r in resources}
+    for path in sorted((ROOT / "content").rglob("*.md")):
+        match = re.match(r"\A---\n(.+?)\n---\n(.+)\Z", path.read_text(encoding="utf-8-sig"), re.S)
+        assert match, f"{path}: incomplete frontmatter or missing content"
+        fm = parse_yaml(match[1], path)
+        required(fm, "id title scenario tags as_of confidence volatility sources", path)
+        ids.append(fm["id"])
+        assert fm["scenario"] == path.relative_to(ROOT / "content").parts[0], path
+        assert fm["confidence"] in {"official", "high", "medium", "low"}, path
+        assert fm["volatility"] in {"high", "medium", "low"}, path
+        strings(fm["tags"], path)
+        strings(fm["sources"], path)
+        strings(fm.get("related_resources"), path, allow_empty=True)
+        references = set(fm["related_resources"]) | {s for s in fm["sources"] if s.startswith("res-")}
+        assert references <= known, f"{path}: unknown resources {references - known}"
+        as_of = iso_date(fm["as_of"], path)
+        if fm["volatility"] == "high" and (date.today() - as_of).days > 90:
+            warnings.warn(f"{path.name}: high-volatility article last reviewed {as_of}", stacklevel=1)
+    assert ids, "No Markdown articles found"
+    unique(ids, "article frontmatter")
+
+
+def test_risky_resources_have_neutral_copy_and_warnings(resources):
+    for row in resources:
+        categories = " ".join(row["category_src"])
+        if any(group in categories for group in ("开箱类", "充值类")):
+            assert row["taxonomy"] == "risky", row["id"]
+        if row["taxonomy"] != "risky":
+            continue
+        copy = "\n".join(str(value) for key, value in row.items() if isinstance(value, str))
+        promotion = PROMOTION.search(DISCLAIMER.sub("", copy))
+        assert not promotion, f"{row['id']}: promotional wording {promotion[0]}"
+        risk = row["risk"]
+        assert "风险" in risk or "无官方保障" in risk, row["id"]
+        if "开箱类" in categories:
+            for notice in OPENING_WARNINGS:
+                assert notice in risk, f"{row['id']}: missing {notice}"
+            profile = " ".join(row.get(k, "") for k in ("name", "tagline", "use", "features"))
+            if re.search(r"上号|自开号|代购|代开", profile):
+                for notice in ("账号密码", "令牌", "账号风险极高"):
+                    assert notice in risk, f"{row['id']}: missing {notice}"
+        if "充值类" in categories:
+            assert "资金" in risk and "合规风险" in risk, row["id"]
+        if "商人工具" in categories:
+            assert "用户协议" in risk and "账号风险" in risk, row["id"]
+
+
+class Page(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.ids = Counter()
+        self.hrefs = []
+        self.rows = {}
+        self.row_text = None
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "tr":
+            self.row_text = []
+        if attrs.get("id"):
+            self.ids[attrs["id"]] += 1
+            if self.row_text is not None:
+                self.rows[attrs["id"]] = self.row_text
+        if tag == "a" and attrs.get("href"):
+            self.hrefs.append(attrs["href"])
+
+    def handle_data(self, data):
+        if self.row_text is not None:
+            self.row_text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "tr":
+            self.row_text = None
+
+
+@pytest.fixture(scope="module")
+def fresh_build(tmp_path_factory):
+    project = tmp_path_factory.mktemp("kb-integrity")
+    for directory in ("content", "data", "scripts", "wiki"):
+        shutil.copytree(ROOT / directory, project / directory, ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copyfile(ROOT / "mkdocs.yml", project / "mkdocs.yml")
+    subprocess.run([sys.executable, "scripts/build.py"], cwd=project, check=True)
+    build = project / "build"
+    assert "⚠" not in (build / "build_report.md").read_text(encoding="utf-8")
+    corpus = [json.loads(line) for line in (build / "corpus.jsonl").read_text(encoding="utf-8").splitlines()]
+    assert corpus, "empty generated corpus"
+    # Use MkDocs' configured Markdown renderer, including implicit heading IDs.
+    # Plugins and post-build hooks run separately in the strict site build.
+    config = load_config(config_file=str(project / "mkdocs.yml"), plugins=[], hooks=[])
+    wiki = build / "wiki"
+    pages = {}
+    for path in wiki.rglob("*.md"):
+        html = markdown.markdown(path.read_text(encoding="utf-8"), extensions=config.markdown_extensions,
+                                 extension_configs=config.mdx_configs)
+        pages[path.relative_to(wiki).as_posix()] = Page(html)
+    return corpus, pages
+
+
+def test_fresh_corpus_links_resolve_to_pages_and_rendered_anchors(fresh_build):
+    corpus, pages = fresh_build
+    unique((row["id"] for row in corpus), "corpus")
+    for row in corpus:
+        required(row, "id type title text meta", "corpus")
+        path = row["meta"]["path"]
+        url = urlsplit(path)
+        assert not (url.scheme or url.netloc or url.query or "\\" in path), (row["id"], path)
+        page = unquote(url.path)
+        assert ".." not in PurePosixPath(page).parts and page in pages, (row["id"], path)
+        if url.fragment:
+            assert pages[page].ids[unquote(url.fragment)] == 1, (row["id"], path)
+        else:
+            assert row["type"] == "article" and row["id"].endswith("#0"), (row["id"], path)
+
+
+def site_target(url):
+    parts = urlsplit(url if "://" in url or url.startswith("//") else "//" + url)
+    return (parts.hostname or "").lower().removeprefix("www."), unquote(parts.path).lower().rstrip("/")
+
+
+def test_published_risky_entries_keep_warnings_without_outbound_links(fresh_build, resources):
+    corpus, pages = fresh_build
+    risky = [r for r in resources if r["taxonomy"] == "risky"]
+    targets = {site_target(r["url"]) for r in risky}
+    documents = {r["id"]: r for r in corpus}
+    for row in risky:
+        chunk = documents[row["id"]]
+        link = urlsplit(chunk["meta"]["path"])
+        published_row = "".join(pages[link.path].rows[unquote(link.fragment)])
+        for copy in (chunk["text"], published_row):
+            assert row["risk"] in copy, row["id"]
+            assert not PROMOTION.search(DISCLAIMER.sub("", copy)), row["id"]
+        assert not chunk["meta"].get("url"), row["id"]
+    outbound = [(path, href) for path, page in pages.items() for href in page.hrefs
+                if urlsplit(href).netloc]
+    for chunk in corpus:
+        serialized = json.dumps([chunk["meta"], chunk["text"]], ensure_ascii=False)
+        outbound.extend((chunk["id"], href) for href in re.findall(r'https?://[^\s"<>，。、；）)]+', serialized))
+    for origin, url in outbound:
+        host, route = site_target(url)
+        for banned_host, banned_route in targets:
+            if host == banned_host or host.endswith("." + banned_host):
+                assert banned_route and not (route == banned_route or route.startswith(banned_route + "/")), (origin, url)

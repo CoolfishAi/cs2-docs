@@ -1,6 +1,6 @@
 # 术语表：每条自包含，可单独入 RAG。
 terms:
-  - {term: MR12, en: "Max Rounds 12", zh: 12回合制, def: 每半场 12 回合，先赢 13 回合获胜；12:12 进入加时。, scenario: newbie}
+  - {term: MR12, en: "Max Rounds 12", zh: 12回合制, def: 常规时间每半场最多 12 回合，先赢 13 回合获胜。12 比 12 时普通竞技匹配平局，Premier 加赛一次。, scenario: newbie}
   - {term: 手枪局, en: Pistol round, zh: 手枪局, def: 每半场第一回合（第 1、13 回合），每人起手 800 美元，主要买手枪和少量道具。, scenario: newbie}
   - {term: Eco, en: Eco round, zh: 存钱局, def: 本回合少买或不买装备，为下一回合攒钱。, scenario: newbie}
   - {term: Force buy, en: Force buy, zh: 强起, def: 资金不足以全起时仍购买装备拼一局。, scenario: newbie}

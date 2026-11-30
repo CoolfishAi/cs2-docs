@@ -1,6 +1,8 @@
 as_of: "2026-11-30"
 active_duty_season: "Premier Season 5（约 2026-07 起）"
-note: "现役 Active Duty 7 图口径综合自社区与赛事整理（2026-11-30），实际匹配池随赛季轮换，请以 Valve 官方更新日志为准。"
+sources:
+  - https://store.steampowered.com/news/app/730/view/1836506165581827
+note: "第 5 赛季 Cache 替换 Overpass 的依据为 Valve 公告。中英报点和俗称来自社区与赛事用语。"
 
 maps:
   - id: map-mirage

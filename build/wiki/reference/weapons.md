@@ -2,6 +2,8 @@
 
 > 数值综合多方社区资料与 2025–2026 更新摘要（2026-11-30 核验）；2026-03-18 曾重做弹匣换弹机制（丢弃余弹）并调整备弹上限，具体备弹以游戏内实际为准。（核验日期：2026-11-30）
 
+[资料 1](https://cs2.gs/weapons/) · [资料 2](https://steamcommunity.com/games/CSGO/announcements/detail/4177730135016140041) · [资料 3](https://docs.pureskill.gg/datascience/adx/cs2/csds/enums/)
+
 ## 武器
 
 | 武器 | 中文名 | 类别 | 阵营 | 价格 | 击杀奖励 | 基础伤害 | 穿甲率 | 射速(RPM) | 弹匣 | 特点 |
@@ -48,8 +50,8 @@
 | <span id='util-smoke'>Smoke Grenade</span> | 烟雾弹 | 通用 | $300 | 约 18 秒 | 生成动态 3D 体积烟雾遮蔽视线，可熄灭燃烧弹/燃烧瓶；被高爆手雷炸击或枪械射击时会短暂破开视野缝隙。 |
 | <span id='util-flash'>Flashbang</span> | 闪光弹 | 通用 | $200 | 满闪约 2–3 秒 | 致盲并致聋直视爆点的玩家（最多可携带 2 颗），攻防推进与反清核心道具。 |
 | <span id='util-he'>HE Grenade</span> | 高爆手雷 | 通用 | $300 | 瞬爆 | 中心最高对无甲目标造成约 98 伤害、对有甲目标造成约 57 伤害；可短暂炸散体积烟雾创造击杀窗口。 |
-| <span id='util-molotov'>Molotov</span> | 燃烧瓶 | T | $400 | 约 7 秒 | 约 40 伤害/秒；展开略慢但持续更久、覆盖面积较大，用于逼退架点 CT 或拖延拆包。 |
-| <span id='util-incendiary'>Incendiary Grenade</span> | 燃烧弹 | CT | $500 | 约 5.5 秒 | 约 40 伤害/秒；落地瞬燃且视觉干扰强，但覆盖面积略小、持续短于 T 方燃烧瓶。 |
+| <span id='util-molotov'>Molotov</span> | 燃烧瓶 | T | $400 | 约 7 秒 | 游戏内火焰覆盖范围大于 CT 方燃烧弹，持续更久。烟雾弹可将火焰提前熄灭。 |
+| <span id='util-incendiary'>Incendiary Grenade</span> | 燃烧弹 | CT | $500 | 约 5.5 秒 | 游戏内火焰覆盖范围小于 T 方燃烧瓶，持续较短。烟雾弹可将火焰提前熄灭。 |
 | <span id='util-decoy'>Decoy Grenade</span> | 诱饵弹 | 通用 | $50 | 约 18 秒 | 模拟持有的主武器枪声并在敌方雷达显示红点，结束时轻微自爆，可用于伪装动静或防被闪（假闪）。 |
 
 ## 护甲与装备

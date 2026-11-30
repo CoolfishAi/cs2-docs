@@ -14,21 +14,26 @@ related_resources: [res-counter-strike-net, res-steamdb-info, res-prosettings-ne
 
 > 本页数值来自多个社区整理（联网检索，2026-11-30），**以 Valve 更新日志为准**。数值被改动时请更新本页并刷新 `as_of`。
 
-## 赛制：MR12
-- 竞技比赛常见赛制为 **MR12**：每半场 12 回合，先赢 **13** 回合的一方获胜。
-- 打到 12:12 进入加时赛；加时为 MR6，每队起手资金通常较高（社区口径 10000）。
+## 竞技模式多少分赢
+
+CS2 的 5v5 竞技赛制是 **MR12**。每赢一个回合得 1 分，上半场打满 12 回合后换边。常规时间先拿到 **13 分**就赢，例如比分到 13 比 9 时比赛结束。
+
+打到 12 比 12 时，普通竞技匹配以平局结束。Premier（优先模式）则加赛一次，每半场最多 3 回合，先到 16 分获胜，打成 15 比 15 则平局。[竞技模式配置](https://github.com/SteamTracking/GameTracking-CS2/blob/master/game/csgo/cfg/gamemode_competitive.cfg) · [Premier 加时配置](https://github.com/SteamTracking/GameTracking-CS2/blob/master/game/csgo/cfg/gamemode_competitive_tmm.cfg)
 
 ## 起手资金
 - 每半场第一回合（第 1 回合、第 13 回合）为**手枪局**，每人起手 **800** 美元。
 
-## 回合收入（每人）
+## 炸弹爆炸或拆除的回合奖励
+
+在 CS2 竞技爆破模式中，炸弹爆炸获胜时，**T 方每人拿到 3500 美元**游戏资金。CT 拆除炸弹获胜时，CT 方每人同样获得 3500。成功安包和拆包还各有 300 美元个人操作奖励。若下包后被拆，T 方每人在败方收入之外再得 600 美元。[游戏内竞技经济配置](https://github.com/SteamTracking/GameTracking-CS2/blob/master/game/csgo/cfg/gamemode_competitive.cfg)
+
+## 其他回合收入与连败补偿
+
 | 情形 | 收入 |
 |---|---|
 | 歼灭对方 / 时间耗尽获胜 | 3250 |
-| 炸弹爆炸或拆除获胜 | 3500 |
 | 手枪局失败 | 1900 |
 | 常规失败（连败阶梯） | 1400 起，每多连败一局 +500，上限 3400 |
-| T 下包后仍失败 | 全队额外 +800；下包者个人 +300 |
 
 ### 连败阶梯
 - 第 1 次连败：1400；第 2 次：1900；第 3 次：2400；第 4 次：2900；第 5 次及以后：3400。

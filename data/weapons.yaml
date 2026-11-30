@@ -1,4 +1,8 @@
 as_of: "2026-11-30"
+sources:
+  - https://cs2.gs/weapons/
+  - https://steamcommunity.com/games/CSGO/announcements/detail/4177730135016140041
+  - https://docs.pureskill.gg/datascience/adx/cs2/csds/enums/
 note: "数值综合多方社区资料与 2025–2026 更新摘要（2026-11-30 核验）；2026-03-18 曾重做弹匣换弹机制（丢弃余弹）并调整备弹上限，具体备弹以游戏内实际为准。"
 
 weapons:
@@ -479,7 +483,7 @@ grenades:
     side: T
     price: 400
     duration: "约 7 秒"
-    effect: "约 40 伤害/秒；展开略慢但持续更久、覆盖面积较大，用于逼退架点 CT 或拖延拆包。"
+    effect: "游戏内火焰覆盖范围大于 CT 方燃烧弹，持续更久。烟雾弹可将火焰提前熄灭。"
 
   - id: util-incendiary
     name: Incendiary Grenade
@@ -487,7 +491,7 @@ grenades:
     side: CT
     price: 500
     duration: "约 5.5 秒"
-    effect: "约 40 伤害/秒；落地瞬燃且视觉干扰强，但覆盖面积略小、持续短于 T 方燃烧瓶。"
+    effect: "游戏内火焰覆盖范围小于 T 方燃烧瓶，持续较短。烟雾弹可将火焰提前熄灭。"
 
   - id: util-decoy
     name: Decoy Grenade

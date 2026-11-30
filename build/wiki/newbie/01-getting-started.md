@@ -16,12 +16,15 @@
    - **官方匹配 / Premier**：游戏内直接排队，使用 Valve 官方服务器。
    - **完美世界竞技平台**（`pvp.wanmei.com`）：国服官方对战平台，128 tick、PAC 反作弊；平台目前已全免费运营（原付费会员已关闭）。
    - **第三方平台**：5E（`5eplay.com`）、B5（`b5csgo.plus`），都需绑定 Steam 账号。
-   - **FACEIT**：海外最大第三方平台，国内访问有延迟与注册门槛，适合进阶。
 3. **先熟悉再排位**：建议先用创意工坊练习图热身（见下）。
 
-> 选择建议：新手和休闲玩家先从官方匹配或完美平台起步；想要更强竞技环境再考虑 5E / B5；有海外交流需求再考虑 FACEIT。所有平台都要绑定 Steam，请先阅读 [Steam 规则与账号安全](../trading/02-steam-rules-and-account-safety.md)。
+> 新手和休闲玩家可先从官方匹配或完美平台起步。使用第三方平台前，请先阅读 [Steam 规则与账号安全](../trading/02-steam-rules-and-account-safety.md)。
 
-## 主要模式（概览） { #section-4 }
+## FACEIT 适合哪些玩家 { #section-4 }
+
+FACEIT 适合已熟悉 CS2 基本规则、想按 Elo 水平与实力相近的对手打排位的进阶玩家。若经常与海外队友组排，可以按常用地区选择服务器，并留意自己和队友的延迟。FACEIT 的 CS2 技能等级分为 1 至 10 级；绑定游戏要求 Steam 账号已有 Prime 状态，且 CS2 个人资料等级高于 10 级。[FACEIT 技能等级](https://support.faceit.com/hc/en-us/articles/10525200579740-FACEIT-CS2-Elo-and-skill-levels) · [游戏注册条件](https://support.faceit.com/hc/en-us/articles/9935301488540-Initial-CS2-game-registration)
+
+## 主要模式（概览） { #section-5 }
 | 模式 | 说明 |
 |---|---|
 | Premier（优先模式） | 使用 CS Rating 分数制，见 [段位与地图](03-rank-and-maps.md) |
@@ -31,7 +34,7 @@
 
 > 具体模式列表与改动会随更新变化，请以 [官方更新日志](https://blog.counter-strike.net) 为准。
 
-## 练习资源（创意工坊） { #section-5 }
+## 练习资源（创意工坊） { #section-6 }
 | 想练什么 | 推荐地图 / 工具 |
 |---|---|
 | 综合练枪、打靶 | aim_botz |
@@ -41,7 +44,7 @@
 
 注意：创意工坊曾出现恶意内容事件，只订阅知名作者的原版作品，警惕仿冒页面。
 
-## 常见问题 { #section-6 }
+## 常见问题 { #section-7 }
 **Q：CS2 要钱吗？** 游戏本体免费，皮肤和饰品是可选的虚拟物品。
 **Q：国服和国际服是一个游戏吗？** 都是 CS2，国服通过完美世界渠道与服务；具体账号与数据以官方说明为准。
 **Q：可以不碰饰品吗？** 可以，饰品不影响枪械数值，只改变外观。
