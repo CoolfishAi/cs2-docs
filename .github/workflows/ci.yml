@@ -1,0 +1,73 @@
+name: CS2 KB integrity and retrieval
+
+on:
+  push:
+  pull_request:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+      publish:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cs2-kb-ci-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.revision || github.sha }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements-wiki.txt
+            requirements-embedding.txt
+      - run: python -m pip install -r requirements-wiki.txt pytest python-docx==1.2.0 openpyxl==3.1.5
+      - run: python scripts/build.py
+      - run: python -m pytest
+      - run: python -m mkdocs build --strict
+      - name: Check TF-IDF retrieval and question coverage
+        shell: bash
+        run: |
+          python scripts/eval_retrieval.py 3 --backend tfidf --report "$RUNNER_TEMP/tfidf.json"
+          python - "$RUNNER_TEMP/tfidf.json" <<'PY'
+          import json
+          import sys
+          with open(sys.argv[1], encoding="utf-8") as file:
+              report = json.load(file)
+          total = report["question_count"]
+          covered = report["coverable"]
+          hits = report["metrics"]["tfidf"]["hit_at_k"]
+          if not total or covered != total or hits * 70 < total * 64:
+              sys.exit(f"TF-IDF regression: coverable={covered}/{total}, Hit@3={hits}/{total}; required 100% and ≥64/70.")
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.publish)
+        with:
+          path: site
+
+  deploy:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.publish)
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the verified site
+        id: deployment
+        uses: actions/deploy-pages@v4

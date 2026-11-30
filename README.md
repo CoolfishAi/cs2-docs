@@ -1,6 +1,6 @@
 # CS2 中文知识库
 
-MkDocs 从 `build/wiki/` 生成静态站。页首支持中文关键词搜索，[语义检索](wiki/semantic.md)使用中文 BGE 模型，返回原文片段并链接到具体小节或表格行。两种检索都在浏览器内运行。
+MkDocs 从 `build/wiki/` 生成静态站。页首支持中文关键词搜索，[语义检索](wiki/semantic.md)结合中文 BGE 向量和字符 bigram TF-IDF，返回原文片段并链接到具体小节或表格行。两种检索都在浏览器内运行。
 
 ## 本地预览
 
@@ -20,7 +20,7 @@ py -3.12 -m venv .venv
 
 | 来源 | 用途 |
 | --- | --- |
-| `docs/glm/` | 两份 Word 文档和一份 Excel 原件。结构化资源来自《条目集》和《扩充清单》，《全景梳理》提供历史背景 |
+| [历史输入快照](docs/glm/README.md) | 两份 Word 文档和一份 Excel 原件。结构化资源来自《条目集》和《扩充清单》，《全景梳理》提供历史背景 |
 | `data/resources.yaml`、`data/resources.csv` | 126 条去重资源，保留来源及有差异的历史字段 |
 | `data/overrides.yaml` | 经复核的修正，含资料出处、核查日期、结论及未决原因 |
 | `data/conflicts.md`、`data/link_report.csv` | 历史措辞差异、链接的 HTTP 检测结果 |
@@ -44,22 +44,43 @@ python scripts/build.py
 
 `python scripts/update_vrs.py` 从 Valve 官方仓库获取最新榜单，四榜使用同一提交和发布日期。重新运行 `scripts/build.py` 后，排名会同步进入 Wiki 和检索语料。完整榜单从排名页各赛区的来源链接访问。[Valve 官方仓库](https://github.com/ValveSoftware/counter-strike_regional_standings)
 
-[同步工作流](.github/workflows/update-vrs.yml)支持手动触发，也会在默认分支每日北京时间 12:23 检查。榜单有变更时提交快照、生成的 Wiki 和语料，并在 `main` 调用发布流程。启用托管时，默认分支使用 `main`，允许同步作业写入该分支，并将仓库 **Settings → Pages → Source** 设为 **GitHub Actions**。[Pages 工作流](.github/workflows/pages.yml)支持推送至 `main` 或手动触发，构建并发布 `site/`。
+[同步工作流](.github/workflows/update-vrs.yml)支持手动触发，也会在默认分支每日北京时间 12:23 检查。榜单有变更时提交快照、生成的 Wiki 和语料，并在 `main` 调用发布流程。启用托管时，默认分支使用 `main`，允许同步作业写入该分支，并将仓库 **Settings → Pages → Source** 设为 **GitHub Actions**。[CI 工作流](.github/workflows/ci.yml)在 push 和 PR 时检查数据、资源引用、风险提示、Wiki 锚点、严格构建和 TF-IDF 回归；推送到 `main` 时，验证成功后部署本次受测的 `site/`。[Pages 工作流](.github/workflows/pages.yml)也支持手动发布及 VRS 同步后的同一套验收。若需阻止合并失败的 PR，在仓库规则中将 CI 的 `verify` 设为必需状态检查。
 
-## 向量检索与 70 题评测
+## 混合检索与 70 题评测
 
 ```shell
 python scripts/search.py "队伍连输几局还能领多少钱？" -k 3
-python scripts/eval_retrieval.py 3
+python scripts/eval_retrieval.py 3 --backend all
 ```
 
-检索使用固定版本的 BGE-small-zh-v1.5 量化 ONNX 权重，问题和片段使用同一分词器，按归一化 512 维向量的余弦相似度排序。语料变动会触发重建。命令行和网页共用索引。[模型说明](https://huggingface.co/BAAI/bge-small-zh-v1.5)
+命令行和浏览器默认使用倒数排名融合（RRF）。BGE 分支按 512 维归一化向量的余弦相似度排序；TF-IDF 分支按相邻字符匹配。两路等权，每路第 r 名贡献 `1/(10+r)`，无关键词匹配时沿用语义排序。命令行可用 `--backend bge` 或 `--backend tfidf` 单独检索。[模型说明](https://huggingface.co/BAAI/bge-small-zh-v1.5)
 
-[70 道题](data/eval/questions.yaml)沿用原有关键词判据。若同一片段包含某题全部必需关键词，该题视为可覆盖；若这样的片段进入前三条，该题计入 Hit@3。2026-11-30 的 461 段语料覆盖 70/70 题。
+[70 道题](data/eval/questions.yaml)沿用 Sprint 1 前的关键词判据。只要同一段包含题目全部必需关键词便可命中。2026-11-30，464 段语料覆盖了所有 70 题。
 
 | 检索器 | Hit@1 | Hit@3 | MRR@3 |
 | --- | ---: | ---: | ---: |
-| 中文 BGE | 56/70 | 66/70（94.3%） | 0.8667 |
-| 字符 bigram TF-IDF 基线 | 49/70 | 64/70（91.4%） | 0.8000 |
+| BGE + TF-IDF（RRF） | 56/70 | 70/70（100%） | 0.8929 |
+| 中文 BGE | 58/70 | 69/70（98.6%） | 0.9024 |
+| 字符 bigram TF-IDF | 51/70 | 66/70（94.3%） | 0.8286 |
 
-[逐题报告](build/retrieval_eval.json)记录两个检索器的前三条结果、首个命中位置、模型版本及语料哈希。BGE 仍有四道未命中，分别涉及竞技胜分、炸弹爆炸获胜奖励、FACEIT 适用人群，以及 CT 和 T 的燃烧道具差异。该指标衡量检索原文中关键词的覆盖情况。
+原有 461 段语料上，BGE 的 Hit@3 为 66/70，单独加 RRF 后为 67/70。补全竞技回合胜分、爆炸获胜奖励、FACEIT 人群和双方燃烧道具对比小节后，这四题在混合检索中分别于第 1、1、2、2 条命中。混合检索多覆盖一道前三条结果，纯 BGE 的首条命中多两题。浏览器端和 CLI 均实测混合 Hit@3 为 70/70。[逐题报告](build/retrieval_eval.json)
+
+本地验收先在已安装 Wiki 依赖的 Python 3.12 虚拟环境中安装 `pytest python-docx openpyxl`，然后依次执行：
+
+```shell
+python scripts/build.py
+python -m mkdocs build --strict
+python scripts/eval_retrieval.py 3 --backend both
+python scripts/eval_retrieval.py 3 --backend all
+python -m pytest
+```
+
+## 开发清单与协作规范
+
+- [后续开发清单与提示词手册](docs/DEVELOPMENT_CHECKLIST.md)：4 个阶段共 15 项后续任务（含 P0/P1/P2 优先级、Sprint 排期与可直接复用的 AI 提示词）。
+- [项目协作规则](AGENTS.md)：单一数据源、环境命令、合规红线与验证要求。
+- 工作区 Skills（`.agents/skills/`）：
+  - `cs2-kb-article`：场景文章、术语表与时效事实编写规范。
+  - `cs2-kb-resource-review`：资源核验、`overrides.yaml` 维护与高风险红线。
+  - `cs2-kb-data-sync`：结构化主数据与外部同步脚本规范。
+  - `cs2-kb-eval-and-release`：评测集扩充、回归对比与发布前四步验收。

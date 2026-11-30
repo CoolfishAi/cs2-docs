@@ -1,48 +1,22 @@
 name: Publish CS2 Wiki
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
   workflow_call:
-
-concurrency:
-  group: cs2-wiki-pages
-  cancel-in-progress: false
+    inputs:
+      revision:
+        description: Commit containing the updated VRS snapshot
+        type: string
+        required: true
 
 jobs:
-  build:
+  release:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
     permissions:
       contents: read
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          ref: main
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: |
-            requirements-wiki.txt
-            requirements-embedding.txt
-      - run: python -m pip install -r requirements-wiki.txt
-      - run: python scripts/build.py
-      - run: python -m mkdocs build --strict
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
       pages: write
       id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+    uses: ./.github/workflows/ci.yml
+    with:
+      revision: ${{ inputs.revision || github.sha }}
+      publish: true
