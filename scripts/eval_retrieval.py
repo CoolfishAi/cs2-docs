@@ -1,50 +1,24 @@
-"""Evaluate BGE against the original character-bigram TF-IDF baseline."""
+"""Evaluate hybrid RRF, BGE and the original character-bigram TF-IDF baseline."""
 import argparse
-from collections import Counter
 from functools import lru_cache
-import math
 from pathlib import Path
 import sys
 
 import yaml
 
-from retrieval import (Encoder, MODEL, REVISION, ROOT, load_corpus, load_or_build_index,
-                       semantic_ranking, sha256, write_json)
+from retrieval import (Encoder, FUSION, MODEL, REVISION, ROOT, Tfidf, hybrid_ranking,
+                       load_corpus, load_or_build_index, semantic_ranking, sha256, write_json)
 
 QUESTIONS = ROOT / "data" / "eval" / "questions.yaml"
 REPORT = ROOT / "build" / "retrieval_eval.json"
 
 
-def grams(text):
-    compact = "".join(text.lower().split())
-    return Counter(compact[i:i + 2] for i in range(len(compact) - 1))
-
-
-class Tfidf:
-    def __init__(self, documents):
-        counts = [grams(d["title"] + d["text"]) for d in documents]
-        frequencies = Counter(g for document in counts for g in document)
-        self.idf = {g: math.log((len(counts) + 1) / (n + 1)) + 1 for g, n in frequencies.items()}
-        self.vectors = [self.vector(c) for c in counts]
-
-    def vector(self, counts):
-        weights = {g: (1 + math.log(n)) * self.idf.get(g, 1) for g, n in counts.items()}
-        length = math.sqrt(sum(w * w for w in weights.values())) or 1
-        return {g: w / length for g, w in weights.items()}
-
-    def rank(self, query):
-        qvec = self.vector(grams(query))
-        # The original baseline favored the later row for exact score ties.
-        scores = [(sum(w * doc.get(g, 0) for g, w in qvec.items()), i)
-                  for i, doc in enumerate(self.vectors)]
-        return [i for score, i in sorted(scores, reverse=True)]
-
-
 def main():
     parser = argparse.ArgumentParser(description="按同一语料、题集与关键词规则评测检索器")
     parser.add_argument("k", nargs="?", default=3, type=int)
-    parser.add_argument("--backend", choices=["both", "bge", "tfidf"], default="both")
-    parser.add_argument("--report", type=Path, help="详细 JSON 输出路径（两个检索器一起评测时默认输出到 build/）")
+    parser.add_argument("--backend", choices=["all", "both", "bge", "tfidf", "hybrid"], default="all",
+                        help="all 评测三路；both 保留历史 BGE / TF-IDF 双路评测")
+    parser.add_argument("--report", type=Path, help="详细 JSON 输出路径（all / both 默认输出到 build/）")
     args = parser.parse_args()
     if args.k < 1:
         parser.error("k 必须大于零")
@@ -53,13 +27,14 @@ def main():
     questions = yaml.safe_load(question_text)["questions"]
     if not questions:
         parser.error("评测题集为空")
-    rankers = {}
-    if args.backend in ("both", "tfidf"):
-        rankers["tfidf"] = Tfidf(documents).rank
-    if args.backend in ("both", "bge"):
+    backends = {"all": ("tfidf", "bge", "hybrid"), "both": ("tfidf", "bge")}.get(args.backend, (args.backend,))
+    needs_lexical = args.backend != "bge"
+    needs_vectors = args.backend != "tfidf"
+    if needs_lexical:
+        tfidf = Tfidf(documents)
+    if needs_vectors:
         get_encoder = lru_cache(maxsize=1)(Encoder)
         vectors = load_or_build_index(documents, corpus_hash, get_encoder)
-        rankers["bge"] = lambda q: [i for i, score in semantic_ranking(q, get_encoder(), vectors)]
 
     rows = []
     contents = [doc["text"].lower() for doc in documents]
@@ -67,8 +42,15 @@ def main():
         keywords = [str(k).lower() for k in question["must"]]
         relevant = {i for i, text in enumerate(contents) if all(k in text for k in keywords)}
         row = {"q": question["q"], "must": keywords, "coverable": bool(relevant)}
-        for backend, rank in rankers.items():
-            top = rank(question["q"])[:args.k]
+        rankings = {}
+        if needs_lexical:
+            rankings["tfidf"] = tfidf.rank(question["q"])
+        if needs_vectors:
+            rankings["bge"] = semantic_ranking(question["q"], get_encoder(), vectors)
+        if "hybrid" in backends:
+            rankings["hybrid"] = hybrid_ranking(rankings["bge"], rankings["tfidf"])
+        for backend in backends:
+            top = [i for i, score in rankings[backend][:args.k]]
             first_hit = next((n for n, i in enumerate(top, 1) if i in relevant), None)
             row[backend] = {"first_hit_rank": first_hit, "top_ids": [documents[i]["id"] for i in top]}
         rows.append(row)
@@ -80,11 +62,13 @@ def main():
               "questions_sha256": sha256(question_text.encode("utf-8")),
               "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
               "metrics": {}, "results": rows}
-    if "bge" in rankers:
+    if needs_vectors:
         report["model"] = MODEL
         report["revision"] = REVISION
     print(f"questions={total}  chunks={len(documents)}  coverable={coverable}/{total}")
-    for backend in rankers:
+    if "hybrid" in backends:
+        report["fusion"] = FUSION
+    for backend in backends:
         ranks = [row[backend]["first_hit_rank"] for row in rows]
         hits = sum(rank is not None for rank in ranks)
         hit1 = ranks.count(1)
@@ -97,7 +81,12 @@ def main():
             if row[backend]["first_hit_rank"] is None:
                 print("  MISS", row["q"], "|", "语料可覆盖" if row["coverable"] else "语料缺关键词",
                       "|", ", ".join(row[backend]["top_ids"]))
-    report_path = args.report or (REPORT if args.backend == "both" else None)
+    if "hybrid" in backends and "bge" in backends:
+        report["hybrid_vs_bge"] = {
+            "recovered": [r["q"] for r in rows if r["hybrid"]["first_hit_rank"] and not r["bge"]["first_hit_rank"]],
+            "new_misses": [r["q"] for r in rows if r["bge"]["first_hit_rank"] and not r["hybrid"]["first_hit_rank"]],
+        }
+    report_path = args.report or (REPORT if args.backend in ("all", "both") else None)
     if report_path:
         write_json(report_path, report, indent=2)
         print(f"Report: {report_path}")

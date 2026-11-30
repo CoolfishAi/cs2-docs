@@ -1,23 +1,29 @@
 {
   "question_count": 70,
-  "document_count": 461,
+  "document_count": 464,
   "k": 3,
   "coverable": 70,
-  "corpus_sha256": "7b24b454c72658dd03891ec4de4553c5caf4bc1209162b72a21f756021b23398",
-  "questions_sha256": "bb9799106950f07ce75cd7d009eee1b1d19dc7e9b24428daa9505318fc524757",
+  "corpus_sha256": "63e6cc64cb37cd53b8184f20d2c2f02ed946e986d3e6828008180b56d650d5aa",
+  "questions_sha256": "0a40fc6ddcdfa597762b9963d87d800f1da3d7f529ee1cb07450634b09462ae0",
   "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
   "metrics": {
     "tfidf": {
-      "hit_at_1": 49,
-      "hit_at_k": 64,
-      "hit_rate_at_k": 0.9142857142857143,
-      "mrr_at_k": 0.8
-    },
-    "bge": {
-      "hit_at_1": 56,
+      "hit_at_1": 51,
       "hit_at_k": 66,
       "hit_rate_at_k": 0.9428571428571428,
-      "mrr_at_k": 0.8666666666666666
+      "mrr_at_k": 0.8285714285714286
+    },
+    "bge": {
+      "hit_at_1": 58,
+      "hit_at_k": 69,
+      "hit_rate_at_k": 0.9857142857142858,
+      "mrr_at_k": 0.9023809523809524
+    },
+    "hybrid": {
+      "hit_at_1": 56,
+      "hit_at_k": 70,
+      "hit_rate_at_k": 1.0,
+      "mrr_at_k": 0.8928571428571429
     }
   },
   "results": [
@@ -29,19 +35,27 @@
       ],
       "coverable": true,
       "tfidf": {
-        "first_hit_rank": null,
+        "first_hit_rank": 1,
         "top_ids": [
+          "kb-newbie-002#1",
           "kb-trade-001#1",
-          "kb-newbie-001#1",
-          "kb-newbie-001#6"
+          "kb-newbie-001#1"
         ]
       },
       "bge": {
-        "first_hit_rank": null,
+        "first_hit_rank": 1,
         "top_ids": [
+          "kb-newbie-002#1",
           "res-cs-asia-championships-cac",
-          "term-Major",
-          "kb-newbie-001#4"
+          "term-Major"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#1",
+          "kb-newbie-001#5",
+          "kb-newbie-001#1"
         ]
       }
     },
@@ -57,7 +71,7 @@
         "top_ids": [
           "term-手枪局",
           "kb-newbie-002#2",
-          "kb-newbie-002#7"
+          "kb-newbie-002#8"
         ]
       },
       "bge": {
@@ -66,6 +80,14 @@
           "term-手枪局",
           "kb-newbie-002#2",
           "wpn-p250"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-手枪局",
+          "kb-newbie-002#2",
+          "wpn-tec9"
         ]
       }
     },
@@ -80,16 +102,24 @@
         "first_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
-          "kb-trade-003#7",
-          "kb-newbie-002#3"
+          "kb-newbie-002#4",
+          "kb-trade-003#7"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
-          "term-Rating",
-          "term-破损不堪"
+          "kb-newbie-002#4",
+          "term-Rating"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "kb-newbie-002#4",
+          "term-Major"
         ]
       }
     },
@@ -103,16 +133,24 @@
         "first_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
-          "kb-newbie-002#3",
-          "kb-newbie-002#6"
+          "kb-newbie-002#4",
+          "kb-newbie-002#7"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
-          "term-Bo1",
-          "kb-newbie-002#3"
+          "kb-newbie-002#4",
+          "term-Bo1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "kb-newbie-002#4",
+          "term-Bo1"
         ]
       }
     },
@@ -127,7 +165,7 @@
         "first_hit_rank": 1,
         "top_ids": [
           "wpn-awp",
-          "kb-newbie-002#4",
+          "kb-newbie-002#5",
           "res-github-com-pnxenopoulos-awpy"
         ]
       },
@@ -135,8 +173,16 @@
         "first_hit_rank": 1,
         "top_ids": [
           "wpn-awp",
-          "kb-newbie-002#4",
+          "kb-newbie-002#5",
           "wpn-negev"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-awp",
+          "kb-newbie-002#5",
+          "wpn-nova"
         ]
       }
     },
@@ -159,8 +205,16 @@
         "first_hit_rank": 1,
         "top_ids": [
           "term-Eco",
-          "kb-newbie-002#7",
+          "kb-newbie-002#8",
           "res-csfloat-com"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-Eco",
+          "kb-newbie-002#8",
+          "wpn-p250"
         ]
       }
     },
@@ -179,11 +233,19 @@
         ]
       },
       "bge": {
-        "first_hit_rank": null,
+        "first_hit_rank": 1,
         "top_ids": [
+          "kb-newbie-002#3",
           "util-he",
-          "term-手枪局",
           "util-incendiary"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#3",
+          "term-手枪局",
+          "fact-c4-blast-rework"
         ]
       }
     },
@@ -195,11 +257,11 @@
       ],
       "coverable": true,
       "tfidf": {
-        "first_hit_rank": 3,
+        "first_hit_rank": null,
         "top_ids": [
           "term-Premier",
           "term-CS Rating",
-          "kb-newbie-003#1"
+          "kb-newbie-002#1"
         ]
       },
       "bge": {
@@ -208,6 +270,14 @@
           "term-CS Rating",
           "kb-newbie-003#1",
           "term-Premier"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "term-CS Rating",
+          "term-Premier",
+          "kb-newbie-003#1"
         ]
       }
     },
@@ -223,15 +293,23 @@
         "top_ids": [
           "kb-newbie-001#3",
           "kb-newbie-001#1",
-          "kb-newbie-001#6"
+          "kb-newbie-001#7"
         ]
       },
       "bge": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
         "top_ids": [
-          "kb-newbie-001#3",
           "kb-newbie-001#1",
-          "kb-newbie-001#5"
+          "kb-newbie-001#3",
+          "kb-newbie-001#6"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-newbie-001#1",
+          "kb-newbie-001#3",
+          "kb-newbie-001#6"
         ]
       }
     },
@@ -247,7 +325,7 @@
         "top_ids": [
           "fact-wanmei-free",
           "res-pvp-wanmei-com",
-          "kb-newbie-001#6"
+          "kb-newbie-001#7"
         ]
       },
       "bge": {
@@ -256,6 +334,14 @@
           "fact-wanmei-free",
           "res-pwesports-cn-app",
           "res-pvp-wanmei-com"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-wanmei-free",
+          "res-pvp-wanmei-com",
+          "kb-trade-003#7"
         ]
       }
     },
@@ -269,7 +355,7 @@
         "first_hit_rank": 1,
         "top_ids": [
           "res-steamcommunity-com-app-730-workshop-aim-botz",
-          "kb-newbie-001#5",
+          "kb-newbie-001#6",
           "res-steamcommunity-com-app-730-workshop"
         ]
       },
@@ -278,7 +364,15 @@
         "top_ids": [
           "res-steamcommunity-com-app-730-workshop-aim-botz",
           "res-steamcommunity-com-app-730-workshop",
-          "kb-newbie-001#5"
+          "kb-newbie-001#6"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-steamcommunity-com-app-730-workshop-aim-botz",
+          "res-steamcommunity-com-app-730-workshop",
+          "kb-newbie-001#6"
         ]
       }
     },
@@ -293,10 +387,18 @@
         "top_ids": [
           "term-准星码",
           "res-steamcommunity-com-crashz",
-          "kb-newbie-001#5"
+          "kb-newbie-001#6"
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-准星码",
+          "res-steamcommunity-com-crashz",
+          "kb-newbie-003#4"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "top_ids": [
           "term-准星码",
@@ -327,6 +429,14 @@
           "term-Active Duty",
           "kb-gameplay-002#0"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "kb-gameplay-002#0",
+          "term-Active Duty",
+          "fact-map-pool"
+        ]
       }
     },
     {
@@ -341,7 +451,7 @@
         "top_ids": [
           "kb-esports-002#6",
           "fact-map-pool",
-          "kb-gameplay-001#6"
+          "kb-gameplay-001#7"
         ]
       },
       "bge": {
@@ -350,6 +460,14 @@
           "fact-map-pool",
           "fact-map-rotation-history",
           "kb-gameplay-002#0"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-map-pool",
+          "fact-map-rotation-history",
+          "kb-newbie-003#2"
         ]
       }
     },
@@ -361,11 +479,11 @@
       ],
       "coverable": true,
       "tfidf": {
-        "first_hit_rank": null,
+        "first_hit_rank": 1,
         "top_ids": [
+          "kb-newbie-001#4",
           "res-faceit-com-faceit",
-          "res-faceit-com-faceit-api",
-          "res-faceit-com"
+          "res-faceit-com-faceit-api"
         ]
       },
       "bge": {
@@ -374,6 +492,14 @@
           "res-faceit-com",
           "res-faceit-com-faceit-api",
           "res-faceit-com-faceit"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "res-faceit-com",
+          "kb-newbie-001#4",
+          "res-faceit-com-faceit-api"
         ]
       }
     },
@@ -395,6 +521,14 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-Float",
+          "kb-trade-001#3",
+          "term-略有磨损"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "top_ids": [
           "term-Float",
@@ -425,6 +559,14 @@
           "term-Float",
           "kb-trade-001#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-崭新出厂",
+          "term-Float",
+          "kb-trade-001#3"
+        ]
       }
     },
     {
@@ -448,6 +590,14 @@
           "term-模板号",
           "kb-trade-001#8",
           "term-StatTrak"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-模板号",
+          "kb-trade-001#2",
+          "kb-trade-001#8"
         ]
       }
     },
@@ -473,6 +623,14 @@
           "kb-history-001#0",
           "kb-trade-001#5"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#5",
+          "kb-history-001#0",
+          "term-以旧换新"
+        ]
       }
     },
     {
@@ -497,6 +655,14 @@
           "kb-trade-001#6",
           "kb-trade-003#0"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#3",
+          "kb-trade-001#6",
+          "kb-trade-003#7"
+        ]
       }
     },
     {
@@ -515,6 +681,14 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-检视链接",
+          "res-cs-trade",
+          "res-youpin898-com-2d-3d"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "top_ids": [
           "term-检视链接",
@@ -545,6 +719,14 @@
           "kb-trade-003#7",
           "kb-trade-002#1"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "kb-trade-003#7",
+          "kb-trade-002#1"
+        ]
       }
     },
     {
@@ -568,6 +750,14 @@
           "term-黄盾",
           "res-igxe-cn",
           "kb-trade-002#2"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "kb-trade-002#2",
+          "kb-trade-002#4"
         ]
       }
     },
@@ -593,6 +783,14 @@
           "term-担保交易",
           "term-搬砖"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "fact-steam-trade-protection",
+          "term-担保交易"
+        ]
       }
     },
     {
@@ -617,6 +815,14 @@
           "term-黄盾",
           "fact-steam-guard-limits"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "fact-steam-trade-protection",
+          "kb-trade-002#3"
+        ]
       }
     },
     {
@@ -639,6 +845,14 @@
         "top_ids": [
           "fact-steam-guard-limits",
           "fact-steam-trade-protection",
+          "kb-trade-002#3"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "kb-trade-002#6",
           "kb-trade-002#3"
         ]
       }
@@ -665,6 +879,14 @@
           "fact-steam-trade-protection",
           "res-help-steampowered-com"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "res-help-steampowered-com",
+          "kb-trade-002#6"
+        ]
       }
     },
     {
@@ -688,6 +910,14 @@
           "kb-trade-003#7",
           "fact-fees-2026-11",
           "fact-steam-market-fee"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#7",
+          "fact-fees-2026-11",
+          "res-buff-163-com"
         ]
       }
     },
@@ -713,6 +943,14 @@
           "res-skinport-com",
           "res-skinbaron-de"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-fees-2026-11",
+          "res-skinport-com",
+          "kb-trade-003#2"
+        ]
       }
     },
     {
@@ -736,6 +974,14 @@
           "res-csfloat-com",
           "fact-steam-market-fee",
           "kb-trade-003#7"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-csfloat-com",
+          "res-csfloat-com-csfloat-market-checker",
+          "fact-fees-2026-11"
         ]
       }
     },
@@ -761,6 +1007,14 @@
           "res-youpin898-com",
           "kb-trade-003#1"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "res-youpin898-com",
+          "kb-trade-003#1"
+        ]
       }
     },
     {
@@ -775,10 +1029,18 @@
         "top_ids": [
           "kb-trade-003#5",
           "kb-trade-002#5",
-          "kb-newbie-001#6"
+          "kb-newbie-001#7"
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "kb-trade-002#5",
+          "kb-trade-003#4"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#5",
@@ -798,8 +1060,8 @@
         "first_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#6",
-          "res-cases-gg",
-          "res-skinsback-com"
+          "res-csgoroll-com",
+          "res-cases-gg"
         ]
       },
       "bge": {
@@ -807,7 +1069,15 @@
         "top_ids": [
           "kb-trade-003#6",
           "res-datdrop-com",
-          "res-cases-gg"
+          "res-casehug-com"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#6",
+          "res-cases-gg",
+          "res-datdrop-com"
         ]
       }
     },
@@ -833,6 +1103,14 @@
           "kb-trade-003#5",
           "kb-trade-003#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#4",
+          "kb-trade-002#0",
+          "res-help-steampowered-com"
+        ]
       }
     },
     {
@@ -846,8 +1124,8 @@
         "first_hit_rank": null,
         "top_ids": [
           "kb-esports-001#7",
-          "term-瑞士轮",
-          "term-Major"
+          "term-Major",
+          "term-瑞士轮"
         ]
       },
       "bge": {
@@ -856,6 +1134,14 @@
           "kb-esports-001#7",
           "kb-esports-001#3",
           "term-Major"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "kb-esports-001#7",
+          "term-Major",
+          "kb-esports-001#3"
         ]
       }
     },
@@ -881,6 +1167,14 @@
           "kb-esports-001#7",
           "term-Major"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#3",
+          "term-Major",
+          "fact-major-2026-singapore"
+        ]
       }
     },
     {
@@ -904,6 +1198,14 @@
           "term-VRS",
           "kb-esports-001#4",
           "fact-vrs"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#4",
+          "kb-esports-001#1",
+          "term-VRS"
         ]
       }
     },
@@ -929,6 +1231,14 @@
           "upd-2024-03",
           "upd-2025-06"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-major-2026-cologne",
+          "upd-2025-06",
+          "term-Major"
+        ]
       }
     },
     {
@@ -952,6 +1262,14 @@
           "fact-major-2026-singapore",
           "upd-2025-06",
           "upd-2024-03"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-major-2026-singapore",
+          "res-pgl-ro",
+          "upd-2026-11"
         ]
       }
     },
@@ -977,6 +1295,14 @@
           "term-Major",
           "kb-esports-001#7"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "upd-2024-11",
+          "kb-esports-001#7",
+          "term-Major"
+        ]
       }
     },
     {
@@ -1000,6 +1326,14 @@
           "res-hltv-org",
           "res-liquipedia-net-counterstrike",
           "kb-esports-002#6"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "res-liquipedia-net-counterstrike",
+          "kb-esports-002#6",
+          "res-hltv-org"
         ]
       }
     },
@@ -1025,6 +1359,14 @@
           "kb-esports-002#1",
           "kb-esports-002#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-002#6",
+          "kb-esports-002#1",
+          "res-live-bilibili-com"
+        ]
       }
     },
     {
@@ -1047,6 +1389,14 @@
           "term-KAST",
           "vrs-asia-18",
           "res-dust2-us"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-KAST",
+          "vrs-asia-18",
+          "kb-esports-002#6"
         ]
       }
     },
@@ -1072,6 +1422,14 @@
           "term-CS Rating",
           "kb-esports-002#6"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-Rating",
+          "kb-esports-002#6",
+          "term-CS Rating"
+        ]
       }
     },
     {
@@ -1095,6 +1453,14 @@
           "res-cs-asia-championships-cac",
           "kb-esports-001#5",
           "upd-2024-11"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-cs-asia-championships-cac",
+          "kb-esports-001#5",
+          "kb-esports-001#1"
         ]
       }
     },
@@ -1120,6 +1486,14 @@
           "wpn-ak47",
           "term-一枪头",
           "wpn-m249"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-ak47",
+          "term-一枪头",
+          "wpn-ump45"
         ]
       }
     },
@@ -1147,6 +1521,14 @@
           "wpn-m4a4",
           "wpn-m4a1s"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "wpn-m4a4",
+          "fact-weapon-price-2026",
+          "wpn-m4a1s"
+        ]
       }
     },
     {
@@ -1161,7 +1543,7 @@
         "top_ids": [
           "kb-trade-003#7",
           "wpn-famas",
-          "vrs-europe-13"
+          "kb-newbie-002#1"
         ]
       },
       "bge": {
@@ -1170,6 +1552,14 @@
           "wpn-famas",
           "fact-weapon-price-2026",
           "term-StatTrak"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-famas",
+          "fact-weapon-price-2026",
+          "kb-trade-003#7"
         ]
       }
     },
@@ -1196,6 +1586,14 @@
           "upd-2026-01-21",
           "upd-2025-01-28"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-weapon-price-2026",
+          "upd-2026-01-21",
+          "wpn-mp5sd"
+        ]
       }
     },
     {
@@ -1209,7 +1607,7 @@
         "first_hit_rank": 1,
         "top_ids": [
           "wpn-p90",
-          "kb-newbie-002#4",
+          "kb-newbie-002#5",
           "wpn-mp9"
         ]
       },
@@ -1218,7 +1616,15 @@
         "top_ids": [
           "wpn-p90",
           "wpn-nova",
-          "kb-newbie-002#4"
+          "kb-newbie-002#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-p90",
+          "kb-newbie-002#5",
+          "wpn-nova"
         ]
       }
     },
@@ -1243,6 +1649,14 @@
           "wpn-negev",
           "fact-weapon-price-2026",
           "kb-trade-001#7"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-negev",
+          "fact-weapon-price-2026",
+          "kb-trade-003#7"
         ]
       }
     },
@@ -1269,6 +1683,14 @@
           "term-头甲/半甲",
           "gear-kevlar-helmet"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-deagle",
+          "wpn-mag7",
+          "wpn-glock18"
+        ]
       }
     },
     {
@@ -1282,7 +1704,7 @@
         "first_hit_rank": 1,
         "top_ids": [
           "wpn-xm1014",
-          "kb-newbie-002#4",
+          "kb-newbie-002#5",
           "kb-gameplay-001#3"
         ]
       },
@@ -1291,7 +1713,15 @@
         "top_ids": [
           "wpn-xm1014",
           "wpn-mag7",
-          "kb-newbie-002#4"
+          "kb-newbie-002#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-xm1014",
+          "kb-newbie-002#5",
+          "wpn-mag7"
         ]
       }
     },
@@ -1316,7 +1746,15 @@
         "top_ids": [
           "util-smoke",
           "term-体积烟",
-          "util-he"
+          "util-molotov"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "util-smoke",
+          "term-体积烟",
+          "util-molotov"
         ]
       }
     },
@@ -1329,19 +1767,27 @@
       ],
       "coverable": true,
       "tfidf": {
-        "first_hit_rank": null,
+        "first_hit_rank": 3,
         "top_ids": [
-          "util-incendiary",
           "util-molotov",
-          "util-smoke"
+          "util-incendiary",
+          "kb-gameplay-001#5"
         ]
       },
       "bge": {
-        "first_hit_rank": null,
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#5",
+          "util-molotov",
+          "util-incendiary"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
         "top_ids": [
           "util-molotov",
-          "util-incendiary",
-          "term-拆弹器"
+          "kb-gameplay-001#5",
+          "util-incendiary"
         ]
       }
     },
@@ -1361,6 +1807,14 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-头甲/半甲",
+          "gear-kevlar-helmet",
+          "gear-kevlar"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "top_ids": [
           "term-头甲/半甲",
@@ -1392,6 +1846,14 @@
           "gear-defuse-kit",
           "wpn-negev"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-拆弹器",
+          "gear-defuse-kit",
+          "kb-gameplay-001#4"
+        ]
       }
     },
     {
@@ -1414,7 +1876,15 @@
         "top_ids": [
           "kb-gameplay-002#10",
           "res-skin-club",
-          "res-gamersclub-com-br"
+          "res-cases-gg"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#10",
+          "kb-gameplay-002#2",
+          "map-mirage"
         ]
       }
     },
@@ -1440,6 +1910,14 @@
           "kb-gameplay-002#2",
           "map-anubis"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-mirage",
+          "kb-gameplay-002#2",
+          "fact-map-pool"
+        ]
       }
     },
     {
@@ -1458,6 +1936,14 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-香蕉道",
+          "map-inferno",
+          "kb-gameplay-002#3"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "top_ids": [
           "term-香蕉道",
@@ -1488,6 +1974,14 @@
           "kb-gameplay-002#3",
           "map-ancient"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-inferno",
+          "kb-gameplay-002#3",
+          "fact-map-pool"
+        ]
       }
     },
     {
@@ -1512,6 +2006,14 @@
           "term-Opening duel",
           "res-dust2-us"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-dust2",
+          "kb-gameplay-002#4",
+          "map-mirage"
+        ]
       }
     },
     {
@@ -1535,6 +2037,14 @@
           "map-nuke",
           "kb-gameplay-002#5",
           "map-inferno"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-nuke",
+          "kb-gameplay-002#5",
+          "map-cache"
         ]
       }
     },
@@ -1561,6 +2071,14 @@
           "map-ancient",
           "term-香蕉道"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-甜甜圈",
+          "map-ancient",
+          "kb-gameplay-002#6"
+        ]
       }
     },
     {
@@ -1586,6 +2104,14 @@
           "kb-gameplay-002#7",
           "map-cache"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-anubis",
+          "kb-gameplay-002#7",
+          "fact-map-pool"
+        ]
       }
     },
     {
@@ -1609,6 +2135,14 @@
           "map-cache",
           "kb-gameplay-002#8",
           "kb-gameplay-002#3"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-cache",
+          "kb-gameplay-002#8",
+          "map-mirage"
         ]
       }
     },
@@ -1634,6 +2168,14 @@
           "kb-history-001#7",
           "kb-history-001#1"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "upd-2023-09-27",
+          "kb-history-001#1",
+          "kb-history-001#7"
+        ]
       }
     },
     {
@@ -1647,7 +2189,7 @@
       "tfidf": {
         "first_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-001#5",
+          "kb-gameplay-001#6",
           "upd-2026-03",
           "fact-reload-rework-2026"
         ]
@@ -1656,7 +2198,15 @@
         "first_hit_rank": 1,
         "top_ids": [
           "fact-reload-rework-2026",
-          "kb-gameplay-001#5",
+          "kb-gameplay-001#6",
+          "upd-2026-03"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#6",
+          "fact-reload-rework-2026",
           "upd-2026-03"
         ]
       }
@@ -1678,6 +2228,14 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-c4-blast-rework",
+          "term-C4 冲击波",
+          "term-拆弹器"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "top_ids": [
           "fact-c4-blast-rework",
@@ -1709,9 +2267,27 @@
           "kb-history-001#5",
           "upd-2025-06"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "upd-2024-03",
+          "kb-history-001#5",
+          "upd-2025-06"
+        ]
       }
     }
   ],
   "model": "Xenova/bge-small-zh-v1.5",
-  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781"
+  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "fusion": {
+    "method": "rrf",
+    "rank_constant": 10
+  },
+  "hybrid_vs_bge": {
+    "recovered": [
+      "FACEIT 适合谁？"
+    ],
+    "new_misses": []
+  }
 }

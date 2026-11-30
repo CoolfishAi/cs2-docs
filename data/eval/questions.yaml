@@ -43,7 +43,7 @@ questions:
   - {q: VRS 是什么？, must: [VRS, 邀请], truth: Valve区域排名，决定Major邀请}
   - {q: 2026年6月的Major谁夺冠？, must: [Cologne, Falcons], truth: Falcons 3-0 FURIA}
   - {q: 新加坡 Major 什么时候？, must: [新加坡, "12-13"], truth: 2026-11-24至12-13}
-  - {q: 上海 Major 有什么特别？, must: [上海, 125], truth: 首次中国内地，奖金125万美元}
+  - {q: 上海 Major 有什么特别？, must: [上海, "125"], truth: 首次中国内地，奖金125万美元}
   - {q: HLTV 和 Liquipedia 分别查什么？, must: [HLTV, Liquipedia], truth: HLTV新闻统计，Liquipedia赛制历史}
   - {q: 哪里看中文解说？, must: [B 站, 中文], truth: B站直播、完美电竞APP}
   - {q: KAST 是什么？, must: [KAST], truth: 每回合击杀助攻存活或被补枪占比}
@@ -59,7 +59,7 @@ questions:
   - {q: 沙鹰（Desert Eagle）多少钱，穿甲高吗？, must: [Desert Eagle, "700", "93.2%"], truth: $700，93.2%穿甲，中近距离穿头甲一枪头}
   - {q: XM1014 连喷击杀奖励是多少？, must: [XM1014, "600"], truth: $600}
   - {q: 烟雾弹多少钱，持续多久，能被手雷炸散吗？, must: [烟雾弹, "300", "18"], truth: $300，约18秒，可被HE手雷短暂炸散}
-  - {q: CT 的燃烧弹和 T 的燃烧瓶有什么区别？, must: ["500", "400", "5.5"], truth: CT $500约5.5秒瞬燃，T $400约7秒面积大}
+  - {q: CT 的燃烧弹和 T 的燃烧瓶有什么区别？, must: ["500", "400", "5.5"], truth: CT $500、约5.5秒、覆盖较小；T $400、约7秒、覆盖较大}
   - {q: 全甲和半甲分别多少钱？, must: ["650", "1,000"], truth: 半甲$650，全甲$1000（补头盔$350）}
   - {q: 拆弹器多少钱，能缩短多少拆包时间？, must: [拆弹器, "400", "5 秒"], truth: $400，10秒缩短至5秒}
   # ---- 地图点位 ----

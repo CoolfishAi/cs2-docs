@@ -31,7 +31,7 @@ function showResults({ data }) {
     item.append(link, excerpt);
     results.appendChild(item);
   }
-  finish(`找到 ${data.matches.length} 段相关原文，按相似度排列。`);
+  finish(`找到 ${data.matches.length} 段相关原文，已综合语义和关键词匹配排序。`);
 }
 
 form.addEventListener("submit", (event) => {

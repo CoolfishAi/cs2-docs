@@ -47,7 +47,7 @@ def on_post_build(config):
     dest = Path(config.site_dir, "assets/semantic")
     dest.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(INDEX, dest / "index.json")
-    for name in ("worker.js", "search.js", "search.css"):
+    for name in ("worker.js", "ranking.js", "search.js", "search.css"):
         shutil.copyfile(ROOT / "wiki" / name, dest / name)
     shutil.copytree(ROOT / "wiki/licenses", dest / "licenses", dirs_exist_ok=True)
     model = ensure_model()
