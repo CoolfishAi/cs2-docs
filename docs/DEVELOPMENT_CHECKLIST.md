@@ -282,7 +282,7 @@ Sprint 4 阶段验收时已有 126 道评测题与 628 段语料，支持单段�
 - **R8GAME 费率**：确认活动起止日期、订单适用条件和活动外交易与提现费率。官网只确认活动期间的减免，条目标记为 `needs_review`。
 - **地图池官方依据**：将 Premier Season 5 的 Active Duty 名单从第三方交叉资料替换或补充为 Valve 官方公告，更新 `data/facts.yaml`、`data/maps.yaml` 和 `content/newbie/03-rank-and-maps.md`。
 - **受限资源入口**：复核 NGA 的 CS2 分区、Counter-Strike Wiki、CSGOLuck 主站和 Esportal 迁移后的服务状态。HTTP 403 或跳转本身不能作为停运结论。
-- **Lineups 实投回归**：地图更新后在当前客户端练习房逐条复现点位，记录失效条目并更新 `data/lineups.yaml`。现有点位部分依赖客户端标注和社区演示，仍需游戏内实投核对。
+- **Lineups 实投回归**：地图更新后在当前客户端练习房逐条复现点位，记录失效条目并更新 `data/lineups.yaml`。现有点位部分依赖客户端标注和社区演示，仍需游戏内实投核对。静态逐条清单见 [`data/lineup_regression_2026-11.md`](../data/lineup_regression_2026-11.md)。
 
 ### 需要按周期执行的维护
 
