@@ -1,0 +1,2 @@
+-r requirements-embedding.txt
+mcp==2.3.0
