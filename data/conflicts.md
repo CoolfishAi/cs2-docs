@@ -1,14 +1,20 @@
 # 合并冲突清单（自动生成）
 
-两份来源对同一资源的同一字段说法不同：
+以下保留两份历史材料的原始字段差异。已有本轮核查依据的记录同时列出现行口径。
 
 ## 悠悠有品 (`res-youpin898-com`) · 字段 `key_params`
 - **条目集docx**：卖家 0 费率；提现手续费 1%（单笔 10 元至 2 万元）
 - **清单xlsx**：卖家 0 费率；提现约 1%；租赁供需撮合
+- **核查结果（2026-11-30，needs_review）**：官网收费页写明 CS:GO 交易服务费 0%，提现服务费 1%（最低 2 元、按元向上取整）。页面未标生效日期或列出 CS2 当前出售费率。
+- [一手来源 1](https://www.youpin898.com/)
+- [一手来源 2](https://h5.youpin898.com/pc/chargeStandard.html)
 
 ## C5GAME (`res-c5game-com`) · 字段 `key_params`
 - **条目集docx**：交易佣金 1%（SVIP 免费）；提现手续费 0.9%
 - **清单xlsx**：卖家手续费 1%（SVIP 免费）；提现 0.9%
+- **核查结果（2026-11-30，verified）**：CS2 出售基础费率 1%，出售会员 VIP 五折、SVIP 免交易费；余额提现费 1%，最低 1 元，按元向上取整
+- [一手来源 1](https://www.c5game.com/wiki/541578202.html)
+- [一手来源 2](https://www.c5game.com/help/542383255)
 
 ## IGXE (`res-igxe-cn`) · 字段 `key_params`
 - **条目集docx**：交易佣金 0.6%；提现手续费 0.8%
@@ -29,14 +35,20 @@
 ## DMarket (`res-dmarket-com`) · 字段 `key_params`
 - **条目集docx**：佣金约 1%–5%（官网口径）；支持 PayPal/Skrill/银行卡/加密货币
 - **清单xlsx**：费率以官网实时公示为准
+- **核查结果（2026-11-30，verified）**：CS2 出售手续费通常为 2%–10%，随饰品流动性而变，部分饰品另有优惠；置换费为 2.5%
+- [一手来源 1](https://support.dmarket.com/hc/en-us/articles/25141430592401-DMarket-Fees)
 
 ## BitSkins (`res-bitskins-com`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准
 - **清单xlsx**：费率以官网实时公示为准
+- **核查结果（2026-11-30，verified）**：官方于 5 月 27 日宣布停运。5 月 29 日停止新挂单及报价，6 月 30 日关闭自动购买和物品提取。
+- [一手来源 1](https://bitskins.com/blog/bitskins-shutdown/)
 
 ## SkinBaron (`res-skinbaron-de`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准；欧元定价
 - **清单xlsx**：费率以官网实时公示为准
+- **核查结果（2026-11-30，verified）**：公开出售通常收 15%，私下出售收 7.5%；价值达到 999 欧元的 CS2 饰品分别收 2% 和 1%
+- [一手来源 1](https://skinbaron.de/special/pricelist)
 
 ## CSFloat (`res-csfloat-com`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准；提供市集与检验服务
@@ -65,6 +77,9 @@
 ## steam.tools (`res-steam-tools`) · 字段 `key_params`
 - **条目集docx**：基于 Steam 市场公开数据
 - **清单xlsx**：免费网页工具
+- **核查结果（2026-11-30，verified）**：Item Value Sorter 按市场价格排序，支持按物品类型筛选
+- [一手来源 1](https://steam.tools/)
+- [一手来源 2](https://steam.tools/itemvalue/)
 
 ## steamDT (`res-steamdt-com`) · 字段 `key_params`
 - **条目集docx**：覆盖 CS2 等全 Steam 市场品类；价格指数与趋势图
@@ -125,6 +140,10 @@
 ## CS Demo Manager (`res-github-com-akiver-cs-demo-manager`) · 字段 `key_params`
 - **条目集docx**：Windows/macOS/Linux；开源项目
 - **清单xlsx**：支持 CS2/CSGO
+- **核查结果（2026-11-30，verified）**：支持 CS2 与 CS:GO 录像，桌面版支持 Windows、macOS 和 Linux
+- [一手来源 1](https://cs-demo-manager.com/)
+- [一手来源 2](https://github.com/akiver/cs-demo-manager)
+- [一手来源 3](https://github.com/akiver/cs-demo-manager/blob/main/LICENSE)
 
 ## awpy (`res-github-com-pnxenopoulos-awpy`) · 字段 `key_params`
 - **条目集docx**：pip 安装；配套 ESTA 数据集
@@ -186,9 +205,17 @@
 - **条目集docx**：多品类盲盒模式；具体运营主体与规则以官网披露为准
 - **清单xlsx**：盒子 $0.17 起（第三方评测口径）
 
+## CSGO Trader（CS2 Trader） (`res-csgotrader-app`) · 字段 `key_params`
+- **条目集docx**：Chrome/Edge/Firefox；开源（github.com/gergelyszabo94/csgo-trader-extension）；v3.7（2026.9 更新）；Chrome 商店 40 万+ 安装
+- **清单xlsx**：开源项目（GitHub 可查源码）
+- **核查结果（2026-11-30，verified）**：开发者列有 Chrome、Edge 和 Firefox 的扩展商店入口
+- [一手来源 1](https://csgotrader.app/)
+
 ## Steam Inventory Helper（SIH） (`res-steaminventoryhelper-com`) · 字段 `key_params`
 - **条目集docx**：Chrome/Edge 等浏览器扩展；与 Market.CSGO、SteamRep 数据集成（扩展商店披露口径）
 - **清单xlsx**：装机量大的老扩展
+- **核查结果（2026-11-30，verified）**：免费 Steam 浏览器扩展，发布者官网提供 Chrome 商店入口
+- [一手来源 1](https://steaminventoryhelper.com/)
 
 ## ZBT（扎比特社区） (`res-zbt-com`) · 字段 `key_params`
 - **条目集docx**：站内以 T 币计价结算；覆盖 CS2/DOTA2 等品类；自动发货与求购机制；社区积分（ZBT）可参与活动
@@ -196,4 +223,4 @@
 
 
 ---
-统计：合并后 127 条；两源都有 48；仅 docx 44；仅 xlsx 35。
+统计：合并后 126 条；两源都有 49；仅 docx 43；仅 xlsx 34。

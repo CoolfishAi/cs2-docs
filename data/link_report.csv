@@ -1,5 +1,4 @@
 ﻿id,url,status,detail
-res-aimlabs-io,https://aimlabs.io,error,SSLError
 res-blitz-gg,https://blitz.gg,ok,200
 res-csstats-gg,https://csstats.gg,blocked,403
 res-faceit-com-faceit,https://www.faceit.com,blocked,403
@@ -9,9 +8,7 @@ res-github-com-pnxenopoulos-awpy,https://github.com/pnxenopoulos/awpy,ok,200
 res-github-com-steamre-steamkit,https://github.com/SteamRE/SteamKit,ok,200
 res-leetify-com,https://leetify.com,ok,200
 res-pvp-wanmei-com,https://pvp.wanmei.com,ok,200
-res-refrag-gg,https://refrag.gg,ok,200
 res-scope-gg,https://scope.gg,blocked,403
-res-steamcommunity-com-yprac-yprac,https://steamcommunity.com,ok,200
 res-steamrep-com,https://steamrep.com,ok,200
 res-5eplay-com,https://www.5eplay.com,ok,200
 res-bbs-nga-cn,https://bbs.nga.cn,blocked,403
@@ -32,7 +29,7 @@ res-pricempire-com-pricempire-api,https://pricempire.com,ok,200
 res-steamcommunity-com-dev,https://steamcommunity.com/dev,ok,200
 res-steamcommunity-com-market,https://steamcommunity.com/market,ok,200
 res-bo3-gg,https://bo3.gg,ok,200
-res-cs-asia-championships-cac,见完美世界电竞平台公告,skip,
+res-cs-asia-championships-cac,https://cac.pwesports.cn,ok,200
 res-douyu-com,https://www.douyu.com,ok,200
 res-dust2-us,https://dust2.us,ok,200
 res-escharts-com,https://escharts.com,blocked,403
@@ -41,21 +38,23 @@ res-hltv-org,https://www.hltv.org,ok,200
 res-huya-com,https://www.huya.com,ok,200
 res-liquipedia-net-counterstrike,https://liquipedia.net/counterstrike,blocked,403
 res-live-bilibili-com,https://live.bilibili.com,ok,200
-res-pgl-ro,https://pgl.ro,ok,200
+res-pgl-ro,https://pgl.ro,redirect,302 → https://www.pglesports.com/ (200)
 res-pro-eslgaming-com,https://pro.eslgaming.com,ok,200
 res-pwesports-cn-app,https://www.pwesports.cn,ok,200
 res-rdy-gg,https://rdy.gg,ok,200
 res-starladder-com,https://starladder.com,ok,200
 res-youtube-com,https://www.youtube.com,ok,200
+res-aimlabs-io,https://aimlabs.com,ok,200
 res-counterstrike-fandom-com,https://counterstrike.fandom.com,blocked,403
 res-developer-valvesoftware-com,https://developer.valvesoftware.com,ok,200
+res-refrag-gg,https://refrag.gg,ok,200
 res-steamcommunity-com-app-730-workshop-aim-botz,https://steamcommunity.com/app/730/workshop,ok,200
 res-steamcommunity-com-crashz,https://steamcommunity.com,ok,200
 res-steamcommunity-com-yprac,https://steamcommunity.com,ok,200
 res-youtube-com-3kliksphilip,https://www.youtube.com/@3kliksphilip,ok,200
 res-youtube-com-nadeking,https://www.youtube.com/@NadeKing,ok,200
 res-youtube-com-voocs2,https://www.youtube.com/@vooCS2,dead,404
-res-bitskins-com,https://www.bitskins.com,ok,200
+res-bitskins-com,https://bitskins.com/blog/bitskins-shutdown/,ok,200
 res-buff-163-com,https://buff.163.com,ok,200
 res-c5game-com,https://www.c5game.com,ok,200
 res-cs-money,https://cs.money,ok,200
@@ -75,8 +74,8 @@ res-5eplay-com-arena-5eplay-com,https://www.5eplay.com,ok,200
 res-b5csgo-plus,https://www.b5csgo.plus,ok,200
 res-challengermode-com,https://challengermode.com,ok,200
 res-csgot9-com,https://www.csgot9.com,ok,200
-res-esea-net,https://esea.net,blocked,403
-res-esportal-com,https://esportal.com,ok,200
+res-esea-net,https://esea.net,redirect,301 → https://play.esea.net/ (403)
+res-esportal-com,https://esportal.com,redirect,301 → https://arena.fragnet.net (200)
 res-faceit-com,https://www.faceit.com,blocked,403
 res-gamersclub-com-br,https://gamersclub.com.br,blocked,403
 res-popflash-site,https://popflash.site,ok,200
@@ -91,7 +90,7 @@ res-steamcommunity-com-app-730-workshop,https://steamcommunity.com/app/730/works
 res-store-steampowered-com-app-730-steam-cs2,https://store.steampowered.com/app/730,ok,200
 res-valvesoftware-com,https://valvesoftware.com,ok,200
 res-cs-trade,https://cs.trade,ok,200
-res-csfloat-com-csfloat-market-checker,https://csfloat.com,ok,200
+res-csfloat-com-csfloat-market-checker,https://github.com/csfloat/extension,ok,200
 res-csgoskins-gg,https://csgoskins.gg,ok,200
 res-csmarketcap-com,https://csmarketcap.com,ok,200
 res-pricempire-com,https://pricempire.com,ok,200
@@ -109,11 +108,9 @@ res-csgofast-gg,https://csgofast.gg,ok,200
 res-csgoluck-com,https://csgoluck.com,blocked,403
 res-csgoroll-com,https://csgoroll.com,ok,200
 res-csgotrader-app,https://csgotrader.app,ok,200
-res-csgotrader-app-csgo-trader,https://csgotrader.app,ok,200
 res-daddyskins-com,https://daddyskins.com,ok,200
 res-datdrop-com,https://datdrop.com,ok,200
 res-farmskins-com,https://farmskins.com,ok,200
-res-github-com-csfloat-extension,https://github.com/csfloat/extension,ok,200
 res-github-com-jessecar96-steamdesktopauthenticator,https://github.com/Jessecar96/SteamDesktopAuthenticator,ok,200
 res-hellcase-com,https://hellcase.com,ok,200
 res-hypedrop-com,https://hypedrop.com,blocked,403
@@ -126,5 +123,5 @@ res-skinsluck-com,https://skinsluck.com,ok,200
 res-steaminventoryhelper-com,https://steaminventoryhelper.com,ok,200
 res-steampp-net,https://steampp.net,ok,200
 res-wtcsgo-com,https://wtcsgo.com,ok,200
-res-wtfskins-com,https://wtfskins.com,ok,200
+res-wtfskins-com,https://wtfskins.com,redirect,301 → https://clash.gg (200)
 res-zbt-com,https://www.zbt.com,ok,200

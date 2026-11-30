@@ -10,26 +10,6 @@ taxonomy:
   dev: 开发者与API
   community: 社区与内容
 resources:
-- id: res-aimlabs-io
-  name: Aimlabs
-  aliases: []
-  url: aimlabs.io
-  taxonomy: analytics
-  tags: []
-  category_src:
-  - 数据分析与训练
-  sources:
-  - 清单xlsx
-  tagline: 枪法训练软件（含 CS2 任务）
-  use: 每日枪法训练
-  key_params: 免费+订阅（以官网为准）
-  features: 任务化训练、Steam 版可用
-  language: 英文
-  risk: 第三方工具需 Steam 登录授权，注意授权范围
-  as_of: 2026-11 复核
-  link_status: 待复核
-  audience: 枪法练习者
-  review: needs_review
 - id: res-blitz-gg
   name: BLITZ.GG
   aliases: []
@@ -138,7 +118,7 @@ resources:
   use_alt:
     条目集docx: Demo 管理、回合/击杀时间线分析、统计导出
     清单xlsx: demo 播放、回合剪辑、统计
-  key_params: 支持 CS2/CSGO
+  key_params: 支持 CS2 与 CS:GO 录像，桌面版支持 Windows、macOS 和 Linux
   key_params_alt:
     条目集docx: Windows/macOS/Linux；开源项目
     清单xlsx: 支持 CS2/CSGO
@@ -150,15 +130,15 @@ resources:
   language_alt:
     条目集docx: 英文（开源社区）
     清单xlsx: 英文
-  risk: 商用需授权；遵守接口速率限制与数据使用条款
+  risk: 源码采用 MIT 许可，复制或分发时须按许可证保留版权及许可声明
   risk_alt:
     条目集docx: 开源项目，自行部署使用
     清单xlsx: 商用需授权；遵守接口速率限制与数据使用条款
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 待复核
+  link_status: 已核验·项目官网与源码仓库
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 待复核
@@ -166,7 +146,12 @@ resources:
   audience_alt:
     条目集docx: 战术分析者、教练
     清单xlsx: 教练、内容创作者
-  review: needs_review
+  review: verified
+  verified_note: 项目网站列明支持的平台，代码仓库及许可文件确认开源许可；原材料的“商用需授权”表述已修正。
+  review_sources:
+  - https://cs-demo-manager.com/
+  - https://github.com/akiver/cs-demo-manager
+  - https://github.com/akiver/cs-demo-manager/blob/main/LICENSE
 - id: res-github-com-laihoe-demoparser
   name: demoparser2
   aliases:
@@ -362,26 +347,6 @@ resources:
     清单xlsx: 国服玩家
   review: verified
   verified_note: 冲突修正：全景报告 5.1 的'大会员约19元/月、通行证98/128元'已过时；以官方'全免费运营、付费通道关闭'为准。wmpvp.com 为同一平台域名。
-- id: res-refrag-gg
-  name: Refrag
-  aliases: []
-  url: refrag.gg
-  taxonomy: analytics
-  tags: []
-  category_src:
-  - 数据分析与训练
-  sources:
-  - 清单xlsx
-  tagline: 训练与录像分析平台
-  use: 预设训练、线名单练、复盘
-  key_params: 订阅制（价格以官网为准）
-  features: 职业队同款工具下放
-  language: 英文
-  risk: 第三方工具需 Steam 登录授权，注意授权范围
-  as_of: 2026-11 复核
-  link_status: 待复核
-  audience: 进阶玩家、半职业
-  review: needs_review
 - id: res-scope-gg
   name: Scope.gg
   aliases: []
@@ -996,23 +961,27 @@ resources:
 - id: res-cs-asia-championships-cac
   name: CS Asia Championships（CAC）
   aliases: []
-  url: 见完美世界电竞平台公告
+  url: cac.pwesports.cn
   taxonomy: esports
   tags: []
   category_src:
   - 赛事与电竞资讯
   sources:
   - 清单xlsx
-  tagline: 亚洲高级别 CS2 赛事（完美世界主办）
+  tagline: 完美世界电竞主办的 CS 亚洲邀请赛
   use: 赛程、门票、参赛队信息
-  key_params: 2025 届奖金 100 万美元（前期调研）
-  features: 国内可近距离观赛的顶级赛事
+  key_params: CAC 2025 届总奖金 100 万美元，其中战队奖金 60 万、选手奖金 40 万。2026 届总奖金也是 100 万美元，参赛战队 16 支。
+  features: 按届查看赛程、参赛队伍与赛果
   language: 中/英
   risk: 事实基准，以官方最新公告为准
-  as_of: 2026-11 复核
-  link_status: 待复核
+  as_of: '2026-11-30'
+  link_status: 已核验·主办方专题页
   audience: 国内观赛用户
-  review: needs_review
+  review: verified
+  verified_note: 以主办方赛事站替换原表的文字占位。上海市政府赛事信息确认 2025 届奖金构成，完美世界专题确认 2026 届数据。
+  review_sources:
+  - https://cac.pwesports.cn/2026/
+  - https://english.shanghai.gov.cn/en-SportsEvents/20250428/7f684ffb2ce94646a1b03727080c0b14.html
 - id: res-douyu-com
   name: 斗鱼直播
   aliases: []
@@ -1350,14 +1319,17 @@ resources:
   - 清单xlsx
   tagline: 2025 布达佩斯 Major 主办方
   use: 赛事信息、转播
-  key_params: 2025 StarLadder 布达佩斯 Major
+  key_params: 2025 布达佩斯 Major 于 11 月 24 日至 12 月 14 日举行
   features: 官方赛事一手信息
   language: 英文
   risk: 事实基准，以官方最新公告为准
-  as_of: 2026-11 复核
-  link_status: 待复核
+  as_of: '2026-11-30'
+  link_status: 已核验·主办方赛事专题
   audience: 观赛用户
-  review: needs_review
+  review: verified
+  verified_note: 主办方专题列有该届赛事日期、队伍及赛程，条目按历史赛事收录。
+  review_sources:
+  - https://major.starladder.com/
 - id: res-youtube-com
   name: YouTube 直播
   aliases: []
@@ -1378,6 +1350,30 @@ resources:
   link_status: 可访问（2026.11 检索核验）
   audience: 全体观众
   review: ok
+- id: res-aimlabs-io
+  name: Aimlabs
+  aliases: []
+  url: aimlabs.com
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 数据分析与训练
+  sources:
+  - 清单xlsx
+  tagline: 可用于 CS2 等 FPS 游戏的瞄准训练软件
+  use: 每日枪法训练
+  key_params: Steam 基础版免费，另有可选会员内容
+  features: 任务练习与进度统计
+  language: 英文
+  risk: 会员内容与免费训练的范围以开发者页面为准
+  as_of: '2026-11-30'
+  link_status: 已核验·官网及 Steam 商店页
+  audience: 枪法练习者
+  review: verified
+  verified_note: 原表的 .io 地址已更新为开发者官网；发行商的 Steam 页面列明免费基础版和 CS2 训练场景。
+  review_sources:
+  - https://aimlabs.com/
+  - https://store.steampowered.com/app/714010/Aimlabs/
 - id: res-counterstrike-fandom-com
   name: Counter-Strike Fandom Wiki
   aliases: []
@@ -1446,6 +1442,31 @@ resources:
     条目集docx: 开发者、地图与模组作者
     清单xlsx: 地图/插件作者
   review: conflict
+- id: res-refrag-gg
+  name: Refrag
+  aliases: []
+  url: refrag.gg
+  taxonomy: learn
+  tags:
+  - analytics
+  category_src:
+  - 数据分析与训练
+  sources:
+  - 清单xlsx
+  tagline: 训练与录像分析平台
+  use: 游戏内训练、对局分析与录像复盘
+  key_params: 会员分档；Core 包含训练和 Coach，Prime 增加二维录像查看器
+  features: 根据对局表现生成个人训练计划
+  language: 英文
+  risk: 第三方工具需 Steam 登录授权，注意授权范围
+  as_of: '2026-11-30'
+  link_status: 已核验·开发者官网
+  audience: 进阶玩家、半职业
+  review: verified
+  verified_note: 开发者官网分别列出 Core 与 Prime 权益。二维录像查看器属于 Prime 权益。
+  review_sources:
+  - https://refrag.gg/
+  - https://wiki.refrag.gg/en/home
 - id: res-steamcommunity-com-app-730-workshop-aim-botz
   name: aim_botz（创意工坊）
   aliases: []
@@ -1506,7 +1527,7 @@ resources:
   as_of: 2026.11 核验
   link_status: 可访问（2026.11 检索核验）
   audience: 想系统训练的玩家
-  review: verified
+  review: ok
 - id: res-youtube-com-3kliksphilip
   name: 3kliksphilip
   aliases: []
@@ -1570,7 +1591,7 @@ resources:
 - id: res-bitskins-com
   name: BitSkins
   aliases: []
-  url: www.bitskins.com
+  url: bitskins.com/blog/bitskins-shutdown/
   taxonomy: market
   tags: []
   category_src:
@@ -1578,19 +1599,19 @@ resources:
   sources:
   - 条目集docx
   - 清单xlsx
-  tagline: 2015 年起的海外老牌饰品市场
+  tagline: 已于 2026 年关闭交易服务的海外饰品市场
   tagline_alt:
     条目集docx: 海外老牌饰品市场（2015 年前后上线）
     清单xlsx: 2015 年起的海外老牌饰品市场
-  use: 饰品买卖、即时出售
+  use: 查阅停运时间与历史资产处理公告
   use_alt:
     条目集docx: 饰品买卖与即时发货交易
     清单xlsx: 饰品买卖、即时出售
-  key_params: 费率以官网实时公示为准
+  key_params: 官方于 5 月 27 日宣布停运。5 月 29 日停止新挂单及报价，6 月 30 日关闭自动购买和物品提取。
   key_params_alt:
     条目集docx: 佣金以官网公示为准
     清单xlsx: 费率以官网实时公示为准
-  features: 老牌运营、多币种
+  features: 官方停运时间表及客服说明
   features_alt:
     条目集docx: 老牌运营、即时发货、丰富筛选
     清单xlsx: 老牌运营、多币种
@@ -1598,23 +1619,26 @@ resources:
   language_alt:
     条目集docx: 英文为主
     清单xlsx: 英文
-  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk: 交易服务已关闭；历史资产问题以官方停运公告为准
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 待复核
+  link_status: 已核验·交易服务已关闭，所列链接为官方公告
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 待复核
-  audience: 海外用户
+  audience: 核对历史平台记录的读者
   audience_alt:
     条目集docx: 海外交易用户
     清单xlsx: 海外用户
-  review: needs_review
+  review: verified
+  verified_note: 官方停运公告取代历史市场首页与旧费率描述。
+  review_sources:
+  - https://bitskins.com/blog/bitskins-shutdown/
 - id: res-buff-163-com
   name: 网易BUFF
   aliases: []
@@ -1655,7 +1679,7 @@ resources:
   use_alt:
     条目集docx: CS2/DOTA2 饰品买卖、寄售与求购
     清单xlsx: 饰品买卖、余额充值、收购变现
-  key_params: 卖家手续费 1%（SVIP 免费）；提现 0.9%
+  key_params: CS2 出售基础费率 1%，出售会员 VIP 五折、SVIP 免交易费；余额提现费 1%，最低 1 元，按元向上取整
   key_params_alt:
     条目集docx: 交易佣金 1%（SVIP 免费）；提现手续费 0.9%
     清单xlsx: 卖家手续费 1%（SVIP 免费）；提现 0.9%
@@ -1671,11 +1695,11 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；曾发生 Steam 红锁事件并由平台赔付，关注第三方交易风险
     清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验（费率为 2026.11 口径）
     清单xlsx: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 已核验·官方规则及帮助中心
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -1683,7 +1707,11 @@ resources:
   audience_alt:
     条目集docx: 国内买家/卖家
     清单xlsx: 习惯一站式生态的老玩家
-  review: conflict
+  review: verified
+  verified_note: 同步核对交易章节时发现两份旧材料的提现费率有误。普通余额提现与提前将订单资金转入余额的“秒提现”分别计费。
+  review_sources:
+  - https://www.c5game.com/wiki/541578202.html
+  - https://www.c5game.com/help/542383255
 - id: res-cs-money
   name: CS.Money
   aliases:
@@ -1798,7 +1826,7 @@ resources:
   use_alt:
     条目集docx: 饰品买卖与跨游戏资产交易
     清单xlsx: 饰品买卖、跨游戏资产管理
-  key_params: 费率以官网实时公示为准
+  key_params: CS2 出售手续费通常为 2%–10%，随饰品流动性而变，部分饰品另有优惠；置换费为 2.5%
   key_params_alt:
     条目集docx: 佣金约 1%–5%（官网口径）；支持 PayPal/Skrill/银行卡/加密货币
     清单xlsx: 费率以官网实时公示为准
@@ -1814,11 +1842,11 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 待复核
+  link_status: 已核验·官方帮助中心
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 待复核
@@ -1826,7 +1854,10 @@ resources:
   audience_alt:
     条目集docx: 海外交易用户、开发者
     清单xlsx: 多游戏资产玩家
-  review: needs_review
+  review: verified
+  verified_note: 官方费率表分别列出 Sell 与 Trade，原材料的 1%–5% 出售价区间已过时。
+  review_sources:
+  - https://support.dmarket.com/hc/en-us/articles/25141430592401-DMarket-Fees
 - id: res-haloskins-com
   name: HaloSkins
   aliases: []
@@ -2005,7 +2036,7 @@ resources:
   use_alt:
     条目集docx: 饰品买卖，欧洲本地化市场
     清单xlsx: 饰品买卖
-  key_params: 费率以官网实时公示为准
+  key_params: 公开出售通常收 15%，私下出售收 7.5%；价值达到 999 欧元的 CS2 饰品分别收 2% 和 1%
   key_params_alt:
     条目集docx: 佣金以官网公示为准；欧元定价
     清单xlsx: 费率以官网实时公示为准
@@ -2021,11 +2052,11 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 待复核
+  link_status: 已核验·官方价目表
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 待复核
@@ -2033,7 +2064,10 @@ resources:
   audience_alt:
     条目集docx: 欧洲交易用户
     清单xlsx: 欧洲用户
-  review: needs_review
+  review: verified
+  verified_note: 官方价目表将普通与私下销售分列，并注明高价 CS2 饰品的含等号门槛。
+  review_sources:
+  - https://skinbaron.de/special/pricelist
 - id: res-skinport-com
   name: Skinport
   aliases: []
@@ -2184,7 +2218,7 @@ resources:
   sources:
   - 条目集docx
   - 清单xlsx
-  tagline: 以卖家 0 费率与饰品租赁为特色的国内交易所
+  tagline: 提供 CS2 饰品买卖与租赁的国内平台
   tagline_alt:
     条目集docx: 国内主流饰品交易平台，主打低费率与饰品租赁
     清单xlsx: 以卖家 0 费率与饰品租赁为特色的国内交易所
@@ -2192,11 +2226,11 @@ resources:
   use_alt:
     条目集docx: 饰品买卖、寄售、租赁与求购撮合
     清单xlsx: 饰品出售、饰品租赁（长租/短租）
-  key_params: 卖家手续费说法不一：条目称卖家 0 费率，第三方称综合交易+提现约 2%–3.1%（随会员/模式）；提现约 1%（单笔 10 元–2 万元）
+  key_params: 官网收费页写明 CS:GO 交易服务费 0%，提现服务费 1%（最低 2 元、按元向上取整）。页面未标生效日期或列出 CS2 当前出售费率。
   key_params_alt:
     条目集docx: 卖家 0 费率；提现手续费 1%（单笔 10 元至 2 万元）
     清单xlsx: 卖家 0 费率；提现约 1%；租赁供需撮合
-  features: 租赁特色玩法、直播间报价联动
+  features: 饰品市场分别设有出售与租赁入口
   features_alt:
     条目集docx: 饰品租赁、2D/3D 检视、批量上架、成交行情查询
     清单xlsx: 租赁特色玩法、直播间报价联动
@@ -2205,11 +2239,11 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验（费率为 2026.11 口径）
     清单xlsx: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 已核验·品牌市场可访问
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -2218,7 +2252,10 @@ resources:
     条目集docx: 国内买家/卖家、低费率与租赁需求用户
     清单xlsx: 出租与出售双需求用户
   review: needs_review
-  verified_note: 未能从官方公告核实，保留 needs_review。
+  verified_note: 市场与租赁入口可确认。保留待核，尚缺明确适用于当前 CS2 出售业务的官方费率，已撤下第三方综合费率及无据的提现限额。
+  review_sources:
+  - https://www.youpin898.com/
+  - https://h5.youpin898.com/pc/chargeStandard.html
 - id: res-5eplay-com-arena-5eplay-com
   name: 5E 对战平台
   aliases: []
@@ -2775,7 +2812,7 @@ resources:
   as_of: 2026.11 核验
   link_status: 可访问（2026.11 抽检）
   audience: 磨损党、交易者
-  review: verified
+  review: ok
 - id: res-csgoskins-gg
   name: csgoskins.gg
   aliases: []
@@ -2904,19 +2941,19 @@ resources:
   sources:
   - 条目集docx
   - 清单xlsx
-  tagline: 市场价差与折扣查询工具集
+  tagline: Steam 社区库存估值与集换式卡牌查询工具集
   tagline_alt:
     条目集docx: Steam 市场价差与库存辅助工具集
     清单xlsx: 市场价差与折扣查询工具集
-  use: 差价扫描、折扣物品查询
+  use: 查询 Steam 库存物品估值、卡牌套装价格
   use_alt:
     条目集docx: 市场差价扫描、库存估价
     清单xlsx: 差价扫描、折扣物品查询
-  key_params: 免费网页工具
+  key_params: Item Value Sorter 按市场价格排序，支持按物品类型筛选
   key_params_alt:
     条目集docx: 基于 Steam 市场公开数据
     清单xlsx: 免费网页工具
-  features: 轻量、免安装
+  features: 网页版估值与卡牌套装查询
   features_alt:
     条目集docx: 价差列表、库存总值估算
     清单xlsx: 轻量、免安装
@@ -2925,19 +2962,23 @@ resources:
   risk_alt:
     条目集docx: 行情数据仅供参考
     清单xlsx: 数据可能滞后，决策自行判断
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 待复核
+  link_status: 已核验·工具目录与库存估值页
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 待复核
-  audience: 搬砖用户
+  audience: 查询库存估值或收集卡牌的玩家
   audience_alt:
     条目集docx: 商人、Steam 市场用户
     清单xlsx: 搬砖用户
-  review: needs_review
+  review: verified
+  verified_note: 官网目录与估值页确认产品用途，已移除未获支持的“折扣物品”和“差价扫描”描述。
+  review_sources:
+  - https://steam.tools/
+  - https://steam.tools/itemvalue/
 - id: res-steamcommunity-com-market-steam
   name: Steam 社区市场
   aliases: []
@@ -3143,16 +3184,19 @@ resources:
   - 开箱类
   sources:
   - 清单xlsx
-  tagline: 2026 年活跃的开箱/对战站
-  use: 开箱、Case Battle、升级
-  key_params: 自称 2026 最佳（营销口径，自行甄别）
-  features: 免费盒活动
+  tagline: 第三方综合盲盒网站
+  use: 记录第三方盲盒网站的产品形态
+  key_params: 覆盖实物等奖品，与 Valve 游戏内开箱分属不同服务
+  features: 公开页面展示多品类盲盒
   language: 英文
   risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
-  as_of: 2026-11 核验在线
-  link_status: 待复核（本轮检索未获独立运营证据）
+  as_of: '2026-11-30'
+  link_status: 已核验·可访问品牌页面
   audience: 仅限成年用户（生态记录，不作推荐）
   review: verified
+  verified_note: 官网可辨识品牌和商品类型，仅核对公开页面，未验证履约、奖品或资金情况。
+  review_sources:
+  - https://cases.gg/
 - id: res-clash-gg
   name: Clash.gg
   aliases: []
@@ -3293,44 +3337,57 @@ resources:
   review: conflict
 - id: res-csgotrader-app
   name: CSGO Trader（CS2 Trader）
-  aliases: []
-  url: csgotrader.app
-  taxonomy: risky
-  tags: []
-  category_src:
-  - 商人工具（独立）
-  sources:
-  - 条目集docx
-  tagline: 开源交易者浏览器扩展（价格标注/报价管理/批量操作；2026.11 补充收录）
-  use: 库存与报价页价格叠加、利润计算、批量上架
-  key_params: Chrome/Edge/Firefox；开源（github.com/gergelyszabo94/csgo-trader-extension）；v3.7（2026.9 更新）；Chrome 商店 40 万+ 安装
-  features: 磨损与多普勒相位显示、批量上架、交易锁倒计时、SteamRep 骗子标记、多价格源（Steam/CS.MONEY/Bitskins/LOOT.FARM/CSGO.TM）
-  language: 英文为主（含多语言翻译）
-  risk: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
-  as_of: 2026.11 核验
-  link_status: 可访问（2026.11 抽检）
-  audience: 商人、高频交易者
-  review: ok
-- id: res-csgotrader-app-csgo-trader
-  name: CSGO Trader 扩展
-  aliases: []
+  aliases:
+  - CSGO Trader 扩展
   url: csgotrader.app
   taxonomy: risky
   tags: []
   category_src:
   - 商人工具
+  - 商人工具（独立）
   sources:
+  - 条目集docx
   - 清单xlsx
-  tagline: Steam 交易增强浏览器扩展
-  use: 报价增强、比价、批量操作
-  key_params: 开源项目（GitHub 可查源码）
-  features: 价格图表、报价模板
+  tagline: 开源的 Steam 库存与交易报价浏览器扩展
+  tagline_alt:
+    条目集docx: 开源交易者浏览器扩展（价格标注/报价管理/批量操作；2026.11 补充收录）
+    清单xlsx: Steam 交易增强浏览器扩展
+  use: 查看库存与报价估值、批量上架
+  use_alt:
+    条目集docx: 库存与报价页价格叠加、利润计算、批量上架
+    清单xlsx: 报价增强、比价、批量操作
+  key_params: 开发者列有 Chrome、Edge 和 Firefox 的扩展商店入口
+  key_params_alt:
+    条目集docx: Chrome/Edge/Firefox；开源（github.com/gergelyszabo94/csgo-trader-extension）；v3.7（2026.9 更新）；Chrome 商店 40 万+ 安装
+    清单xlsx: 开源项目（GitHub 可查源码）
+  features: 展示磨损、图案编号和报价物品价值
+  features_alt:
+    条目集docx: 磨损与多普勒相位显示、批量上架、交易锁倒计时、SteamRep 骗子标记、多价格源（Steam/CS.MONEY/Bitskins/LOOT.FARM/CSGO.TM）
+    清单xlsx: 价格图表、报价模板
   language: 英文
+  language_alt:
+    条目集docx: 英文为主（含多语言翻译）
+    清单xlsx: 英文
   risk: 需确认符合各平台用户协议，存在账号风险；浏览器扩展需谨慎授权权限
-  as_of: 2026-11 复核
-  link_status: 待复核
+  risk_alt:
+    条目集docx: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
+    清单xlsx: 需确认符合各平台用户协议，存在账号风险；浏览器扩展需谨慎授权权限
+  as_of: '2026-11-30'
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·开发者官网
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
   audience: 饰品商人
-  review: needs_review
+  audience_alt:
+    条目集docx: 商人、高频交易者
+    清单xlsx: 饰品商人
+  review: verified
+  verified_note: 两份材料均指向同一开发者网站，已合并“CSGO Trader 扩展”与“CSGO Trader（CS2 Trader）”并保留两份来源。
+  review_sources:
+  - https://csgotrader.app/
 - id: res-daddyskins-com
   name: DaddySkins
   aliases: []
@@ -3764,15 +3821,15 @@ resources:
   tagline_alt:
     条目集docx: Steam 交易增强扩展（批量出售/库存估值/比价）
     清单xlsx: 库存批量管理扩展
-  use: 批量上架/下架、快速报价
+  use: 估算库存物品价值并比较市场报价
   use_alt:
     条目集docx: 批量上架出售、库存估值、跨市场比价
     清单xlsx: 批量上架/下架、快速报价
-  key_params: 装机量大的老扩展
+  key_params: 免费 Steam 浏览器扩展，发布者官网提供 Chrome 商店入口
   key_params_alt:
     条目集docx: Chrome/Edge 等浏览器扩展；与 Market.CSGO、SteamRep 数据集成（扩展商店披露口径）
     清单xlsx: 装机量大的老扩展
-  features: 批量发送报价
+  features: 库存价格概览与多件物品选择
   features_alt:
     条目集docx: 批量出售、库存总估值、多市场价格对比、交易通知与快速接受
     清单xlsx: 批量发送报价
@@ -3784,11 +3841,11 @@ resources:
   risk_alt:
     条目集docx: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
     清单xlsx: 需确认符合各平台用户协议，存在账号风险；浏览器扩展需谨慎授权权限
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 待复核
+  link_status: 已核验·扩展发布者官网
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 待复核
@@ -3796,7 +3853,10 @@ resources:
   audience_alt:
     条目集docx: 商人、库存管理用户
     清单xlsx: 饰品商人
-  review: needs_review
+  review: verified
+  verified_note: 核对发布者页面列出的库存与估价功能，删除未注明时间或来源的装机量及外部数据整合描述。
+  review_sources:
+  - https://steaminventoryhelper.com/
 - id: res-steampp-net
   name: Watt Toolkit（原 Steam++）
   aliases: []
@@ -3847,16 +3907,19 @@ resources:
   - 开箱类
   sources:
   - 清单xlsx
-  tagline: 老牌站点，2026-11 未检索到活跃运营证据
-  use: 开箱（历史）
-  key_params: 状态存疑，谨慎对待
-  features: —
+  tagline: 原域名已转向其他品牌的第三方开箱站历史记录
+  use: 辨识历史品牌与域名变更
+  key_params: 原域名 HTTP 响应返回 301 并指向 clash.gg；该地址已不提供 WTFSkins 的独立页面
+  features: 历史域名记录
   language: 英文
   risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
-  as_of: 2026-11 未获活跃证据
-  link_status: 存疑·待复核
+  as_of: '2026-11-30'
+  link_status: 历史域名·返回 HTTP 301，跳转至其他品牌
   audience: 仅限成年用户（生态记录，不作推荐）
-  review: needs_review
+  review: verified
+  verified_note: 直接核对原域名的 HTTP 状态及 Location 响应头；没有据此推断停运日期、运营主体或资金处置。
+  review_sources:
+  - https://wtfskins.com/
 - id: res-zbt-com
   name: ZBT（扎比特社区）
   aliases:

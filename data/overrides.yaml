@@ -1,45 +1,62 @@
 # Manual corrections applied after merge (verified by web search 2026-11-30).
 # Format: patch: {id: {field: value}} ; add: [resource...] ; remove: [id...]
-# Every patched entry gets review: verified. `verified_note` records evidence.
+# Only set review explicitly when an editorial decision changes the status.
+# review_sources links to first-party evidence for the 2026-11-30 recheck.
 
 patch:
   res-pvp-wanmei-com:
+    review: verified
     name: 完美世界竞技平台（完美对战平台）
     aliases: [完美对战平台官网, 完美对战平台（完美平台）, 完美世界电竞平台, wmpvp.com]
     key_params: 128 tick 官方服务器；PAC 反作弊；WE Rating 评分体系；平台已全免费运营，大会员/通行证/商城等付费通道已关闭；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化
     verified_note: "冲突修正：全景报告 5.1 的'大会员约19元/月、通行证98/128元'已过时；以官方'全免费运营、付费通道关闭'为准。wmpvp.com 为同一平台域名。"
     as_of: 2026-11-30 联网核验
   res-csstats-gg:
+    review: verified
     key_params: 约 4.12 亿局对局、4500 万+ 玩家、570 万+ VAC 封禁追踪（站点实时统计，2026-11 核验）；旧域名 csgostats.gg 同属该服务
     verified_note: "冲突修正：2.5 亿为旧口径，站点现为约 4.12 亿局。"
     as_of: 2026-11-30 联网核验
   res-haloskins-com:
+    review: verified
     key_params: 卖家佣金标准 3%（促销期常降至 1%）；买家 0% 手续费；充值费 1%–8.5% 随支付方式；提现约 0.5%，以加密货币为主；库存与 C5GAME 深度打通
     verified_note: "冲突修正：删除'在售 50 万+/350 万+'两个互相矛盾的自称数字，改以费率为准（多家第三方评测一致：3%/1%促销）。"
     as_of: 2026-11-30 联网核验（第三方评测口径，以官网为准）
   res-skinport-com:
+    review: verified
     key_params: 卖家费率 8%（单笔 ≥1000 欧元的高价值挂单 6%；私下交易 2%）；买家 0%；提现到银行账户不收平台费；费率已含 VAT
     verified_note: Skinport 官方 Help Center 口径，两源冲突解决：采用 xlsx 数值并补充买家与提现信息。
     as_of: 2026-11-30 联网核验
   res-csfloat-com:
+    review: verified
     key_params: 卖家费率 2%；提现费 0.5%–2.5%（随累计成交额递减，新卖家 2.5%）；用售出款项在站内买皮肤则无提现费；款项约 8 天后可提（受 Steam 交易保护影响）
     verified_note: CSFloat 官方 FAQ 口径。
     as_of: 2026-11-30 联网核验
   res-buff-163-com:
+    review: verified
     key_params: 出售手续费 1.5%（2025/2026 年由 2.5% 下调至 1.5%，全员默认生效）；提现费率约 1%，单笔上限 5 万元
     verified_note: 费率下调事实多源核实；'2026 年 4 月起'的具体生效日期仍需以 BUFF 官方公告确认。
     as_of: 2026-11-30 联网核验
   res-github-com-laihoe-demoparser:
+    review: verified
     name: demoparser2
     aliases: [demoparser]
     url: github.com/LaihoE/demoparser
     key_params: Rust 内核；Python 包 `pip install demoparser2`（PyPI）；JS/WASM 包 `@laihoe/demoparser2`（npm）；GitHub 仓库名为 LaihoE/demoparser（CS2/Source 2），旧 CS:GO 版在 Python-demoparser
     verified_note: 冲突修正：项目名 demoparser2 = 仓库 LaihoE/demoparser，二者为同一项目。
   res-daddyskins-com:
+    review: verified
     link_status: 已核验·在线（2026-11 联网检索核验仍在运营）
     verified_note: 冲突修正：docx '暂缓收录'说法过时，多源确认仍在运营（2016 起）。
   res-cases-gg:
-    link_status: 待复核（本轮检索未获独立运营证据）
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·可访问品牌页面
+    tagline: 第三方综合盲盒网站
+    use: 记录第三方盲盒网站的产品形态
+    features: 公开页面展示多品类盲盒
+    key_params: 覆盖实物等奖品，与 Valve 游戏内开箱分属不同服务
+    verified_note: 官网可辨识品牌和商品类型，仅核对公开页面，未验证履约、奖品或资金情况。
+    review_sources: [https://cases.gg/]
   res-csfloat-com-csfloat-market-checker:
     aliases: [CSFloat Float Checker 扩展, CSFloat 扩展]
     url: github.com/csfloat/extension
@@ -47,9 +64,136 @@ patch:
     aliases: [Yprac 训练地图系列]
     key_params: 创意工坊热门训练图作者系列；免费订阅；包含预瞄（Prefire）、道具练习（Nade Practice）等地图
   res-youpin898-com:
-    key_params: 卖家手续费说法不一：条目称卖家 0 费率，第三方称综合交易+提现约 2%–3.1%（随会员/模式）；提现约 1%（单笔 10 元–2 万元）
-    verified_note: 未能从官方公告核实，保留 needs_review。
+    tagline: 提供 CS2 饰品买卖与租赁的国内平台
+    features: 饰品市场分别设有出售与租赁入口
+    key_params: 官网收费页写明 CS:GO 交易服务费 0%，提现服务费 1%（最低 2 元、按元向上取整）。页面未标生效日期或列出 CS2 当前出售费率。
+    verified_note: 市场与租赁入口可确认。保留待核，尚缺明确适用于当前 CS2 出售业务的官方费率，已撤下第三方综合费率及无据的提现限额。
+    as_of: '2026-11-30'
+    link_status: 已核验·品牌市场可访问
     review: needs_review
+    review_sources: [https://www.youpin898.com/, https://h5.youpin898.com/pc/chargeStandard.html]
+  res-aimlabs-io:
+    url: aimlabs.com
+    taxonomy: learn
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·官网及 Steam 商店页
+    tagline: 可用于 CS2 等 FPS 游戏的瞄准训练软件
+    key_params: Steam 基础版免费，另有可选会员内容
+    features: 任务练习与进度统计
+    risk: 会员内容与免费训练的范围以开发者页面为准
+    verified_note: 原表的 .io 地址已更新为开发者官网；发行商的 Steam 页面列明免费基础版和 CS2 训练场景。
+    review_sources: [https://aimlabs.com/, https://store.steampowered.com/app/714010/Aimlabs/]
+  res-refrag-gg:
+    review: verified
+    taxonomy: learn
+    tags: [analytics]
+    as_of: '2026-11-30'
+    link_status: 已核验·开发者官网
+    use: 游戏内训练、对局分析与录像复盘
+    key_params: 会员分档；Core 包含训练和 Coach，Prime 增加二维录像查看器
+    features: 根据对局表现生成个人训练计划
+    verified_note: 开发者官网分别列出 Core 与 Prime 权益。二维录像查看器属于 Prime 权益。
+    review_sources: [https://refrag.gg/, https://wiki.refrag.gg/en/home]
+  res-github-com-akiver-cs-demo-manager:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·项目官网与源码仓库
+    key_params: 支持 CS2 与 CS:GO 录像，桌面版支持 Windows、macOS 和 Linux
+    risk: 源码采用 MIT 许可，复制或分发时须按许可证保留版权及许可声明
+    verified_note: 项目网站列明支持的平台，代码仓库及许可文件确认开源许可；原材料的“商用需授权”表述已修正。
+    review_sources: [https://cs-demo-manager.com/, https://github.com/akiver/cs-demo-manager, https://github.com/akiver/cs-demo-manager/blob/main/LICENSE]
+  res-cs-asia-championships-cac:
+    url: cac.pwesports.cn
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·主办方专题页
+    tagline: 完美世界电竞主办的 CS 亚洲邀请赛
+    key_params: CAC 2025 届总奖金 100 万美元，其中战队奖金 60 万、选手奖金 40 万。2026 届总奖金也是 100 万美元，参赛战队 16 支。
+    features: 按届查看赛程、参赛队伍与赛果
+    verified_note: 以主办方赛事站替换原表的文字占位。上海市政府赛事信息确认 2025 届奖金构成，完美世界专题确认 2026 届数据。
+    review_sources: [https://cac.pwesports.cn/2026/, https://english.shanghai.gov.cn/en-SportsEvents/20250428/7f684ffb2ce94646a1b03727080c0b14.html]
+  res-starladder-com:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·主办方赛事专题
+    key_params: 2025 布达佩斯 Major 于 11 月 24 日至 12 月 14 日举行
+    verified_note: 主办方专题列有该届赛事日期、队伍及赛程，条目按历史赛事收录。
+    review_sources: [https://major.starladder.com/]
+  res-bitskins-com:
+    url: bitskins.com/blog/bitskins-shutdown/
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·交易服务已关闭，所列链接为官方公告
+    tagline: 已于 2026 年关闭交易服务的海外饰品市场
+    use: 查阅停运时间与历史资产处理公告
+    key_params: 官方于 5 月 27 日宣布停运。5 月 29 日停止新挂单及报价，6 月 30 日关闭自动购买和物品提取。
+    features: 官方停运时间表及客服说明
+    risk: 交易服务已关闭；历史资产问题以官方停运公告为准
+    audience: 核对历史平台记录的读者
+    verified_note: 官方停运公告取代历史市场首页与旧费率描述。
+    review_sources: [https://bitskins.com/blog/bitskins-shutdown/]
+  res-dmarket-com:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·官方帮助中心
+    key_params: CS2 出售手续费通常为 2%–10%，随饰品流动性而变，部分饰品另有优惠；置换费为 2.5%
+    verified_note: 官方费率表分别列出 Sell 与 Trade，原材料的 1%–5% 出售价区间已过时。
+    review_sources: [https://support.dmarket.com/hc/en-us/articles/25141430592401-DMarket-Fees]
+  res-skinbaron-de:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·官方价目表
+    key_params: 公开出售通常收 15%，私下出售收 7.5%；价值达到 999 欧元的 CS2 饰品分别收 2% 和 1%
+    verified_note: 官方价目表将普通与私下销售分列，并注明高价 CS2 饰品的含等号门槛。
+    review_sources: [https://skinbaron.de/special/pricelist]
+  res-c5game-com:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·官方规则及帮助中心
+    key_params: CS2 出售基础费率 1%，出售会员 VIP 五折、SVIP 免交易费；余额提现费 1%，最低 1 元，按元向上取整
+    verified_note: 同步核对交易章节时发现两份旧材料的提现费率有误。普通余额提现与提前将订单资金转入余额的“秒提现”分别计费。
+    review_sources: [https://www.c5game.com/wiki/541578202.html, https://www.c5game.com/help/542383255]
+  res-steam-tools:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·工具目录与库存估值页
+    tagline: Steam 社区库存估值与集换式卡牌查询工具集
+    use: 查询 Steam 库存物品估值、卡牌套装价格
+    key_params: Item Value Sorter 按市场价格排序，支持按物品类型筛选
+    features: 网页版估值与卡牌套装查询
+    audience: 查询库存估值或收集卡牌的玩家
+    verified_note: 官网目录与估值页确认产品用途，已移除未获支持的“折扣物品”和“差价扫描”描述。
+    review_sources: [https://steam.tools/, https://steam.tools/itemvalue/]
+  res-csgotrader-app:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·开发者官网
+    tagline: 开源的 Steam 库存与交易报价浏览器扩展
+    use: 查看库存与报价估值、批量上架
+    key_params: 开发者列有 Chrome、Edge 和 Firefox 的扩展商店入口
+    features: 展示磨损、图案编号和报价物品价值
+    verified_note: 两份材料均指向同一开发者网站，已合并“CSGO Trader 扩展”与“CSGO Trader（CS2 Trader）”并保留两份来源。
+    review_sources: [https://csgotrader.app/]
+  res-steaminventoryhelper-com:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 已核验·扩展发布者官网
+    use: 估算库存物品价值并比较市场报价
+    key_params: 免费 Steam 浏览器扩展，发布者官网提供 Chrome 商店入口
+    features: 库存价格概览与多件物品选择
+    verified_note: 核对发布者页面列出的库存与估价功能，删除未注明时间或来源的装机量及外部数据整合描述。
+    review_sources: [https://steaminventoryhelper.com/]
+  res-wtfskins-com:
+    review: verified
+    as_of: '2026-11-30'
+    link_status: 历史域名·返回 HTTP 301，跳转至其他品牌
+    tagline: 原域名已转向其他品牌的第三方开箱站历史记录
+    use: 辨识历史品牌与域名变更
+    key_params: 原域名 HTTP 响应返回 301 并指向 clash.gg；该地址已不提供 WTFSkins 的独立页面
+    features: 历史域名记录
+    verified_note: 直接核对原域名的 HTTP 状态及 Location 响应头；没有据此推断停运日期、运营主体或资金处置。
+    review_sources: [https://wtfskins.com/]
 
 remove:
   - res-github-com-laihoe-demoparser-demoparser

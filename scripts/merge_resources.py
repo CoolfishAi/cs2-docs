@@ -54,6 +54,9 @@ def host_key(url, name):
     nname = re.sub(r"[\s·_\-（）()]|地图|训练图|系列", "", name.lower())
     if not u or not re.match(r"^[a-z0-9.\-/@_]+$", u) or u in ("steamcommunity.com", "youtube.com"):
         return "name:" + nname
+    if u.rstrip("/") == "csgotrader.app":
+        # Both source documents describe the same browser extension.
+        return "csgotrader.app"
     if any(w.lower() in name.lower() for w in SEPARATE_WORDS):
         # B站 区 pages are the same resource across sources
         if "bilibili" in u and "直播" not in name:
@@ -131,7 +134,7 @@ def main():
                 r[f + "_alt"] = vals
                 if f in ("key_params",):
                     conflicts.append((rid, r["name"], f, vals))
-        r["review"] = "needs_review" if (len(ps) == 1 and False) else ("conflict" if any(c[0] == rid for c in conflicts) else "ok")
+        r["review"] = "conflict" if any(c[0] == rid for c in conflicts) else "ok"
         if "待复核" in r.get("link_status", "") or "存疑" in r.get("link_status", ""):
             r["review"] = "needs_review"
         resources.append(r)
@@ -144,9 +147,7 @@ def main():
         for rid, patch in (ov.get("patch") or {}).items():
             if rid not in idx:
                 print("WARN override id not found:", rid); continue
-            for kf, v in patch.items():
-                idx[rid][kf] = v
-            idx[rid].setdefault("review", "verified") if "review" in patch else idx[rid].__setitem__("review", "verified")
+            idx[rid].update(patch)
         for new in ov.get("add") or []:
             resources.append(new)
         for rid in ov.get("remove") or []:
@@ -155,17 +156,23 @@ def main():
     resources.sort(key=lambda r: (r["taxonomy"], r["id"]))
     with open(os.path.join(OUT, "resources.yaml"), "w", encoding="utf-8") as fh:
         yaml.safe_dump({"taxonomy": TAXONOMY, "resources": resources}, fh, allow_unicode=True, sort_keys=False, width=1000)
-    cols = ["id", "name", "url", "taxonomy", "tags", "tagline", "use", "key_params", "features", "language", "risk", "as_of", "link_status", "audience", "review", "sources"]
+    cols = ["id", "name", "url", "taxonomy", "tags", "tagline", "use", "key_params", "features", "language", "risk", "as_of", "link_status", "audience", "review", "sources", "verified_note", "review_sources"]
     with open(os.path.join(OUT, "resources.csv"), "w", encoding="utf-8-sig", newline="") as fh:
         w = csv.writer(fh); w.writerow(cols)
         for r in resources:
             w.writerow([";".join(r[c]) if isinstance(r.get(c), list) else r.get(c, "") for c in cols])
     with open(os.path.join(OUT, "conflicts.md"), "w", encoding="utf-8") as fh:
-        fh.write("# 合并冲突清单（自动生成）\n\n两份来源对同一资源的同一字段说法不同：\n\n")
+        fh.write("# 合并冲突清单（自动生成）\n\n以下保留两份历史材料的原始字段差异。已有本轮核查依据的记录同时列出现行口径。\n\n")
+        final = {r["id"]: r for r in resources}
         for rid, n, f, vals in conflicts:
             fh.write(f"## {n} (`{rid}`) · 字段 `{f}`\n")
             for s, v in vals.items():
                 fh.write(f"- **{s}**：{v}\n")
+            current = final.get(rid, {})
+            if current.get("review_sources"):
+                fh.write(f"- **核查结果（{current['as_of']}，{current['review']}）**：{current[f]}\n")
+                for i, url in enumerate(current["review_sources"], 1):
+                    fh.write(f"- [一手来源 {i}]({url})\n")
             fh.write("\n")
         both = [r for r in resources if len(r.get("sources", [])) == 2]
         fh.write(f"\n---\n统计：合并后 {len(resources)} 条；两源都有 {len(both)}；仅 docx {sum(1 for r in resources if r.get('sources') == ['条目集docx'])}；仅 xlsx {sum(1 for r in resources if r.get('sources') == ['清单xlsx'])}。\n")

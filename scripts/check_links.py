@@ -3,6 +3,7 @@ Reads data/resources.yaml, writes data/link_report.csv. Non-HTTP entries are ski
 Anti-bot blocks (403/429/503) are reported as 'blocked', NOT as dead - verify manually."""
 import re, csv, os, sys, yaml, requests
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlsplit
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 res = yaml.safe_load(open(os.path.join(ROOT, "data", "resources.yaml"), encoding="utf-8"))["resources"]
@@ -18,10 +19,12 @@ def check(r):
     u = norm(r["url"])
     if not u: return (r["id"], r["url"], "skip", "")
     try:
-        resp = requests.get(u, headers=H, timeout=15, allow_redirects=True)
-        c = resp.status_code
-        st = "ok" if c < 400 else ("blocked" if c in (401, 403, 429, 503) else "dead")
-        return (r["id"], u, st, c)
+        with requests.get(u, headers=H, timeout=15, allow_redirects=True, stream=True) as resp:
+            c = resp.status_code
+            if resp.history and urlsplit(resp.url).hostname.removeprefix("www.") != urlsplit(u).hostname.removeprefix("www."):
+                return (r["id"], u, "redirect", f"{resp.history[0].status_code} → {resp.url} ({c})")
+            st = "ok" if c < 400 else ("blocked" if c in (401, 403, 429, 503) else "dead")
+            return (r["id"], u, st, c)
     except Exception as e:
         return (r["id"], u, "error", type(e).__name__)
 
