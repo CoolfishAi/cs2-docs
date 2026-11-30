@@ -2050,7 +2050,7 @@ resources:
     条目集docx: 国内买家/卖家
     清单xlsx: 追求零费率的卖家
   review: needs_review
-  verified_note: 2026-11-30 已用浏览器打开开发者在 App Store 所列的官网。2024-04-21 版服务协议第 8.2、8.3 条说明部分服务收费，标准变更会在相应服务页面公告。本次仅核验公开页面，未实测成交或提现到账。
+  verified_note: 2026-11-30 已用浏览器打开开发者在 App Store 所列的官网。Apple 官方产品页显示 R8Game 当前版本 4.7.0，更新日期为 2026-11-26，版本历史保留上架补贴和积分抵扣提现手续费的说明。2024-04-21 版服务协议第 8.2、8.3 条说明部分服务收费，标准变更会在相应服务页面公告。本次仅核验公开页面，未实测成交或提现到账。活动起止日期、订单适用条件和活动外常规费率仍未公开明确。
   review_sources:
   - https://r8game.com/
   - https://r8game.com/article?name=fwxy
@@ -2473,7 +2473,7 @@ resources:
   link_status: 历史域名·跳转至 Fragnet Arena
   audience: 欧服休闲竞技玩家
   review: ok
-  verified_note: 本次核对原域名的重定向和目标页面。原条目的免费天梯、反作弊与账号权益在新地址是否延续仍待一手资料说明。
+  verified_note: 本次核对原域名的重定向和目标页面。esportal.com 当前跳转到 Fragnet Arena，目标页可读并明确提供 CS2 与 Dota 2 赛事。原条目的免费天梯、反作弊与账号权益在新地址是否延续仍待一手资料说明。
   review_sources:
   - https://esportal.com/
   - https://arena.fragnet.net/

@@ -17,5 +17,5 @@
 ## 复核记录
 
 - **ESEA**（2026-11-30）：批量检查从原域名跳至 play.esea.net 后收到 403，独立检索读到旧站迁移提示，并核对 FACEIT 的档案说明与联赛指南。 [来源 1](https://play.esea.net/) · [来源 2](https://support.faceit.com/hc/en-us/articles/9717865214620-What-happens-to-the-ESEA-site-and-my-profile) · [来源 3](https://support.faceit.com/hc/en-us/articles/9718325954972-The-complete-guide-to-the-ESEA-League)
-- **Esportal**（2026-11-30）：本次核对原域名的重定向和目标页面。原条目的免费天梯、反作弊与账号权益在新地址是否延续仍待一手资料说明。 [来源 1](https://esportal.com/) · [来源 2](https://arena.fragnet.net/)
+- **Esportal**（2026-11-30）：本次核对原域名的重定向和目标页面。esportal.com 当前跳转到 Fragnet Arena，目标页可读并明确提供 CS2 与 Dota 2 赛事。原条目的免费天梯、反作弊与账号权益在新地址是否延续仍待一手资料说明。 [来源 1](https://esportal.com/) · [来源 2](https://arena.fragnet.net/)
 - **FACEIT**（2026-11-30）：按平台首页和 CS2 等级说明核对匹配及段位。旧材料的会员价格、用户数和服务器刷新率缺少同期官方依据，已移出当前参数。 [来源 1](https://www.faceit.com/en) · [来源 2](https://support.faceit.com/hc/en-us/articles/10525200579740-FACEIT-CS2-Elo-and-skill-levels)

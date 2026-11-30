@@ -4,7 +4,7 @@
   "k": 3,
   "coverable": 141,
   "task_coverable": 143,
-  "corpus_sha256": "97793bc8fa5d8643296b45e2882d5dded95b30ab7ac0cadd339a691b98af530d",
+  "corpus_sha256": "46135f02da7e5b8359f44e5d05e4f29321ce2bd273a29c9df3c9978d2fc091fb",
   "questions_sha256": "069864ad9516f72b8d7b1ef5561320bcc4e6584b2cb93d9d52457e526b19796a",
   "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
   "metrics": {

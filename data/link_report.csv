@@ -63,7 +63,7 @@ res-dmarket-com,https://www.dmarket.com,ok,200,2026-11-30
 res-haloskins-com,https://haloskins.com,blocked,403,2026-11-30
 res-igxe-cn,https://www.igxe.cn,ok,200,2026-11-30
 res-market-csgo-com,https://market.csgo.com,ok,200,2026-11-30
-res-r8game-com,https://r8game.com,error,ConnectionError,2026-11-30
+res-r8game-com,https://r8game.com,ok,200,2026-11-30
 res-skinbaron-de,https://skinbaron.de,ok,200,2026-11-30
 res-skinport-com,https://skinport.com,ok,200,2026-11-30
 res-skinsmonkey-com,https://skinsmonkey.com,ok,200,2026-11-30
@@ -97,7 +97,7 @@ res-pricempire-com,https://pricempire.com,ok,200,2026-11-30
 res-steam-tools,https://steam.tools,ok,200,2026-11-30
 res-steamcommunity-com-market-steam,https://steamcommunity.com/market,ok,200,2026-11-30
 res-steamdb-info,https://steamdb.info,blocked,403,2026-11-30
-res-steamdt-com,https://steamdt.com,ok,200,2026-11-30
+res-steamdt-com,https://steamdt.com,error,ReadTimeout,2026-11-30
 res-store-steampowered-com-app-730,https://store.steampowered.com/app/730,ok,200,2026-11-30
 res-youpin898-com-2d-3d,https://www.youpin898.com,ok,200,2026-11-30
 res-88dog-com,https://88dog.com,ok,200,2026-11-30
