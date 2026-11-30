@@ -1,0 +1,59 @@
+# Manual corrections applied after merge (verified by web search 2026-11-30).
+# Format: patch: {id: {field: value}} ; add: [resource...] ; remove: [id...]
+# Every patched entry gets review: verified. `verified_note` records evidence.
+
+patch:
+  res-pvp-wanmei-com:
+    name: 完美世界竞技平台（完美对战平台）
+    aliases: [完美对战平台官网, 完美对战平台（完美平台）, 完美世界电竞平台, wmpvp.com]
+    key_params: 128 tick 官方服务器；PAC 反作弊；WE Rating 评分体系；平台已全免费运营，大会员/通行证/商城等付费通道已关闭；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化
+    verified_note: "冲突修正：全景报告 5.1 的'大会员约19元/月、通行证98/128元'已过时；以官方'全免费运营、付费通道关闭'为准。wmpvp.com 为同一平台域名。"
+    as_of: 2026-11-30 联网核验
+  res-csstats-gg:
+    key_params: 约 4.12 亿局对局、4500 万+ 玩家、570 万+ VAC 封禁追踪（站点实时统计，2026-11 核验）；旧域名 csgostats.gg 同属该服务
+    verified_note: "冲突修正：2.5 亿为旧口径，站点现为约 4.12 亿局。"
+    as_of: 2026-11-30 联网核验
+  res-haloskins-com:
+    key_params: 卖家佣金标准 3%（促销期常降至 1%）；买家 0% 手续费；充值费 1%–8.5% 随支付方式；提现约 0.5%，以加密货币为主；库存与 C5GAME 深度打通
+    verified_note: "冲突修正：删除'在售 50 万+/350 万+'两个互相矛盾的自称数字，改以费率为准（多家第三方评测一致：3%/1%促销）。"
+    as_of: 2026-11-30 联网核验（第三方评测口径，以官网为准）
+  res-skinport-com:
+    key_params: 卖家费率 8%（单笔 ≥1000 欧元的高价值挂单 6%；私下交易 2%）；买家 0%；提现到银行账户不收平台费；费率已含 VAT
+    verified_note: Skinport 官方 Help Center 口径，两源冲突解决：采用 xlsx 数值并补充买家与提现信息。
+    as_of: 2026-11-30 联网核验
+  res-csfloat-com:
+    key_params: 卖家费率 2%；提现费 0.5%–2.5%（随累计成交额递减，新卖家 2.5%）；用售出款项在站内买皮肤则无提现费；款项约 8 天后可提（受 Steam 交易保护影响）
+    verified_note: CSFloat 官方 FAQ 口径。
+    as_of: 2026-11-30 联网核验
+  res-buff-163-com:
+    key_params: 出售手续费 1.5%（2025/2026 年由 2.5% 下调至 1.5%，全员默认生效）；提现费率约 1%，单笔上限 5 万元
+    verified_note: 费率下调事实多源核实；'2026 年 4 月起'的具体生效日期仍需以 BUFF 官方公告确认。
+    as_of: 2026-11-30 联网核验
+  res-github-com-laihoe-demoparser:
+    name: demoparser2
+    aliases: [demoparser]
+    url: github.com/LaihoE/demoparser
+    key_params: Rust 内核；Python 包 `pip install demoparser2`（PyPI）；JS/WASM 包 `@laihoe/demoparser2`（npm）；GitHub 仓库名为 LaihoE/demoparser（CS2/Source 2），旧 CS:GO 版在 Python-demoparser
+    verified_note: 冲突修正：项目名 demoparser2 = 仓库 LaihoE/demoparser，二者为同一项目。
+  res-daddyskins-com:
+    link_status: 已核验·在线（2026-11 联网检索核验仍在运营）
+    verified_note: 冲突修正：docx '暂缓收录'说法过时，多源确认仍在运营（2016 起）。
+  res-cases-gg:
+    link_status: 待复核（本轮检索未获独立运营证据）
+  res-csfloat-com-csfloat-market-checker:
+    aliases: [CSFloat Float Checker 扩展, CSFloat 扩展]
+    url: github.com/csfloat/extension
+  res-steamcommunity-com-yprac:
+    aliases: [Yprac 训练地图系列]
+    key_params: 创意工坊热门训练图作者系列；免费订阅；包含预瞄（Prefire）、道具练习（Nade Practice）等地图
+  res-youpin898-com:
+    key_params: 卖家手续费说法不一：条目称卖家 0 费率，第三方称综合交易+提现约 2%–3.1%（随会员/模式）；提现约 1%（单笔 10 元–2 万元）
+    verified_note: 未能从官方公告核实，保留 needs_review。
+    review: needs_review
+
+remove:
+  - res-github-com-laihoe-demoparser-demoparser
+  - res-steamcommunity-com-yprac-yprac
+  - res-github-com-csfloat-extension
+
+add: []

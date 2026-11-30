@@ -1,0 +1,3909 @@
+taxonomy:
+  official: 官方资料源
+  esports: 电竞赛事与资讯
+  market: 饰品经济·交易平台
+  pricing: 饰品经济·行情与检视
+  risky: 饰品经济·高风险类别
+  match: 对战平台
+  learn: 机制与攻略
+  analytics: 数据分析与复盘
+  dev: 开发者与API
+  community: 社区与内容
+resources:
+- id: res-aimlabs-io
+  name: Aimlabs
+  aliases: []
+  url: aimlabs.io
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据分析与训练
+  sources:
+  - 清单xlsx
+  tagline: 枪法训练软件（含 CS2 任务）
+  use: 每日枪法训练
+  key_params: 免费+订阅（以官网为准）
+  features: 任务化训练、Steam 版可用
+  language: 英文
+  risk: 第三方工具需 Steam 登录授权，注意授权范围
+  as_of: 2026-11 复核
+  link_status: 待复核
+  audience: 枪法练习者
+  review: needs_review
+- id: res-blitz-gg
+  name: BLITZ.GG
+  aliases: []
+  url: blitz.gg
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  tagline: 对局数据与辅助应用
+  use: 实时对局数据与玩家查询
+  key_params: 桌面应用 + 网页
+  features: 实时对局数据、玩家查询
+  language: 英文
+  risk: 辅助应用需确认符合平台用户协议
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 进阶玩家
+  review: ok
+- id: res-csstats-gg
+  name: csstats.gg
+  aliases: []
+  url: csstats.gg
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据分析与训练
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 大规模战绩统计站
+  tagline_alt:
+    条目集docx: 大样本个人战绩统计站
+    清单xlsx: 大规模战绩统计站
+  use: 战绩查询、武器统计
+  use_alt:
+    条目集docx: 生涯统计与武器数据查询
+    清单xlsx: 战绩查询、武器统计
+  key_params: 约 4.12 亿局对局、4500 万+ 玩家、570 万+ VAC 封禁追踪（站点实时统计，2026-11 核验）；旧域名 csgostats.gg 同属该服务
+  key_params_alt:
+    条目集docx: 收录 2.5 亿+ 对局（2026.11 口径）
+    清单xlsx: 4.12 亿+ 局、4510 万+ 玩家、570 万+ VAC 封禁追踪（2026-11 核验）；旧域名 csgostats.gg 同属该服务
+  features: 海量样本、免登录基础查询
+  features_alt:
+    条目集docx: 生涯统计、武器数据、排行榜
+    清单xlsx: 海量样本、免登录基础查询
+  language: 英文
+  risk: 第三方工具需 Steam 登录授权，注意授权范围
+  risk_alt:
+    条目集docx: 公开数据统计，仅供参考
+    清单xlsx: 第三方工具需 Steam 登录授权，注意授权范围
+  as_of: 2026-11-30 联网核验
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 战绩党
+  audience_alt:
+    条目集docx: 数据向玩家
+    清单xlsx: 战绩党
+  review: verified
+  verified_note: 冲突修正：2.5 亿为旧口径，站点现为约 4.12 亿局。
+- id: res-faceit-com-faceit
+  name: FACEIT 数据面板
+  aliases: []
+  url: www.faceit.com
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  tagline: FACEIT 对局与生涯数据查看（官方页与第三方面板生态）
+  use: FACEIT 对局统计与 ELO 跟踪
+  key_params: 官方 API 支撑的第三方生态丰富
+  features: 对局统计、ELO 跟踪
+  language: 英文
+  risk: 第三方面板请甄别来源
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: FACEIT 用户
+  review: ok
+- id: res-github-com-akiver-cs-demo-manager
+  name: CS Demo Manager
+  aliases: []
+  url: github.com/akiver/cs-demo-manager
+  taxonomy: analytics
+  tags:
+  - dev
+  category_src:
+  - 开发者与 API
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 开源录像管理与复盘桌面应用
+  tagline_alt:
+    条目集docx: 开源 Demo 分析与回放管理桌面应用
+    清单xlsx: 开源录像管理与复盘桌面应用
+  use: demo 播放、回合剪辑、统计
+  use_alt:
+    条目集docx: Demo 管理、回合/击杀时间线分析、统计导出
+    清单xlsx: demo 播放、回合剪辑、统计
+  key_params: 支持 CS2/CSGO
+  key_params_alt:
+    条目集docx: Windows/macOS/Linux；开源项目
+    清单xlsx: 支持 CS2/CSGO
+  features: 跨平台桌面端、开源免费
+  features_alt:
+    条目集docx: Demo 管理、回合与击杀时间线、统计导出
+    清单xlsx: 跨平台桌面端、开源免费
+  language: 英文
+  language_alt:
+    条目集docx: 英文（开源社区）
+    清单xlsx: 英文
+  risk: 商用需授权；遵守接口速率限制与数据使用条款
+  risk_alt:
+    条目集docx: 开源项目，自行部署使用
+    清单xlsx: 商用需授权；遵守接口速率限制与数据使用条款
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 待复核
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
+  audience: 教练、内容创作者
+  audience_alt:
+    条目集docx: 战术分析者、教练
+    清单xlsx: 教练、内容创作者
+  review: needs_review
+- id: res-github-com-laihoe-demoparser
+  name: demoparser2
+  aliases:
+  - demoparser
+  url: github.com/LaihoE/demoparser
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  tagline: 高性能 Demo 解析库（Rust + Python 绑定）
+  use: 快速解析 Demo 并抽取字段
+  key_params: Rust 内核；Python 包 `pip install demoparser2`（PyPI）；JS/WASM 包 `@laihoe/demoparser2`（npm）；GitHub 仓库名为 LaihoE/demoparser（CS2/Source 2），旧 CS:GO 版在 Python-demoparser
+  features: 高性能解析、字段丰富
+  language: 英文
+  risk: 开源项目
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检，网络波动）
+  audience: 数据工程师、开发者
+  review: verified
+  verified_note: 冲突修正：项目名 demoparser2 = 仓库 LaihoE/demoparser，二者为同一项目。
+- id: res-github-com-pnxenopoulos-awpy
+  name: awpy
+  aliases: []
+  url: github.com/pnxenopoulos/awpy
+  taxonomy: analytics
+  tags:
+  - dev
+  category_src:
+  - 开发者与 API
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 开源 CS2 demo 解析与战术分析 Python 库
+  tagline_alt:
+    条目集docx: 开源 CS2 Demo 解析与 Python 分析库
+    清单xlsx: 开源 CS2 demo 解析与战术分析 Python 库
+  use: 解析 demo、提取回合/击杀/道具数据
+  use_alt:
+    条目集docx: tick 级数据抽取与统计建模
+    清单xlsx: 解析 demo、提取回合/击杀/道具数据
+  key_params: 配套 ESTA 数据集（前期调研）
+  key_params_alt:
+    条目集docx: pip 安装；配套 ESTA 数据集
+    清单xlsx: 配套 ESTA 数据集（前期调研）
+  features: 学术引用多、社区活跃
+  features_alt:
+    条目集docx: tick 级数据抽取、统计建模示例
+    清单xlsx: 学术引用多、社区活跃
+  language: 英文
+  language_alt:
+    条目集docx: 英文（Python）
+    清单xlsx: 英文
+  risk: 商用需授权；遵守接口速率限制与数据使用条款
+  risk_alt:
+    条目集docx: 面向研究用途，遵守数据来源规范
+    清单xlsx: 商用需授权；遵守接口速率限制与数据使用条款
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 数据科学家、教练
+  audience_alt:
+    条目集docx: 数据分析师、科研者
+    清单xlsx: 数据科学家、教练
+  review: conflict
+- id: res-github-com-steamre-steamkit
+  name: SteamKit
+  aliases: []
+  url: github.com/SteamRE/SteamKit
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  tagline: .NET Steam 协议开源库
+  use: Steam 网络协议实现与机器人开发基础
+  key_params: C#/.NET；开源项目
+  features: Steam 网络协议实现、机器人开发基础
+  language: 英文
+  risk: 需遵守 Steam 开发者条款，滥用有账号风险
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 开发者
+  review: ok
+- id: res-leetify-com
+  name: Leetify
+  aliases: []
+  url: leetify.com
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据分析与训练
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 个人对局数据平台（四维评分）
+  tagline_alt:
+    条目集docx: 个人对局数据与训练分析平台
+    清单xlsx: 个人对局数据平台（四维评分）
+  use: 复盘瞄准/道具/经济/位置表现
+  use_alt:
+    条目集docx: 对局复盘与水平诊断
+    清单xlsx: 复盘瞄准/道具/经济/位置表现
+  key_params: 四维评分体系（前期调研）
+  key_params_alt:
+    条目集docx: 四维评分（瞄准/道具/站位/经济）+ 综合评分
+    清单xlsx: 四维评分体系（前期调研）
+  features: 自动解析对局、好友对比
+  features_alt:
+    条目集docx: 对局复盘、好友对比、训练建议
+    清单xlsx: 自动解析对局、好友对比
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 第三方工具需 Steam 登录授权，注意授权范围
+  risk_alt:
+    条目集docx: 数据分析工具，注意账号数据授权范围
+    清单xlsx: 第三方工具需 Steam 登录授权，注意授权范围
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 想系统复盘的玩家
+  audience_alt:
+    条目集docx: 想提升水平的玩家
+    清单xlsx: 想系统复盘的玩家
+  review: conflict
+- id: res-pvp-wanmei-com
+  name: 完美世界竞技平台（完美对战平台）
+  aliases:
+  - 完美对战平台官网
+  - 完美对战平台（完美平台）
+  - 完美世界电竞平台
+  - wmpvp.com
+  url: pvp.wanmei.com
+  taxonomy: analytics
+  tags:
+  - match
+  - official
+  category_src:
+  - 官方资料源
+  - 对战平台
+  - 数据分析与训练
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 国服官方对战平台
+  tagline_alt:
+    条目集docx: 国服官方级第三方对战平台
+    清单xlsx: 国服官方对战平台
+  use: 128tick 服务器对局、PAC 反作弊环境
+  use_alt:
+    条目集docx: 天梯匹配、训练与官方赛事通道
+    清单xlsx: 128tick 服务器对局、PAC 反作弊环境
+  key_params: 128 tick 官方服务器；PAC 反作弊；WE Rating 评分体系；平台已全免费运营，大会员/通行证/商城等付费通道已关闭；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化
+  key_params_alt:
+    条目集docx: 128 tick 服务器；PAC 反作弊；WE Rating 评价体系；会员约 19 元/月（2026.11 口径）
+    清单xlsx: 128tick+PAC 反作弊+WE Rating 评分；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化；2023-09 起关闭大会员等付费渠道（2026-11 第三方整理口径）
+  features: WE Rating 评分、国服天梯、赛事数据中心
+  features_alt:
+    条目集docx: 国服赛事直通、纯净匹配环境、官方联动
+    清单xlsx: WE Rating 评分、国服天梯、赛事数据中心
+  language: 中文
+  risk: 事实基准，以官方最新公告为准
+  risk_alt:
+    条目集docx: 付费会员服务按需订阅；账号绑定注意安全
+    清单xlsx: 事实基准，以官方最新公告为准
+  as_of: 2026-11-30 联网核验
+  as_of_alt:
+    条目集docx: 2026.11 核验（tick 与会员价为 2026.11 口径）
+    清单xlsx: 2026-11 复核（官网口径经第三方核实）
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 国服玩家
+  audience_alt:
+    条目集docx: 国内对战玩家
+    清单xlsx: 国服玩家
+  review: verified
+  verified_note: 冲突修正：全景报告 5.1 的'大会员约19元/月、通行证98/128元'已过时；以官方'全免费运营、付费通道关闭'为准。wmpvp.com 为同一平台域名。
+- id: res-refrag-gg
+  name: Refrag
+  aliases: []
+  url: refrag.gg
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据分析与训练
+  sources:
+  - 清单xlsx
+  tagline: 训练与录像分析平台
+  use: 预设训练、线名单练、复盘
+  key_params: 订阅制（价格以官网为准）
+  features: 职业队同款工具下放
+  language: 英文
+  risk: 第三方工具需 Steam 登录授权，注意授权范围
+  as_of: 2026-11 复核
+  link_status: 待复核
+  audience: 进阶玩家、半职业
+  review: needs_review
+- id: res-scope-gg
+  name: Scope.gg
+  aliases: []
+  url: scope.gg
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据分析与训练
+  sources:
+  - 清单xlsx
+  tagline: CS2 个人数据分析平台（Leetify 同类竞品）
+  use: 对局复盘、错误片段定位、玩家对比
+  key_params: 覆盖表现指标与录像片段回放；基础功能免费+订阅档（以官网为准）
+  features: “错误视频片段”复盘、Profile Checker、选手对比
+  language: 英文
+  risk: 第三方工具需 Steam 登录授权，注意授权范围
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 想深度复盘的玩家
+  review: ok
+- id: res-steamrep-com
+  name: SteamRep
+  aliases: []
+  url: steamrep.com
+  taxonomy: analytics
+  tags: []
+  category_src:
+  - 数据工具与开源项目
+  sources:
+  - 条目集docx
+  tagline: Steam 诈骗记录与声誉查询站
+  use: 交易对象信誉查询
+  key_params: 历史声誉数据库
+  features: 诈骗者标记查询、API
+  language: 英文
+  risk: 近年数据更新有限，仅作辅助参考，不能作为唯一依据
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 交易者
+  review: ok
+- id: res-5eplay-com
+  name: 5EPlay
+  aliases: []
+  url: www.5eplay.com
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区资讯
+  sources:
+  - 条目集docx
+  tagline: 5E 生态资讯与社区站
+  use: 赛事新闻、对战数据与社区讨论
+  key_params: 与 5E 对战平台联动
+  features: 赛事新闻、对战数据、社区
+  language: 中文
+  risk: 社区观点需甄别
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内对战玩家
+  review: ok
+- id: res-bbs-nga-cn
+  name: NGA 玩家社区（CS2 版区）
+  aliases:
+  - NGA 玩家社区（CS2 板块）
+  url: bbs.nga.cn
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区与内容
+  - 社区资讯
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 国内老牌游戏论坛 CS2 板块
+  tagline_alt:
+    条目集docx: 国内核心玩家社区
+    清单xlsx: 国内老牌游戏论坛 CS2 板块
+  use: 攻略、市场讨论
+  use_alt:
+    条目集docx: 版本讨论、攻略与生态话题
+    清单xlsx: 攻略、市场讨论
+  key_params: 中文社区深度讨论
+  key_params_alt:
+    条目集docx: 国内核心玩家聚集地
+    清单xlsx: 中文社区深度讨论
+  features: 帖子质量较高
+  features_alt:
+    条目集docx: 版本讨论、攻略与生态话题
+    清单xlsx: 帖子质量较高
+  language: 中文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 社区观点需甄别
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 中文核心玩家
+  audience_alt:
+    条目集docx: 国内核心玩家
+    清单xlsx: 中文核心玩家
+  review: conflict
+- id: res-bilibili-com
+  name: B 站 CS2 内容区
+  aliases:
+  - Bilibili CS2 区
+  url: www.bilibili.com
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区与内容
+  - 社区资讯
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 国内视频社区 CS2 分区
+  tagline_alt:
+    条目集docx: 国内视频内容生态（教学/赛事/更新解读）
+    清单xlsx: 国内视频社区 CS2 分区
+  use: 赛事直播、攻略视频、开箱视频
+  use_alt:
+    条目集docx: 教学视频、赛事切片与机制解读
+    清单xlsx: 赛事直播、攻略视频、开箱视频
+  key_params: 国内赛事二路直播主流平台
+  key_params_alt:
+    条目集docx: 国内最大视频社区之一
+    清单xlsx: 国内赛事二路直播主流平台
+  features: 弹幕互动、赛事合作
+  features_alt:
+    条目集docx: 教学视频、赛事切片、机制解读
+    清单xlsx: 弹幕互动、赛事合作
+  language: 中文
+  risk: 社区观点仅供决策参考；主播推荐的站点需自行核验
+  risk_alt:
+    条目集docx: 内容质量参差，注意甄别
+    清单xlsx: 社区观点仅供决策参考；主播推荐的站点需自行核验
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 国内视频用户
+  audience_alt:
+    条目集docx: 国内玩家
+    清单xlsx: 国内视频用户
+  review: conflict
+- id: res-github-com-roflmuffin-counterstrikesharp
+  name: CounterStrikeSharp
+  aliases: []
+  url: github.com/roflmuffin/CounterStrikeSharp
+  taxonomy: community
+  tags: []
+  category_src:
+  - 开发者与 API
+  sources:
+  - 清单xlsx
+  tagline: 开源 CS2 服务器插件框架（C#，基于 Metamod:Source）
+  use: 社区服务器插件开发与服务器管理
+  key_params: 需 Metamod:Source 开发版 1467+；CS2 版本更新可能使安装失效
+  features: C# 热加载插件、SimpleAdmin 等生态插件
+  language: 英文
+  risk: 开源软件，部署前核对许可证与服务器合规要求；CS2 版本更新可能导致暂不可用
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 服务器服主、插件作者
+  review: ok
+- id: res-maxjia-com
+  name: MAX+（Max+ 电竞）
+  aliases: []
+  url: www.maxjia.com（应用商店下载）
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区资讯
+  sources:
+  - 条目集docx
+  tagline: 国内电竞数据与社区 APP（原 Dotamax，清枫科技旗下；2026.11 补充收录）
+  use: CS2/DOTA2 等战绩查询、赛事追踪与社区
+  key_params: 覆盖 CS2/DOTA2/LOL/王者荣耀等；战绩查询与天梯排名
+  features: 个人数据雷达图、武器地图资料库、赛事板块与社区
+  language: 中文
+  risk: 战绩查询需绑定账号，注意授权范围
+  as_of: 2026.11 核验（2026.11 补充收录）
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内玩家、赛事关注者
+  review: ok
+- id: res-prosettings-net
+  name: prosettings.net
+  aliases:
+  - ProSettings
+  url: prosettings.net
+  taxonomy: community
+  tags:
+  - learn
+  category_src:
+  - 百科与设置参考
+  - 社区资讯
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 职业选手设置/外设数据库
+  tagline_alt:
+    条目集docx: 职业选手设置数据库
+    清单xlsx: 职业选手设置/外设数据库
+  use: 查询职业选手灵敏度、准星、外设
+  use_alt:
+    条目集docx: 准星/灵敏度/分辨率/外设清单查询
+    清单xlsx: 查询职业选手灵敏度、准星、外设
+  key_params: 数据以选手直播/采访为准
+  key_params_alt:
+    条目集docx: 按选手检索、持续更新
+    清单xlsx: 数据以选手直播/采访为准
+  features: 数据库查询方便
+  features_alt:
+    条目集docx: 职业选手设置库、外设清单
+    清单xlsx: 数据库查询方便
+  language: 英文
+  risk: 第三方整理，可能滞后
+  risk_alt:
+    条目集docx: 仅供参考，需结合自身习惯调整
+    清单xlsx: 第三方整理，可能滞后
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 设置党
+  audience_alt:
+    条目集docx: 想参考职业设置的玩家
+    清单xlsx: 设置党
+  review: conflict
+- id: res-reddit-com-r-globaloffensive
+  name: Reddit r/GlobalOffensive
+  aliases: []
+  url: www.reddit.com/r/GlobalOffensive
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区与内容
+  - 社区资讯
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 最大英文 CS 社区
+  tagline_alt:
+    条目集docx: 全球最大 CS 社区版块
+    清单xlsx: 最大英文 CS 社区
+  use: 新闻讨论、攻略、赛事讨论
+  use_alt:
+    条目集docx: 更新讨论、赛事话题与生态爆料
+    清单xlsx: 新闻讨论、攻略、赛事讨论
+  key_params: 百万级订阅
+  key_params_alt:
+    条目集docx: 英文社区；讨论热度高
+    清单xlsx: 百万级订阅
+  features: 第一时间社区反应
+  features_alt:
+    条目集docx: 更新讨论、赛事话题、爆料与周边生态
+    清单xlsx: 第一时间社区反应
+  language: 英文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 社区观点需甄别
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 检索核验）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 英文社区用户
+  audience_alt:
+    条目集docx: 深度玩家、研究者
+    清单xlsx: 英文社区用户
+  review: conflict
+- id: res-tieba-baidu-com-csgo
+  name: 百度贴吧 CSGO 吧
+  aliases: []
+  url: tieba.baidu.com（搜索 CSGO 吧）
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区资讯
+  sources:
+  - 条目集docx
+  tagline: 国内老牌玩家社区
+  use: 话题讨论、求助与闲聊
+  key_params: 老牌社区，用户基数大
+  features: 话题讨论、求助与闲聊
+  language: 中文
+  risk: 社区观点需甄别
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内玩家
+  review: ok
+- id: res-twitch-tv
+  name: Twitch
+  aliases: []
+  url: www.twitch.tv
+  taxonomy: community
+  tags:
+  - esports
+  category_src:
+  - 直播渠道
+  - 社区与内容
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 全球直播平台（CS2 官方赛事转播）
+  tagline_alt:
+    条目集docx: 海外主直播平台（CS 赛事官方转播主阵地）
+    清单xlsx: 全球直播平台（CS2 官方赛事转播）
+  use: 直播观赛、赛事主频道
+  use_alt:
+    条目集docx: 赛事直播与主播生态
+    清单xlsx: 直播观赛、赛事主频道
+  key_params: Major 等官方英文转播
+  key_params_alt:
+    条目集docx: ESL/BLAST/PGL 等官方赛事频道
+    清单xlsx: Major 等官方英文转播
+  features: 官方频道、观看掉落活动
+  features_alt:
+    条目集docx: 赛事直播、VOD 回放、订阅
+    清单xlsx: 官方频道、观看掉落活动
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 海外平台，访问方式以当地法规为准
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 检索核验）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 国际观赛用户
+  audience_alt:
+    条目集docx: 海外观众、赛事关注者
+    清单xlsx: 国际观赛用户
+  review: conflict
+- id: res-xiaoheihe-cn
+  name: 小黑盒
+  aliases:
+  - 小黑盒（Heybox）
+  url: www.xiaoheihe.cn
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区与内容
+  - 社区资讯
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 国内一站式游戏社区 App（清枫北京科技，备案京ICP备15018522号）
+  tagline_alt:
+    条目集docx: 国内游戏社区与战绩查询平台
+    清单xlsx: 国内一站式游戏社区 App（清枫北京科技，备案京ICP备15018522号）
+  use: 资讯/百科/战绩查询（含 CS2）/社区/商城
+  use_alt:
+    条目集docx: 战绩查询、开黑组队与资讯
+    清单xlsx: 资讯/百科/战绩查询（含 CS2）/社区/商城
+  key_params: 绑定 Steam/Epic/PSN/Xbox/Switch；v1.3.402（2026-11-21 更新）；累计服务数千万玩家
+  key_params_alt:
+    条目集docx: 战绩查询需绑定 Steam
+    清单xlsx: 绑定 Steam/Epic/PSN/Xbox/Switch；v1.3.402（2026-11-21 更新）；累计服务数千万玩家
+  features: 喜加一与史低提醒、CS2 专属社区板块、黑盒工坊
+  features_alt:
+    条目集docx: 战绩查询、开黑组队、资讯
+    清单xlsx: 喜加一与史低提醒、CS2 专属社区板块、黑盒工坊
+  language: 中文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 绑定账号注意授权范围
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 国内综合玩家
+  audience_alt:
+    条目集docx: 国内玩家
+    清单xlsx: 国内综合玩家
+  review: conflict
+- id: res-zhihu-com
+  name: 知乎 CS2 话题
+  aliases: []
+  url: zhihu.com
+  taxonomy: community
+  tags: []
+  category_src:
+  - 社区与内容
+  sources:
+  - 清单xlsx
+  tagline: 中文问答社区 CS2 相关话题
+  use: 科普长文、市场分析
+  key_params: 话题聚合页
+  features: 长文深度内容多
+  language: 中文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 中文百科向读者
+  review: ok
+- id: res-csfloat-com-csfloat-api
+  name: CSFloat API
+  aliases: []
+  url: csfloat.com
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者 API
+  sources:
+  - 条目集docx
+  tagline: CSFloat 市场与检验数据 API
+  use: 挂单与磨损检验数据获取
+  key_params: 授权方式以官方文档为准
+  features: 挂单数据、磨损检验
+  language: 英文
+  risk: 商用需授权；遵守频控与平台条款
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 开发者
+  review: ok
+- id: res-csmarketcap-com-csmarketcap-api
+  name: CSMarketCap API
+  aliases: []
+  url: csmarketcap.com
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者 API
+  sources:
+  - 条目集docx
+  tagline: 市场聚合数据 API
+  use: 市值与价格历史数据获取
+  key_params: 授权方式与套餐以官网为准
+  features: 市值/价格历史数据
+  language: 英文
+  risk: 商用需授权；遵守频控与平台条款
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 开发者、数据团队
+  review: ok
+- id: res-faceit-com-faceit-api
+  name: FACEIT API
+  aliases: []
+  url: www.faceit.com（开发者平台）
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者 API
+  sources:
+  - 条目集docx
+  tagline: FACEIT 数据开放 API
+  use: 对局/选手/锦标赛数据获取
+  key_params: 需申请 API Key；频控以官方文档为准
+  features: 对局/选手/锦标赛数据
+  language: 英文
+  risk: 商用需授权；遵守频控与平台条款
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 开发者、数据团队
+  review: ok
+- id: res-partner-steamgames-com-doc
+  name: Steamworks 文档
+  aliases: []
+  url: partner.steamgames.com/doc
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者与 API
+  sources:
+  - 清单xlsx
+  tagline: Steam 官方开发文档
+  use: 接入 Steam 功能、物品服务
+  key_params: EconItems/Inventory Service 等
+  features: 官方文档一手来源
+  language: 英文
+  risk: 商用需授权；遵守接口速率限制与数据使用条款
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 游戏与工具开发者
+  review: ok
+- id: res-pricempire-com-pricempire-api
+  name: Pricempire API
+  aliases: []
+  url: pricempire.com
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者 API
+  sources:
+  - 条目集docx
+  tagline: 多平台价格聚合 API
+  use: 多市场报价与估值数据获取
+  key_params: API Key + 付费套餐（以官网公示为准）
+  features: 多市场报价、估值
+  language: 英文
+  risk: 商用需授权；遵守频控与平台条款
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 开发者、商人工具开发者
+  review: ok
+- id: res-steamcommunity-com-dev
+  name: Steam Web API
+  aliases: []
+  url: steamcommunity.com/dev
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者 API
+  - 开发者与 API
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: Valve 官方开放接口
+  tagline_alt:
+    条目集docx: Steam 官方开放接口
+    清单xlsx: Valve 官方开放接口
+  use: 拉取玩家/市场/库存数据
+  use_alt:
+    条目集docx: 玩家资料、物品经济、好友等官方接口
+    清单xlsx: 拉取玩家/市场/库存数据
+  key_params: ISteamEconomy 等接口；速率限制
+  key_params_alt:
+    条目集docx: 需申请 API Key；公开接口免费，存在频控（额度以官方文档为准）
+    清单xlsx: ISteamEconomy 等接口；速率限制
+  features: 官方接口、免费
+  features_alt:
+    条目集docx: 玩家资料、物品经济、好友接口族
+    清单xlsx: 官方接口、免费
+  language: 英文
+  language_alt:
+    条目集docx: 英文文档
+    清单xlsx: 英文
+  risk: 商用需授权；遵守接口速率限制与数据使用条款
+  risk_alt:
+    条目集docx: 商用需授权；遵守频控与平台条款
+    清单xlsx: 商用需授权；遵守接口速率限制与数据使用条款
+  as_of: 持续有效
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 持续有效
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 检索核验）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 开发者
+  review: conflict
+- id: res-steamcommunity-com-market
+  name: Steam 市场行情接口（未文档化）
+  aliases: []
+  url: steamcommunity.com/market
+  taxonomy: dev
+  tags: []
+  category_src:
+  - 开发者 API
+  sources:
+  - 条目集docx
+  tagline: 社区市场网页接口（search/render/priceoverview 等）
+  use: 价格概览、挂单列表与销售历史获取
+  key_params: 未官方文档化；频控严格，易触发限流
+  features: 价格概览、挂单列表、销售历史
+  language: 英文
+  risk: 非官方接口，商用需授权；仅限技术研究，注意合规与限流
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 开发者、研究者
+  review: ok
+- id: res-bo3-gg
+  name: bo3.gg
+  aliases: []
+  url: bo3.gg
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事数据
+  sources:
+  - 条目集docx
+  tagline: 赛事比分与战术数据站
+  use: 实时比分、阵容与地图数据追踪
+  key_params: 实时比分与地图池统计
+  features: 比赛追踪、地图池统计、预测
+  language: 英文
+  risk: 预测类信息仅供参考
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 赛事关注者
+  review: ok
+- id: res-cs-asia-championships-cac
+  name: CS Asia Championships（CAC）
+  aliases: []
+  url: 见完美世界电竞平台公告
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  sources:
+  - 清单xlsx
+  tagline: 亚洲高级别 CS2 赛事（完美世界主办）
+  use: 赛程、门票、参赛队信息
+  key_params: 2025 届奖金 100 万美元（前期调研）
+  features: 国内可近距离观赛的顶级赛事
+  language: 中/英
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  link_status: 待复核
+  audience: 国内观赛用户
+  review: needs_review
+- id: res-douyu-com
+  name: 斗鱼直播
+  aliases: []
+  url: www.douyu.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 直播渠道
+  sources:
+  - 条目集docx
+  tagline: 国内直播平台（CS2 赛事与主播生态）
+  use: 赛事直播与主播内容
+  key_params: 赛事直播与主播频道
+  features: 国内赛事转播、主播生态
+  language: 中文
+  risk: 国内平台
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内观众
+  review: ok
+- id: res-dust2-us
+  name: Dust2.us
+  aliases: []
+  url: dust2.us
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  sources:
+  - 清单xlsx
+  tagline: 北美 CS 专精媒体（2017 年起运营）
+  use: 新闻、赛程、战队/社区内容
+  key_params: 域名自 2017 年持续运营；常引用 Esports Charts 数据
+  features: 北美视角报道、社区论坛
+  language: 英文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 北美赛事关注者
+  review: ok
+- id: res-escharts-com
+  name: Esports Charts
+  aliases: []
+  url: escharts.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  - 赛事数据
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 电竞观赛数据统计站（第三方）
+  tagline_alt:
+    条目集docx: 电竞赛事观赛人数统计站
+    清单xlsx: 电竞观赛数据统计站（第三方）
+  use: 观看时长/峰值观众统计
+  use_alt:
+    条目集docx: 赛事热度与观众数据查询
+    清单xlsx: 观看时长/峰值观众统计
+  key_params: 常被媒体引用（如 CS2 2025Q1 Twitch 观看 9916 万小时，居电竞第一）
+  key_params_alt:
+    条目集docx: 峰值观众/平均观众统计
+    清单xlsx: 常被媒体引用（如 CS2 2025Q1 Twitch 观看 9916 万小时，居电竞第一）
+  features: 多平台观赛数据对比
+  features_alt:
+    条目集docx: 赛事热度对比、历史数据
+    清单xlsx: 多平台观赛数据对比
+  language: 英文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 统计口径以站点说明为准
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 赛事运营与分析者
+  audience_alt:
+    条目集docx: 赛事研究者、行业观察者
+    清单xlsx: 赛事运营与分析者
+  review: conflict
+- id: res-gosugamers-net
+  name: GosuGamers（CS2）
+  aliases: []
+  url: www.gosugamers.net
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事数据
+  sources:
+  - 条目集docx
+  tagline: 老牌电竞资讯与比分站
+  use: 多游戏赛事资讯与比分查询
+  key_params: 多游戏赛事覆盖
+  features: 赛事日历、社区预测
+  language: 英文
+  risk: 预测类内容仅供参考
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 赛事关注者
+  review: ok
+- id: res-hltv-org
+  name: HLTV
+  aliases:
+  - HLTV.org
+  url: www.hltv.org
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  - 赛事数据
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: CS 电竞第一门户
+  tagline_alt:
+    条目集docx: CS 电竞核心资讯与数据站
+    清单xlsx: CS 电竞第一门户
+  use: 新闻、赛程、战队/选手排名、数据
+  use_alt:
+    条目集docx: 赛程/比分/排名/选手数据追踪
+    清单xlsx: 新闻、赛程、战队/选手排名、数据
+  key_params: 月访问约 2600 万（前期调研）；世界排名权威
+  key_params_alt:
+    条目集docx: 月访问约 2600 万（2026.11 口径）；世界排名体系
+    清单xlsx: 月访问约 2600 万（前期调研）；世界排名权威
+  features: 独立评分体系、论坛
+  features_alt:
+    条目集docx: 世界排名、Major 专题、赛事 MVP 评选、论坛
+    清单xlsx: 独立评分体系、论坛
+  language: 英文为主
+  language_alt:
+    条目集docx: 英文
+    清单xlsx: 英文为主
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 社区资讯，观点内容需甄别
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 电竞爱好者
+  audience_alt:
+    条目集docx: 赛事关注者、数据研究者
+    清单xlsx: 电竞爱好者
+  review: conflict
+- id: res-huya-com
+  name: 虎牙直播
+  aliases: []
+  url: www.huya.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 直播渠道
+  sources:
+  - 条目集docx
+  tagline: 国内直播平台（CS2 赛事与主播生态）
+  use: 赛事直播与主播内容
+  key_params: 赛事直播与主播频道
+  features: 国内赛事转播、主播生态
+  language: 中文
+  risk: 国内平台
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内观众
+  review: ok
+- id: res-liquipedia-net-counterstrike
+  name: Liquipedia（Counter-Strike）
+  aliases: []
+  url: liquipedia.net/counterstrike
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  - 赛事数据
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 电竞维基（CS 板块）
+  tagline_alt:
+    条目集docx: 电竞维基（赛事/战队/选手结构化条目）
+    清单xlsx: 电竞维基（CS 板块）
+  use: 赛事沿革、战队选手资料、奖金统计
+  use_alt:
+    条目集docx: 赛事信息、战队与选手档案查询
+    清单xlsx: 赛事沿革、战队选手资料、奖金统计
+  key_params: 社区共建、更新快
+  key_params_alt:
+    条目集docx: 社区维护、引用规范
+    清单xlsx: 社区共建、更新快
+  features: 结构化赛事页、人员变动动态
+  features_alt:
+    条目集docx: 赛果存档、转会记录、奖金统计
+    清单xlsx: 结构化赛事页、人员变动动态
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 社区观点与第三方整理内容仅供决策参考
+  risk_alt:
+    条目集docx: 社区 Wiki，关键信息建议交叉核对
+    清单xlsx: 社区观点与第三方整理内容仅供决策参考
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 赛事研究者
+  audience_alt:
+    条目集docx: 赛事研究者、内容创作者
+    清单xlsx: 赛事研究者
+  review: conflict
+- id: res-live-bilibili-com
+  name: B 站直播
+  aliases: []
+  url: live.bilibili.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 直播渠道
+  sources:
+  - 条目集docx
+  tagline: 国内赛事直播主阵地
+  use: 赛事直播与二路解说
+  key_params: 官方赛事直播间与二路解说
+  features: 弹幕互动、赛事切片生态
+  language: 中文
+  risk: 国内平台，内容以官方直播间为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内观众
+  review: ok
+- id: res-pgl-ro
+  name: PGL
+  aliases: []
+  url: pgl.ro
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  sources:
+  - 清单xlsx
+  tagline: 老牌赛事主办方（2026 新加坡 Major 主办方）
+  use: Major/赛事官方信息、购票
+  key_params: 2026 PGL 新加坡 Major（官方 Major Hub 已上线）
+  features: 官方赛事一手信息
+  language: 英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 观赛用户
+  review: ok
+- id: res-pro-eslgaming-com
+  name: ESL
+  aliases: []
+  url: pro.eslgaming.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  sources:
+  - 清单xlsx
+  tagline: ESL Pro Tour（IEM 系列等）官方站
+  use: 赛程、赛制、观看入口
+  key_params: IEM 系列年度赛历
+  features: 赛事运营方一手信息
+  language: 英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 观赛用户
+  review: ok
+- id: res-pwesports-cn-app
+  name: 完美电竞 APP
+  aliases: []
+  url: www.pwesports.cn（应用商店下载）
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 直播渠道
+  sources:
+  - 条目集docx
+  tagline: 完美世界电竞移动端（国服赛事与平台服务入口）
+  use: 赛程提醒、天梯数据与国服活动
+  key_params: iOS/Android 客户端
+  features: 赛程提醒、天梯数据、国服活动
+  language: 中文
+  risk: 官方移动端服务
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国服玩家
+  review: ok
+- id: res-rdy-gg
+  name: RDY.GG（GGScore）
+  aliases: []
+  url: rdy.gg
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事数据
+  sources:
+  - 条目集docx
+  tagline: 实时比分与赛程跟踪工具
+  use: 实时比分、赛程提醒
+  key_params: 以站点现状为准
+  features: 实时比分组件、赛程提醒
+  language: 英文
+  risk: 第三方工具
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 赛事关注者
+  review: ok
+- id: res-starladder-com
+  name: StarLadder
+  aliases: []
+  url: starladder.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 赛事与电竞资讯
+  sources:
+  - 清单xlsx
+  tagline: 2025 布达佩斯 Major 主办方
+  use: 赛事信息、转播
+  key_params: 2025 StarLadder 布达佩斯 Major
+  features: 官方赛事一手信息
+  language: 英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  link_status: 待复核
+  audience: 观赛用户
+  review: needs_review
+- id: res-youtube-com
+  name: YouTube 直播
+  aliases: []
+  url: www.youtube.com
+  taxonomy: esports
+  tags: []
+  category_src:
+  - 直播渠道
+  sources:
+  - 条目集docx
+  tagline: 赛事直播与官方频道回放平台
+  use: 赛事直播、录像回放与频道订阅
+  key_params: 官方赛事频道与完整录像
+  features: 直播+回放一体、多语言解说
+  language: 多语言
+  risk: 海外平台，访问方式以当地法规为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 全体观众
+  review: ok
+- id: res-counterstrike-fandom-com
+  name: Counter-Strike Fandom Wiki
+  aliases: []
+  url: counterstrike.fandom.com
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 百科与设置参考
+  sources:
+  - 清单xlsx
+  tagline: 游戏内容百科（武器/地图/模式）
+  use: 查阅游戏内数据
+  key_params: 社区维护
+  features: 条目全、上手快
+  language: 英文
+  risk: 社区内容需与游戏实际版本对照
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 新手玩家
+  review: ok
+- id: res-developer-valvesoftware-com
+  name: Valve 开发者社区（VDC）
+  aliases:
+  - Valve Developer Community
+  url: developer.valvesoftware.com
+  taxonomy: learn
+  tags:
+  - official
+  category_src:
+  - 官方资料源
+  - 百科与设置参考
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: Valve 官方系开发者 Wiki
+  tagline_alt:
+    条目集docx: Valve 官方开发文档（Source 2 / CS2）
+    清单xlsx: Valve 官方系开发者 Wiki
+  use: 引擎/工具文档查询
+  use_alt:
+    条目集docx: Source 2 引擎、创意工坊工具与开发规范查询
+    清单xlsx: 引擎/工具文档查询
+  key_params: Source 2 相关条目
+  key_params_alt:
+    条目集docx: 官方 Wiki 形式维护
+    清单xlsx: Source 2 相关条目
+  features: 官方背书 Wiki
+  features_alt:
+    条目集docx: 权威技术文档
+    清单xlsx: 官方背书 Wiki
+  language: 英文
+  risk: 部分条目滞后，注意引擎版本
+  risk_alt:
+    条目集docx: 事实基准，以官方最新公告为准
+    清单xlsx: 部分条目滞后，注意引擎版本
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 地图/插件作者
+  audience_alt:
+    条目集docx: 开发者、地图与模组作者
+    清单xlsx: 地图/插件作者
+  review: conflict
+- id: res-steamcommunity-com-app-730-workshop-aim-botz
+  name: aim_botz（创意工坊）
+  aliases: []
+  url: steamcommunity.com/app/730/workshop（搜索 aim_botz）
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 训练与教学
+  sources:
+  - 条目集docx
+  tagline: 经典练枪地图
+  use: 日常枪法训练
+  key_params: 创意工坊订阅即用
+  features: 静态/移动靶、武器与距离设置
+  language: 英文界面（无语言门槛）
+  risk: 工坊内容，订阅前看评价
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 全体玩家
+  review: ok
+- id: res-steamcommunity-com-crashz
+  name: crashz 准星生成器系列
+  aliases: []
+  url: steamcommunity.com（搜索 crashz）
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 训练与教学
+  sources:
+  - 条目集docx
+  tagline: 准星配置与生成地图
+  use: 可视化编辑准星并导出配置
+  key_params: 创意工坊系列地图
+  features: 可视化准星编辑、配置码导入
+  language: 英文界面（无语言门槛）
+  risk: 工坊内容，订阅前看评价
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 新手到进阶玩家
+  review: ok
+- id: res-steamcommunity-com-yprac
+  name: Yprac 训练图系列
+  aliases:
+  - Yprac 训练地图系列
+  url: steamcommunity.com（搜索 Yprac）
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 训练与教学
+  sources:
+  - 条目集docx
+  tagline: 预瞄/热身/道具系列训练地图
+  use: 系统化地图训练
+  key_params: 创意工坊热门训练图作者系列；免费订阅；包含预瞄（Prefire）、道具练习（Nade Practice）等地图
+  features: Prefire、Warmup、Arena 模式
+  language: 英文界面（无语言门槛）
+  risk: 工坊内容，订阅前看评价
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 想系统训练的玩家
+  review: verified
+- id: res-youtube-com-3kliksphilip
+  name: 3kliksphilip
+  aliases: []
+  url: www.youtube.com/@3kliksphilip
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 训练与教学
+  sources:
+  - 条目集docx
+  tagline: 硬核机制测试频道
+  use: 灵敏度、引擎与机制测试内容
+  key_params: YouTube 频道
+  features: 灵敏度/引擎/机制测试，观点严谨
+  language: 英文
+  risk: 海外平台，访问方式以当地法规为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 深度玩家
+  review: ok
+- id: res-youtube-com-nadeking
+  name: NadeKing
+  aliases: []
+  url: www.youtube.com/@NadeKing
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 训练与教学
+  sources:
+  - 条目集docx
+  tagline: 道具投掷教学频道
+  use: 各地图道具点位学习
+  key_params: YouTube 频道
+  features: 各地图道具点位、职业比赛道具解析
+  language: 英文
+  risk: 海外平台，访问方式以当地法规为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 想学道具的玩家
+  review: ok
+- id: res-youtube-com-voocs2
+  name: voo CS2
+  aliases: []
+  url: www.youtube.com/@vooCS2
+  taxonomy: learn
+  tags: []
+  category_src:
+  - 训练与教学
+  sources:
+  - 条目集docx
+  tagline: 面向进阶的打法教学频道
+  use: 段位提升与录像分析
+  key_params: YouTube 频道
+  features: 段位提升、录像分析
+  language: 英文
+  risk: 海外平台，访问方式以当地法规为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 进阶玩家
+  review: ok
+- id: res-bitskins-com
+  name: BitSkins
+  aliases: []
+  url: www.bitskins.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 2015 年起的海外老牌饰品市场
+  tagline_alt:
+    条目集docx: 海外老牌饰品市场（2015 年前后上线）
+    清单xlsx: 2015 年起的海外老牌饰品市场
+  use: 饰品买卖、即时出售
+  use_alt:
+    条目集docx: 饰品买卖与即时发货交易
+    清单xlsx: 饰品买卖、即时出售
+  key_params: 费率以官网实时公示为准
+  key_params_alt:
+    条目集docx: 佣金以官网公示为准
+    清单xlsx: 费率以官网实时公示为准
+  features: 老牌运营、多币种
+  features_alt:
+    条目集docx: 老牌运营、即时发货、丰富筛选
+    清单xlsx: 老牌运营、多币种
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 待复核
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
+  audience: 海外用户
+  audience_alt:
+    条目集docx: 海外交易用户
+    清单xlsx: 海外用户
+  review: needs_review
+- id: res-buff-163-com
+  name: 网易BUFF
+  aliases: []
+  url: buff.163.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 清单xlsx
+  tagline: 网易旗下的国内主流 CS2 饰品交易所
+  use: 饰品买卖、寄售、行情报价参考
+  key_params: 出售手续费 1.5%（2025/2026 年由 2.5% 下调至 1.5%，全员默认生效）；提现费率约 1%，单笔上限 5 万元
+  features: 网易背书、报价深度大、移动端 App、机器人搬运
+  language: 中文
+  risk: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  as_of: 2026-11-30 联网核验
+  link_status: 已核验·在线（2026-11）
+  audience: 国内主流买家与卖家
+  review: verified
+  verified_note: 费率下调事实多源核实；'2026 年 4 月起'的具体生效日期仍需以 BUFF 官方公告确认。
+- id: res-c5game-com
+  name: C5GAME
+  aliases: []
+  url: www.c5game.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 老牌国产饰品交易所，生态齐全
+  tagline_alt:
+    条目集docx: 国内老牌饰品交易平台（2016 年上线，星巢网络运营）
+    清单xlsx: 老牌国产饰品交易所，生态齐全
+  use: 饰品买卖、余额充值、收购变现
+  use_alt:
+    条目集docx: CS2/DOTA2 饰品买卖、寄售与求购
+    清单xlsx: 饰品买卖、余额充值、收购变现
+  key_params: 卖家手续费 1%（SVIP 免费）；提现 0.9%
+  key_params_alt:
+    条目集docx: 交易佣金 1%（SVIP 免费）；提现手续费 0.9%
+    清单xlsx: 卖家手续费 1%（SVIP 免费）；提现 0.9%
+  features: 老牌运营、余额体系、收购通道
+  features_alt:
+    条目集docx: 老牌信誉、快速发货、捡漏市场、关联 ZBT 社区生态
+    清单xlsx: 老牌运营、余额体系、收购通道
+  language: 中文
+  language_alt:
+    条目集docx: 中文（含英文页面）
+    清单xlsx: 中文
+  risk: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；曾发生 Steam 红锁事件并由平台赔付，关注第三方交易风险
+    清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验（费率为 2026.11 口径）
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 习惯一站式生态的老玩家
+  audience_alt:
+    条目集docx: 国内买家/卖家
+    清单xlsx: 习惯一站式生态的老玩家
+  review: conflict
+- id: res-cs-money
+  name: CS.Money
+  aliases:
+  - CS.MONEY
+  url: cs.money
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 机器人即时置换 + 市场一体化平台
+  tagline_alt:
+    条目集docx: 海外老牌快速换饰与交易站点
+    清单xlsx: 机器人即时置换 + 市场一体化平台
+  use: 饰品置换、升级、购买
+  use_alt:
+    条目集docx: 饰品快速换购、余额交易与升级
+    清单xlsx: 饰品置换、升级、购买
+  key_params: 置换价已含手续费口径，具体以官网为准
+  key_params_alt:
+    条目集docx: 佣金以官网公示为准；Trade Bot 自动撮合
+    清单xlsx: 置换价已含手续费口径，具体以官网为准
+  features: 机器人秒换、跨游戏（Dota2/TF2/Rust）置换
+  features_alt:
+    条目集docx: 一键换饰、升级器、订阅权益
+    清单xlsx: 机器人秒换、跨游戏（Dota2/TF2/Rust）置换
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主（含中文）
+    清单xlsx: 英文
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 快速换装的玩家
+  audience_alt:
+    条目集docx: 换饰需求用户、海外交易用户
+    清单xlsx: 快速换装的玩家
+  review: conflict
+- id: res-csfloat-com
+  name: CSFloat
+  aliases: []
+  url: csfloat.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 以磨损值（Float）数据库见长的 P2P 市场（前身 Swap.gg）
+  tagline_alt:
+    条目集docx: 社区驱动的饰品市场（原 CSGOFloat）
+    清单xlsx: 以磨损值（Float）数据库见长的 P2P 市场（前身 Swap.gg）
+  use: 挂牌出售、磨损查询、印花组合
+  use_alt:
+    条目集docx: 饰品买卖与磨损/相位精细化筛选
+    清单xlsx: 挂牌出售、磨损查询、印花组合
+  key_params: 卖家费率 2%；提现费 0.5%–2.5%（随累计成交额递减，新卖家 2.5%）；用售出款项在站内买皮肤则无提现费；款项约 8 天后可提（受 Steam 交易保护影响）
+  key_params_alt:
+    条目集docx: 佣金以官网公示为准；提供市集与检验服务
+    清单xlsx: 卖家费率 2% + 提现 0.5%-2.5%（据官方 FAQ，2026-10 第三方整理）；款项约 8 天后可提
+  features: Float 数据库、按磨损精确定位商品
+  features_alt:
+    条目集docx: 按磨损值/图案编号筛选、与 Market Checker 数据同源
+    清单xlsx: Float 数据库、按磨损精确定位商品
+  language: 英文
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11-30 联网核验
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-10 第三方复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 磨损党、印花收藏者
+  audience_alt:
+    条目集docx: 磨损党、收藏向用户
+    清单xlsx: 磨损党、印花收藏者
+  review: verified
+  verified_note: CSFloat 官方 FAQ 口径。
+- id: res-dmarket-com
+  name: DMarket
+  aliases: []
+  url: www.dmarket.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 跨游戏（CS2/Dota2/Rust 等）饰品市场
+  tagline_alt:
+    条目集docx: 海外饰品市场与游戏资产平台
+    清单xlsx: 跨游戏（CS2/Dota2/Rust 等）饰品市场
+  use: 饰品买卖、跨游戏资产管理
+  use_alt:
+    条目集docx: 饰品买卖与跨游戏资产交易
+    清单xlsx: 饰品买卖、跨游戏资产管理
+  key_params: 费率以官网实时公示为准
+  key_params_alt:
+    条目集docx: 佣金约 1%–5%（官网口径）；支持 PayPal/Skrill/银行卡/加密货币
+    清单xlsx: 费率以官网实时公示为准
+  features: 多游戏资产、API
+  features_alt:
+    条目集docx: 开放 API、移动端应用、多游戏品类、界面含中文
+    清单xlsx: 多游戏资产、API
+  language: 英文
+  language_alt:
+    条目集docx: 含中文在内的多语言
+    清单xlsx: 英文
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 待复核
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
+  audience: 多游戏资产玩家
+  audience_alt:
+    条目集docx: 海外交易用户、开发者
+    清单xlsx: 多游戏资产玩家
+  review: needs_review
+- id: res-haloskins-com
+  name: HaloSkins
+  aliases: []
+  url: haloskins.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 香港主体运营的国际 CS2 饰品市场，主推低价与 API 生态
+  tagline_alt:
+    条目集docx: 新兴 CS2 饰品 P2P 挂牌市场（2023 年上线，香港主体运营；2026.11 补充收录）
+    清单xlsx: 香港主体运营的国际 CS2 饰品市场，主推低价与 API 生态
+  use: 饰品买卖、批发采购、开发者 API
+  use_alt:
+    条目集docx: 饰品买卖、批量采购与 API 对接
+    清单xlsx: 饰品买卖、批发采购、开发者 API
+  key_params: 卖家佣金标准 3%（促销期常降至 1%）；买家 0% 手续费；充值费 1%–8.5% 随支付方式；提现约 0.5%，以加密货币为主；库存与 C5GAME 深度打通
+  key_params_alt:
+    条目集docx: 买家 0 佣金；卖家佣金约 1%–3%（第三方评测口径，以官网公示为准）；提现以加密货币渠道为主；在售 50 万+ 件口径
+    清单xlsx: 自称在售饰品 350 万+、低于 Steam 市场价 40%+；运营主体为香港 Infinite Frontier 等公司
+  features: 开放 API、iOS/Android App（2026-08 更新）、多国法币支付
+  features_alt:
+    条目集docx: P2P 挂牌制、开放 API、iOS/Android 移动端、3D 检视
+    清单xlsx: 开放 API、iOS/Android App（2026-08 更新）、多国法币支付
+  language: 中/英
+  language_alt:
+    条目集docx: 英文/中文
+    清单xlsx: 中/英
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 新平台运营时间较短，注意账户与资金安全；提现渠道与 KYC 要求以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11-30 联网核验（第三方评测口径，以官网为准）
+  as_of_alt:
+    条目集docx: 2026.11 核验（2026.11 补充收录）
+    清单xlsx: Google Play 2026-08 更新；2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 国际买家、接口开发者
+  audience_alt:
+    条目集docx: 海外交易用户、支付方式多样化买家
+    清单xlsx: 国际买家、接口开发者
+  review: verified
+  verified_note: 冲突修正：删除'在售 50 万+/350 万+'两个互相矛盾的自称数字，改以费率为准（多家第三方评测一致：3%/1%促销）。
+- id: res-igxe-cn
+  name: IGXE
+  aliases: []
+  url: www.igxe.cn
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 老牌交易所，2025 年并入麦壹盾体系
+  tagline_alt:
+    条目集docx: 国内老牌饰品交易平台（2025 年并入麦壹盾体系）
+    清单xlsx: 老牌交易所，2025 年并入麦壹盾体系
+  use: 饰品买卖、寄售
+  use_alt:
+    条目集docx: 饰品买卖、寄售与库存管理
+    清单xlsx: 饰品买卖、寄售
+  key_params: 卖家手续费 0.6%；提现 0.8%
+  key_params_alt:
+    条目集docx: 交易佣金 0.6%；提现手续费 0.8%
+    清单xlsx: 卖家手续费 0.6%；提现 0.8%
+  features: 低费率卖点、多年运营沉淀
+  features_alt:
+    条目集docx: 低佣金、历史成交查询、个人店铺
+    清单xlsx: 低费率卖点、多年运营沉淀
+  language: 中文
+  risk: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；关注品牌整合后的服务衔接
+    清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  as_of: 2025 年并入麦壹盾；2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验（费率为 2026.11 口径）
+    清单xlsx: 2025 年并入麦壹盾；2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 对费率敏感的卖家
+  audience_alt:
+    条目集docx: 国内买家/卖家、低佣金偏好用户
+    清单xlsx: 对费率敏感的卖家
+  review: conflict
+- id: res-market-csgo-com
+  name: Market.CSGO
+  aliases: []
+  url: market.csgo.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  tagline: 海外老牌饰品市场，商人生态与 API 完善
+  use: 饰品买卖、批量交易与机器人对接
+  key_params: 佣金以官网公示为准；提供交易 API
+  features: API 生态成熟、批量挂单、多站点矩阵
+  language: 英文/俄文
+  risk: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 商人、批量交易用户
+  review: ok
+- id: res-r8game-com
+  name: R8game
+  aliases: []
+  url: www.r8game.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 主打零手续费卖点的饰品交易所
+  tagline_alt:
+    条目集docx: 国内零费率饰品交易平台
+    清单xlsx: 主打零手续费卖点的饰品交易所
+  use: 饰品买卖
+  use_alt:
+    条目集docx: 饰品买卖与撮合交易
+    清单xlsx: 饰品买卖
+  key_params: 宣传卖家 0 费率，以官网实时公示为准
+  key_params_alt:
+    条目集docx: 平台零费率（以官网公示为准）
+    清单xlsx: 宣传卖家 0 费率，以官网实时公示为准
+  features: 低费率、国内直连
+  features_alt:
+    条目集docx: 0 佣金撮合、社区化运营
+    清单xlsx: 低费率、国内直连
+  language: 中文
+  risk: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 追求零费率的卖家
+  audience_alt:
+    条目集docx: 国内买家/卖家
+    清单xlsx: 追求零费率的卖家
+  review: conflict
+- id: res-skinbaron-de
+  name: SkinBaron
+  aliases: []
+  url: skinbaron.de
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 德国本土饰品市场
+  tagline_alt:
+    条目集docx: 德国老牌饰品市场（欧元结算）
+    清单xlsx: 德国本土饰品市场
+  use: 饰品买卖
+  use_alt:
+    条目集docx: 饰品买卖，欧洲本地化市场
+    清单xlsx: 饰品买卖
+  key_params: 费率以官网实时公示为准
+  key_params_alt:
+    条目集docx: 佣金以官网公示为准；欧元定价
+    清单xlsx: 费率以官网实时公示为准
+  features: 欧元结算、欧盟主体
+  features_alt:
+    条目集docx: 欧洲本地化、合规经营历史悠久
+    清单xlsx: 欧元结算、欧盟主体
+  language: 德/英
+  language_alt:
+    条目集docx: 德文/英文
+    清单xlsx: 德/英
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 待复核
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
+  audience: 欧洲用户
+  audience_alt:
+    条目集docx: 欧洲交易用户
+    清单xlsx: 欧洲用户
+  review: needs_review
+- id: res-skinport-com
+  name: Skinport
+  aliases: []
+  url: skinport.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 德国 Peer-to-Peer 饰品市场（2019 年创立）
+  tagline_alt:
+    条目集docx: 海外主流饰品市场（真实库存寄售制）
+    清单xlsx: 德国 Peer-to-Peer 饰品市场（2019 年创立）
+  use: 挂牌出售饰品换取现金
+  use_alt:
+    条目集docx: 饰品买卖，法币直接结算
+    清单xlsx: 挂牌出售饰品换取现金
+  key_params: 卖家费率 8%（单笔 ≥1000 欧元的高价值挂单 6%；私下交易 2%）；买家 0%；提现到银行账户不收平台费；费率已含 VAT
+  key_params_alt:
+    条目集docx: 佣金以官网公示为准；支持多币种法币支付
+    清单xlsx: 卖家费率 8%（高价值 6%、私下交易 2%；据 SkinsMonkey 2026-10 整理的官方 FAQ）
+  features: 现金结算、挂牌定价出售
+  features_alt:
+    条目集docx: 挂牌制市场、不依赖交易机器人接收、结算速度快
+    清单xlsx: 现金结算、挂牌定价出售
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主（多语言）
+    清单xlsx: 英文
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11-30 联网核验
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-10 第三方复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 想直接变现为现金的卖家
+  audience_alt:
+    条目集docx: 海外交易用户、法币交易需求者
+    清单xlsx: 想直接变现为现金的卖家
+  review: verified
+  verified_note: Skinport 官方 Help Center 口径，两源冲突解决：采用 xlsx 数值并补充买家与提现信息。
+- id: res-skinsmonkey-com
+  name: SkinsMonkey
+  aliases: []
+  url: skinsmonkey.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 清单xlsx
+  tagline: 机器人即时置换平台（运营方 EU 的 Virtual Asset Empire Limited）
+  use: 饰品置换、升级
+  key_params: 佣金 10%+按物品 0-3%（官方帮助中心口径，2026-10 第三方整理）；库存 14 万+ 件、1600 万+ 次交易；无直接现金提现（姊妹站 SkinCashier）
+  features: 存入奖励、24/7 客服
+  language: 英文
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-10 第三方复核
+  link_status: 已核验·在线（2026-11）
+  audience: 快速置换用户
+  review: ok
+- id: res-tradeit-gg
+  name: Tradeit
+  aliases:
+  - Tradeit.gg
+  url: tradeit.gg
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 机器人置换平台（2017 年起），自称完成 5900 万+ 次交易
+  tagline_alt:
+    条目集docx: 海外快速换饰与交易站点
+    清单xlsx: 机器人置换平台（2017 年起），自称完成 5900 万+ 次交易
+  use: 饰品置换、购买、出售
+  use_alt:
+    条目集docx: 饰品快速换购与余额交易
+    清单xlsx: 饰品置换、购买、出售
+  key_params: Trustpilot 4.8（约 1.8 万条）；库存 80 万+ 件
+  key_params_alt:
+    条目集docx: 佣金以官网公示为准；Trade Bot 撮合
+    清单xlsx: Trustpilot 4.8（约 1.8 万条）；库存 80 万+ 件
+  features: 支持支付宝与加密货币充值、库存深
+  features_alt:
+    条目集docx: 机器人快速换购、赠品与活动体系
+    清单xlsx: 支持支付宝与加密货币充值、库存深
+  language: 英/中
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英/中
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 快速置换用户
+  audience_alt:
+    条目集docx: 换饰需求用户
+    清单xlsx: 快速置换用户
+  review: conflict
+- id: res-waxpeer-com
+  name: Waxpeer
+  aliases: []
+  url: waxpeer.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 清单xlsx
+  tagline: P2P 饰品市场（2019 年上线，加密货币优先）
+  use: 饰品买卖、即时出售
+  key_params: 卖家费率约 5%、买家无附加费（2026 第三方测评口径）；提现以 USDT/TRX 等加密货币结算
+  features: “边卖边玩”（挂牌期间仍可使用饰品）、价格史+float 数据
+  language: 英/俄等多语言
+  risk: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 国际卖家、加密货币用户
+  review: ok
+- id: res-youpin898-com
+  name: 悠悠有品
+  aliases:
+  - 悠悠有品（UU）
+  url: www.youpin898.com
+  taxonomy: market
+  tags: []
+  category_src:
+  - 饰品交易平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 以卖家 0 费率与饰品租赁为特色的国内交易所
+  tagline_alt:
+    条目集docx: 国内主流饰品交易平台，主打低费率与饰品租赁
+    清单xlsx: 以卖家 0 费率与饰品租赁为特色的国内交易所
+  use: 饰品出售、饰品租赁（长租/短租）
+  use_alt:
+    条目集docx: 饰品买卖、寄售、租赁与求购撮合
+    清单xlsx: 饰品出售、饰品租赁（长租/短租）
+  key_params: 卖家手续费说法不一：条目称卖家 0 费率，第三方称综合交易+提现约 2%–3.1%（随会员/模式）；提现约 1%（单笔 10 元–2 万元）
+  key_params_alt:
+    条目集docx: 卖家 0 费率；提现手续费 1%（单笔 10 元至 2 万元）
+    清单xlsx: 卖家 0 费率；提现约 1%；租赁供需撮合
+  features: 租赁特色玩法、直播间报价联动
+  features_alt:
+    条目集docx: 饰品租赁、2D/3D 检视、批量上架、成交行情查询
+    清单xlsx: 租赁特色玩法、直播间报价联动
+  language: 中文
+  risk: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  risk_alt:
+    条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
+    清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验（费率为 2026.11 口径）
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 出租与出售双需求用户
+  audience_alt:
+    条目集docx: 国内买家/卖家、低费率与租赁需求用户
+    清单xlsx: 出租与出售双需求用户
+  review: needs_review
+  verified_note: 未能从官方公告核实，保留 needs_review。
+- id: res-5eplay-com-arena-5eplay-com
+  name: 5E 对战平台
+  aliases: []
+  url: www.5eplay.com
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  - 对战平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 国内主流对战平台（品牌始于 2011，平台 2016-01-01 公测）
+  tagline_alt:
+    条目集docx: 国内主流第三方对战平台
+    清单xlsx: 国内主流对战平台（品牌始于 2011，平台 2016-01-01 公测）
+  use: 天梯排位、约战、5EPL 精英联赛
+  use_alt:
+    条目集docx: 天梯匹配、训练场与社区赛事
+    清单xlsx: 天梯排位、约战、5EPL 精英联赛
+  key_params: 实名注册+Steam 绑定不可解绑；128tick 服务器；自研反作弊+举报投票；5E PLUS 月卡 28 元（2026 口径）；对局追溯期会员 30 天/普通 7 天
+  key_params_alt:
+    条目集docx: 128 tick 服务器；5E 反作弊；免费 + 付费会员（以官网公示为准）
+    清单xlsx: 实名注册+Steam 绑定不可解绑；128tick 服务器；自研反作弊+举报投票；5E PLUS 月卡 28 元（2026 口径）；对局追溯期会员 30 天/普通 7 天
+  features: 5ETV 观战、天梯补偿卡、2026-11-19 客户端改版+新锦标赛系统
+  features_alt:
+    条目集docx: 天梯体系、训练功能丰富、5EPlay 资讯联动
+    清单xlsx: 5ETV 观战、天梯补偿卡、2026-11-19 客户端改版+新锦标赛系统
+  language: 中文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  risk_alt:
+    条目集docx: 第三方平台，注意账号绑定安全
+    清单xlsx: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 国内高分段玩家
+  audience_alt:
+    条目集docx: 国内对战玩家
+    清单xlsx: 国内高分段玩家
+  review: conflict
+- id: res-b5csgo-plus
+  name: B5 对战平台
+  aliases: []
+  url: www.b5csgo.plus
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  - 对战平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 硬核向国内平台（苏州对战信息科技运营，约 2016 年上线）
+  tagline_alt:
+    条目集docx: 国内第三方对战平台（官网已迁移至 b5csgo.plus）
+    清单xlsx: 硬核向国内平台（苏州对战信息科技运营，约 2016 年上线）
+  use: 天梯匹配、高光集锦
+  use_alt:
+    条目集docx: 天梯匹配与数据统计
+    清单xlsx: 天梯匹配、高光集锦
+  key_params: 真 128tick（杭州/北京/广州/成都节点）；自研 BBI 反作弊（扫盘模式）；七段位；2026-01-26 起天梯永久免费；信用分低于 60 强制组排；新账号需转正
+  key_params_alt:
+    条目集docx: 128 tick 服务器；BBI 自研反作弊；天梯 2026 年起免费开放；PLUS 单次月卡（原价 6 元/月，2025 年 11 月促销期 3 元/月）
+    清单xlsx: 真 128tick（杭州/北京/广州/成都节点）；自研 BBI 反作弊（扫盘模式）；七段位；2026-01-26 起天梯永久免费；信用分低于 60 强制组排；新账号需转正
+  features: 扫盘反作弊威慑、专业版高光 2026-07 起全员开放（1080p60）
+  features_alt:
+    条目集docx: ELO+RWS 天梯算法、AI 信用分机制、热身服与 1v1 竞技场、星曜宝箱奖励
+    清单xlsx: 扫盘反作弊威慑、专业版高光 2026-07 起全员开放（1080p60）
+  language: 中文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  risk_alt:
+    条目集docx: 第三方平台，注意账号绑定安全；历史上有停服维护阶段，运营状态以官网公告为准
+    清单xlsx: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-11 复核（v5.0 客户端 2026-09 更新）
+  as_of_alt:
+    条目集docx: 2026.11 核验（付费模式为 2026.11 口径）
+    清单xlsx: 2026-11 复核（v5.0 客户端 2026-09 更新）
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 检索核验）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 硬核纯净环境玩家
+  audience_alt:
+    条目集docx: 国内对战玩家
+    清单xlsx: 硬核纯净环境玩家
+  review: conflict
+- id: res-challengermode-com
+  name: Challengermode
+  aliases: []
+  url: challengermode.com
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 社区杯赛托管平台（累计 3300 万+ 场赛事）
+  use: 自助办赛、报名、奖金发放
+  key_params: 自动赛程/单败双败/小组赛；奖金 PayPal/转账发放（平台抽成约 5-10%）
+  features: 任何组织可自建 Space 办赛
+  language: 英文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-08 第三方测评在列
+  link_status: 已核验·在线（2026-11）
+  audience: 社区赛事组织者
+  review: ok
+- id: res-csgot9-com
+  name: T9 对战平台
+  aliases: []
+  url: www.csgot9.com
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 全皮肤免费的国内娱乐向平台（团队 2023 年成立）
+  use: 天梯、死斗/回防/躲猫猫/僵尸等娱乐模式
+  key_params: 鹰眼反作弊+7×24 人工巡查；华南/华北/华东 BGP 节点；基础功能与全皮肤免费
+  features: 换肤中心免费换刀/手套/印花；CSGO 怀旧版入口
+  language: 中文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规；平台皮肤仅服务器内显示，官方说明不触发 VAC，仍需自行评估
+  as_of: 2026-11 复核（客户端 2026-06 版）
+  link_status: 已核验·在线（2026-11）
+  audience: 想免费体验全皮肤的玩家
+  review: ok
+- id: res-esea-net
+  name: ESEA
+  aliases: []
+  url: esea.net
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 北美老牌订阅制 CS 联赛与天梯（现由 FACEIT 运营）
+  use: 联赛赛季（Open→Advance）、天梯匹配
+  key_params: 客户端反作弊；订阅制（价格以官网为准）
+  features: 结构化联赛体系、团队数据统计
+  language: 英文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 北美战队、联赛选手
+  review: ok
+- id: res-esportal-com
+  name: Esportal
+  aliases: []
+  url: esportal.com
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 北欧系 5v5 天梯平台（界面简洁）
+  use: ELO 天梯、约战训练赛
+  key_params: 自研客户端反作弊+VAC；免费天梯
+  features: 地图禁选环节、北欧社区氛围好
+  language: 英文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 欧服休闲竞技玩家
+  review: ok
+- id: res-faceit-com
+  name: FACEIT
+  aliases: []
+  url: www.faceit.com
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  - 对战平台
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 全球最大第三方 CS 竞技平台（2012 年创立，ESL FACEIT Group 旗下）
+  tagline_alt:
+    条目集docx: 海外主流第三方对战平台与赛事生态
+    清单xlsx: 全球最大第三方 CS 竞技平台（2012 年创立，ESL FACEIT Group 旗下）
+  use: 天梯匹配、Hub 约战、联赛（含 FPL 职业预选）
+  use_alt:
+    条目集docx: 高水平匹配、锦标赛与 FPL 生态
+    清单xlsx: 天梯匹配、Hub 约战、联赛（含 FPL 职业预选）
+  key_params: 约 3400 万注册用户；Elo 1-10 级+Challenger；内核级 FACEIT AC；128-tick 服务器；Plus 约 $6.99/月、Premium 约 $10.99/月（2026-08 第三方整理）
+  key_params_alt:
+    条目集docx: 服务器 128 tick；FACEIT AC 反作弊；免费 + Premium 订阅
+    清单xlsx: 约 3400 万注册用户；Elo 1-10 级+Challenger；内核级 FACEIT AC；128-tick 服务器；Plus 约 $6.99/月、Premium 约 $10.99/月（2026-08 第三方整理）
+  features: Hub 自定义规则、ESEA 联赛整合、赛事成绩接入官方 VRS 体系
+  features_alt:
+    条目集docx: ELO 天梯、锦标赛体系、开放 API、数据面板生态
+    清单xlsx: Hub 自定义规则、ESEA 联赛整合、赛事成绩接入官方 VRS 体系
+  language: 英文为主
+  language_alt:
+    条目集docx: 英文为主（多语言）
+    清单xlsx: 英文为主
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  risk_alt:
+    条目集docx: 海外平台，注意账号安全与付费订阅管理
+    清单xlsx: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 冲分玩家、半职业战队
+  audience_alt:
+    条目集docx: 进阶/高水平玩家、海外用户
+    清单xlsx: 冲分玩家、半职业战队
+  review: conflict
+- id: res-gamersclub-com-br
+  name: GamersClub
+  aliases: []
+  url: gamersclub.com.br
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 巴西及拉美最大 CS 配对与联赛平台
+  use: 牌位天梯、联赛、大厅
+  key_params: 葡语生态为主；免费+付费档（以官网为准）
+  features: 拉美最大玩家池、区域赛事
+  language: 葡/英
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 拉美玩家
+  review: ok
+- id: res-popflash-site
+  name: PopFlash
+  aliases: []
+  url: popflash.site
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 零配置私人约战托管平台（1v1-5v5）
+  use: 约战房间、锦标赛托管
+  key_params: 全球 36 个服务器节点；MR12/PRAC 模式；赛后台动上传 demo
+  features: 免服务器插件/RCON 即可开赛；50+ 项数据指标
+  language: 英文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-08 第三方测评在列
+  link_status: 已核验·在线（2026-11）
+  audience: 车队训练、约战
+  review: ok
+- id: res-r0csgo-com
+  name: R0 对战平台
+  aliases: []
+  url: r0csgo.com
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 皮肤玩法最丰富的国内平台（平台内全皮肤显示）
+  use: 天梯（付费权限）、社区服娱乐模式
+  key_params: 自研 R0Guard 反作弊；支持上传自制皮肤、MVP 音乐盒；CS2+CSGO 怀旧双版本；天梯需购买会员/天梯卡/小时卡
+  features: 全皮肤库+自制皮肤上传（仅平台服务器内显示，不入库存不可交易）
+  language: 中文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规；官网未公示 ICP 备案与运营主体，注意甄别仿冒站
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 喜欢皮肤体验与娱乐模式的玩家
+  review: ok
+- id: res-scl-gg
+  name: SCL
+  aliases: []
+  url: scl.gg
+  taxonomy: match
+  tags: []
+  category_src:
+  - 对战与竞技平台
+  sources:
+  - 清单xlsx
+  tagline: 训练基础设施套件（2026 年不再运营联赛）
+  use: 训练服务器、2D demo 战术复盘、约战匹配
+  key_params: 24/7 服务器 28 节点；个人版 €2.90/月起、战队版 €19.90/月（年付口径，2026-08 第三方整理）
+  features: 2D 战术回放（投掷物轨迹）、职业回合战术手册导入
+  language: 英文
+  risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
+  as_of: 2026-08 第三方测评（含联赛停运更正说明）
+  link_status: 已核验·在线（2026-11）
+  audience: 战队指挥、训练组织
+  review: ok
+- id: res-blog-counter-strike-net
+  name: CS 官方博客（更新日志）
+  aliases: []
+  url: blog.counter-strike.net
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 条目集docx
+  tagline: 官方更新日志与机制说明博客
+  use: 补丁说明与机制调整细节
+  key_params: 历史补丁完整存档
+  features: 完整更新历史可回溯
+  language: 英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 深度玩家、研究者
+  review: ok
+- id: res-counter-strike-net
+  name: Counter-Strike 官网
+  aliases:
+  - CS2 官方网站
+  url: www.counter-strike.net
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: Valve 官方游戏站点与更新公告
+  tagline_alt:
+    条目集docx: CS2 官方门户（更新公告与赛事新闻）
+    清单xlsx: Valve 官方游戏站点与更新公告
+  use: 更新日志、Major 信息、活动公告
+  use_alt:
+    条目集docx: 版本更新公告、赛事与社区新闻
+    清单xlsx: 更新日志、Major 信息、活动公告
+  key_params: 2026-11 已上线 PGL 新加坡 Major Hub
+  key_params_alt:
+    条目集docx: 官方一手信息源；支持多语言切换
+    清单xlsx: 2026-11 已上线 PGL 新加坡 Major Hub
+  features: 第一手公告、Pick'Em 入口
+  features_alt:
+    条目集docx: 更新日志、Major 赛事专题
+    清单xlsx: 第一手公告、Pick'Em 入口
+  language: 英文
+  language_alt:
+    条目集docx: 英文（含多语言）
+    清单xlsx: 英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 全体玩家与研究者
+  audience_alt:
+    条目集docx: 全体玩家、内容创作者
+    清单xlsx: 全体玩家与研究者
+  review: conflict
+- id: res-csgo-com-cn
+  name: CS 国服官网
+  aliases: []
+  url: www.csgo.com.cn
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 条目集docx
+  tagline: 完美世界 CS 国服官方门户
+  use: 国服公告、活动与版本信息
+  key_params: 国服特有活动与福利
+  features: 国服专属内容
+  language: 中文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国服玩家
+  review: ok
+- id: res-help-steampowered-com
+  name: Steam 客服与交易规则
+  aliases: []
+  url: help.steampowered.com
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 清单xlsx
+  tagline: Steam 官方客服中心（交易/市场/退款规则）
+  use: 交易保护规则、市场规则、账号安全查询
+  key_params: 2025 年起交易保护（Trade Protection）新政：交易 7 天内可撤销
+  features: 官方规则唯一来源
+  language: 多语言
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 全体玩家
+  review: ok
+- id: res-pwesports-cn
+  name: 完美世界电竞官网
+  aliases: []
+  url: www.pwesports.cn
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 条目集docx
+  tagline: 完美世界电竞生态官方门户
+  use: 赛事、平台与国服生态信息
+  key_params: 完美电竞 APP 与赛事入口
+  features: 官方赛事体系信息
+  language: 中文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国服玩家、赛事关注者
+  review: ok
+- id: res-steamcommunity-com-app-730-workshop
+  name: Steam 创意工坊（CS2）
+  aliases: []
+  url: steamcommunity.com/app/730/workshop
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: CS2 创意工坊（地图/模型 UGC）
+  tagline_alt:
+    条目集docx: 官方 UGC 平台（地图与模组订阅）
+    清单xlsx: CS2 创意工坊（地图/模型 UGC）
+  use: 订阅训练图与社区地图
+  use_alt:
+    条目集docx: 订阅练枪图、道具图与模组
+    清单xlsx: 订阅训练图与社区地图
+  key_params: 含 Yprac 等训练图系列
+  key_params_alt:
+    条目集docx: 订阅即自动下载
+    清单xlsx: 含 Yprac 等训练图系列
+  features: UGC 生态入口
+  features_alt:
+    条目集docx: 评分/收藏、订阅管理
+    清单xlsx: UGC 生态入口
+  language: 多语言
+  language_alt:
+    条目集docx: 中文/英文
+    清单xlsx: 多语言
+  risk: 事实基准，以官方最新公告为准；近年曾出现工坊恶意内容投毒事件，订阅前注意作者信誉
+  risk_alt:
+    条目集docx: 事实基准，以官方最新公告为准
+    清单xlsx: 事实基准，以官方最新公告为准；近年曾出现工坊恶意内容投毒事件，订阅前注意作者信誉
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 检索核验）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 玩家、地图作者
+  audience_alt:
+    条目集docx: 训练玩家、创作者
+    清单xlsx: 玩家、地图作者
+  review: conflict
+- id: res-store-steampowered-com-app-730-steam-cs2
+  name: Steam 商店页（CS2）
+  aliases: []
+  url: store.steampowered.com/app/730
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 条目集docx
+  tagline: 游戏版本、系统需求与内容更新官方页
+  use: 版本信息、系统需求、更新动态
+  key_params: AppID 730
+  features: 更新动态、玩家评测区
+  language: 中文/英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 新玩家、全体用户
+  review: ok
+- id: res-valvesoftware-com
+  name: Valve 官方站点
+  aliases: []
+  url: valvesoftware.com
+  taxonomy: official
+  tags: []
+  category_src:
+  - 官方资料源
+  sources:
+  - 清单xlsx
+  tagline: Valve 公司官网
+  use: 公司信息、游戏目录、招聘
+  key_params: —
+  features: 第一手公司信息
+  language: 英文
+  risk: 事实基准，以官方最新公告为准
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 研究者、求职者
+  review: ok
+- id: res-cs-trade
+  name: cs.trade 网页检视
+  aliases: []
+  url: cs.trade
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  tagline: 网页端饰品检视与分享工具
+  use: 浏览器内检视饰品 3D 模型与图案
+  key_params: 基于 Steam 检视链接协议
+  features: 免登录检视、链接分享
+  language: 英文
+  risk: 第三方工具，使用前核验域名
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 饰品买家、内容创作者
+  review: ok
+- id: res-csfloat-com-csfloat-market-checker
+  name: CSFloat Market Checker
+  aliases:
+  - CSFloat Float Checker 扩展
+  - CSFloat 扩展
+  url: github.com/csfloat/extension
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  tagline: 饰品磨损/相位检验扩展与网页工具
+  use: 查询磨损值、图案编号、多普勒相位等
+  key_params: 浏览器扩展 + 网页；无需登录即可查询
+  features: 磨损排名、图案预览、批量检验
+  language: 英文
+  risk: 工具类，注意扩展权限管理
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 磨损党、交易者
+  review: verified
+- id: res-csgoskins-gg
+  name: csgoskins.gg
+  aliases: []
+  url: csgoskins.gg
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与市场数据
+  sources:
+  - 清单xlsx
+  tagline: 饰品价格对比与历史查询站
+  use: 单品比价、历史价格查询
+  key_params: 覆盖主流市场报价
+  features: 轻量查询、免注册可用
+  language: 英文
+  risk: 行情数据仅供参考
+  as_of: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  audience: 普通玩家查价
+  review: ok
+- id: res-csmarketcap-com
+  name: CSMarketCap
+  aliases: []
+  url: csmarketcap.com
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与市场数据
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: CS2 饰品总市值与市场指数跟踪站
+  tagline_alt:
+    条目集docx: CS 饰品市场总市值与价格指数看板
+    清单xlsx: CS2 饰品总市值与市场指数跟踪站
+  use: 总市值追踪、市场指数观察
+  use_alt:
+    条目集docx: 市场整体市值、成交量与单品价格历史追踪
+    清单xlsx: 总市值追踪、市场指数观察
+  key_params: 2026-11 记录：总市值约 49.4 亿美元
+  key_params_alt:
+    条目集docx: 全市场市值、销量与价格指数；总市值约 49.4 亿美元（2026.11 口径）
+    清单xlsx: 2026-11 记录：总市值约 49.4 亿美元
+  features: 市值排行、指数曲线
+  features_alt:
+    条目集docx: 市值榜单、价格历史曲线、API 服务
+    清单xlsx: 市值排行、指数曲线
+  language: 中/英
+  language_alt:
+    条目集docx: 英文
+    清单xlsx: 中/英
+  risk: 第三方估算数据，存在统计口径差异
+  risk_alt:
+    条目集docx: 行情数据仅供参考，不构成投资建议
+    清单xlsx: 第三方估算数据，存在统计口径差异
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 市场研究者
+  audience_alt:
+    条目集docx: 商人、市场研究者
+    清单xlsx: 市场研究者
+  review: conflict
+- id: res-pricempire-com
+  name: Pricempire
+  aliases: []
+  url: pricempire.com
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与市场数据
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 多平台饰品价格聚合对比工具
+  tagline_alt:
+    条目集docx: 多平台饰品比价与价格聚合工具
+    清单xlsx: 多平台饰品价格聚合对比工具
+  use: 跨平台比价、价格指数
+  use_alt:
+    条目集docx: 跨平台比价、价格订阅与估值参考
+    清单xlsx: 跨平台比价、价格指数
+  key_params: 聚合 BUFF/Skinport/CSFloat 等数十家报价
+  key_params_alt:
+    条目集docx: 聚合数十个市场报价；提供付费订阅与 API
+    清单xlsx: 聚合 BUFF/Skinport/CSFloat 等数十家报价
+  features: 比价 API、订阅制功能
+  features_alt:
+    条目集docx: 多市场价差、价格指数订阅、估值接口
+    清单xlsx: 比价 API、订阅制功能
+  language: 英文
+  risk: 各数据源费率口径不同，注意基准差异
+  risk_alt:
+    条目集docx: 行情数据仅供参考
+    清单xlsx: 各数据源费率口径不同，注意基准差异
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 商人、搬砖用户
+  audience_alt:
+    条目集docx: 商人、比价需求用户
+    清单xlsx: 商人、搬砖用户
+  review: conflict
+- id: res-steam-tools
+  name: steam.tools
+  aliases: []
+  url: steam.tools
+  taxonomy: pricing
+  tags:
+  - risky
+  category_src:
+  - 商人工具
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 市场价差与折扣查询工具集
+  tagline_alt:
+    条目集docx: Steam 市场价差与库存辅助工具集
+    清单xlsx: 市场价差与折扣查询工具集
+  use: 差价扫描、折扣物品查询
+  use_alt:
+    条目集docx: 市场差价扫描、库存估价
+    清单xlsx: 差价扫描、折扣物品查询
+  key_params: 免费网页工具
+  key_params_alt:
+    条目集docx: 基于 Steam 市场公开数据
+    清单xlsx: 免费网页工具
+  features: 轻量、免安装
+  features_alt:
+    条目集docx: 价差列表、库存总值估算
+    清单xlsx: 轻量、免安装
+  language: 英文
+  risk: 数据可能滞后，决策自行判断
+  risk_alt:
+    条目集docx: 行情数据仅供参考
+    清单xlsx: 数据可能滞后，决策自行判断
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 待复核
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
+  audience: 搬砖用户
+  audience_alt:
+    条目集docx: 商人、Steam 市场用户
+    清单xlsx: 搬砖用户
+  review: needs_review
+- id: res-steamcommunity-com-market-steam
+  name: Steam 社区市场
+  aliases: []
+  url: steamcommunity.com/market
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与市场数据
+  sources:
+  - 清单xlsx
+  tagline: Valve 官方市场，全行业价格基准
+  use: 官方买卖、价格锚定
+  key_params: 卖家综合费率约 15%；钱包资金不可提现
+  features: 官方保障、交易可追溯
+  language: 多语言
+  risk: 官方事实基准；钱包余额仅限 Steam 内消费
+  as_of: 持续有效
+  link_status: 已核验·在线（2026-11）
+  audience: 全体玩家（价格基准）
+  review: ok
+- id: res-steamdb-info
+  name: SteamDB
+  aliases: []
+  url: steamdb.info
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与市场数据
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 第三方 Steam 全平台数据库
+  tagline_alt:
+    条目集docx: Steam 价格与包体数据站（CS2 更新追踪利器）
+    清单xlsx: 第三方 Steam 全平台数据库
+  use: 价格历史、更新追踪、物品明细
+  use_alt:
+    条目集docx: 游戏价格历史、包体/Depot 变动、市场数据查询
+    清单xlsx: 价格历史、更新追踪、物品明细
+  key_params: 覆盖全 Steam；非官方
+  key_params_alt:
+    条目集docx: 覆盖全 Steam 商店；CS2 更新与 Depot 变更记录
+    清单xlsx: 覆盖全 Steam；非官方
+  features: 价格史图表、Package/Item 明细
+  features_alt:
+    条目集docx: 价格历史、更新追踪、市场物品数据
+    清单xlsx: 价格史图表、Package/Item 明细
+  language: 英文
+  risk: 第三方数据非官方，以 Steam 公示为准
+  risk_alt:
+    条目集docx: 非官方站点，数据以 Valve 官方为准
+    清单xlsx: 第三方数据非官方，以 Steam 公示为准
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 开发者、数据控
+  audience_alt:
+    条目集docx: 数据向玩家、研究者
+    清单xlsx: 开发者、数据控
+  review: conflict
+- id: res-steamdt-com
+  name: steamDT
+  aliases: []
+  url: steamdt.com
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与市场数据
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: Steam 市场行情数据站（用户 2026-11 补充收录）
+  tagline_alt:
+    条目集docx: Steam 市场行情分析站：价格趋势、饰品指数与库存估值（2026.11 补充收录）
+    清单xlsx: Steam 市场行情数据站（用户 2026-11 补充收录）
+  use: 价格走势、涨跌排行、物品热度追踪
+  use_alt:
+    条目集docx: 单品价格走势、市场概览、库存估值
+    清单xlsx: 价格走势、涨跌排行、物品热度追踪
+  key_params: 覆盖 CS2/Dota2 等 Steam 市场物品；中文界面友好
+  key_params_alt:
+    条目集docx: 覆盖 CS2 等全 Steam 市场品类；价格指数与趋势图
+    清单xlsx: 覆盖 CS2/Dota2 等 Steam 市场物品；中文界面友好
+  features: 涨跌幅榜、实时波动监控
+  features_alt:
+    条目集docx: 价格趋势图、指数看板、库存估价、成交数据模块
+    清单xlsx: 涨跌幅榜、实时波动监控
+  language: 中/英
+  language_alt:
+    条目集docx: 英文为主（多语言切换）
+    清单xlsx: 中/英
+  risk: 行情数据仅供参考，交易决策自行判断
+  risk_alt:
+    条目集docx: 行情数据仅供参考
+    清单xlsx: 行情数据仅供参考，交易决策自行判断
+  as_of: 2026-11 用户补充
+  as_of_alt:
+    条目集docx: 2026.11 核验（2026.11 补充收录）
+    清单xlsx: 2026-11 用户补充
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 饰品投资者、商人
+  audience_alt:
+    条目集docx: 商人、行情追踪者
+    清单xlsx: 饰品投资者、商人
+  review: conflict
+- id: res-store-steampowered-com-app-730
+  name: 游戏内饰品检视与市场终端
+  aliases: []
+  url: store.steampowered.com/app/730（客户端内置）
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  tagline: CS2 客户端内置的饰品检视与市场入口
+  use: 游戏内查看饰品模型、开箱与访问 Steam 社区市场
+  key_params: 随游戏客户端更新；市场访问受 Steam 规则约束
+  features: 官方原生、无第三方风险
+  language: 中文/英文（随客户端）
+  risk: 官方功能；注意 Steam 市场综合手续费约 15% 且余额不可提现
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 检索核验）
+  audience: 全体玩家
+  review: ok
+- id: res-youpin898-com-2d-3d
+  name: 悠悠 2D/3D 检视
+  aliases: []
+  url: www.youpin898.com
+  taxonomy: pricing
+  tags: []
+  category_src:
+  - 行情与磨损预览
+  sources:
+  - 条目集docx
+  tagline: 悠悠有品内置的饰品 2D 图案与 3D 模型检视
+  use: 购买前查看磨损分布、图案与模型细节
+  key_params: 2D 图案图 + 3D 模型旋转；磨损区间展示
+  features: 与交易流程一体化、支持对比
+  language: 中文
+  risk: 第三方平台内置工具
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内买家
+  review: ok
+- id: res-88dog-com
+  name: 88dog
+  aliases: []
+  url: 88dog.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  sources:
+  - 清单xlsx
+  tagline: 中文 CS2 官箱代开生态站（自开号/云开箱/实景开箱/汰换号/武库星星号/钥匙代购），2021 年 11 月上线至今
+  use: 上号开官箱、云端代开、汰换炼金
+  key_params: 自称注册用户 100 万+；运营方为成都霸霸朵哥网络科技有限公司；2026-01 上线 App、2026-05 上线武库预售跌价无忧
+  features: 云开箱无需上号、实景串流开箱、汰换产物保价机制
+  language: 中文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；自开号/钥匙代购需提供 Steam 账号密码与令牌，账号风险高
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  review: ok
+- id: res-casehug-com
+  name: CaseHug
+  aliases: []
+  url: casehug.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  tagline: 2023 年上线的开箱站
+  use: 虚拟开箱与对战模式
+  key_params: 运营方 DIGITERRMULTI LTD（塞浦路斯）（据第三方核查 2026.11）；用户 50 万+（评测口径）
+  features: 新平台、对战模式、活动福利
+  language: 英文为主
+  risk: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+  as_of: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+  link_status: 可访问（2026.11 抽检）
+  audience: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+  review: ok
+- id: res-cases-gg
+  name: Cases.gg
+  aliases: []
+  url: cases.gg
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  sources:
+  - 清单xlsx
+  tagline: 2026 年活跃的开箱/对战站
+  use: 开箱、Case Battle、升级
+  key_params: 自称 2026 最佳（营销口径，自行甄别）
+  features: 免费盒活动
+  language: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  link_status: 待复核（本轮检索未获独立运营证据）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  review: verified
+- id: res-clash-gg
+  name: Clash.gg
+  aliases: []
+  url: clash.gg
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: Case Battle 玩法热门站
+  tagline_alt:
+    条目集docx: 2023 年上线的开箱与对战站
+    清单xlsx: Case Battle 玩法热门站
+  use: 开箱、对战
+  use_alt:
+    条目集docx: 虚拟开箱、Case Battle 与每日奖励
+    清单xlsx: 开箱、对战
+  key_params: 自称 95 万+ 用户；Trustpilot 3.0（851 条，2026-11 第三方核验）
+  key_params_alt:
+    条目集docx: 运营方 Rust Clash Entertainment Ltd（塞浦路斯）（据第三方核查 2026.11）；用户 95 万+（评测口径）；支持 CS2 皮肤与加密货币提现；Provably Fair 公开验证
+    清单xlsx: 自称 95 万+ 用户；Trustpilot 3.0（851 条，2026-11 第三方核验）
+  features: 对战房、每日免费箱
+  features_alt:
+    条目集docx: 对战模式、每日免费箱、升级器
+    清单xlsx: 对战房、每日免费箱
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-csgofast-gg
+  name: CSGOFast
+  aliases: []
+  url: csgofast.gg
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  tagline: 老牌综合类站点（开箱/对战/娱乐模式集合）
+  use: 虚拟开箱与多模式娱乐
+  key_params: 老牌运营；Provably Fair（第三方评测口径 2026.11）
+  features: 多模式集合、活动丰富
+  language: 英文为主（多语言）
+  risk: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+  as_of: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+  link_status: 可访问（2026.11 抽检）
+  audience: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+  review: ok
+- id: res-csgoluck-com
+  name: CSGOLuck
+  aliases: []
+  url: csgoluck.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  tagline: 开箱与娱乐模式站点（第三方榜单收录口径）
+  use: 虚拟开箱与多模式娱乐
+  key_params: 榜单评分 8.7/10（CSSpot 2026.10 口径）
+  features: 开箱+对战+升级多模式
+  language: 英文为主
+  risk: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+  as_of: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+  link_status: 可访问（2026.11 抽检）
+  audience: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+  review: ok
+- id: res-csgoroll-com
+  name: CSGORoll
+  aliases: []
+  url: csgoroll.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 综合类站点（开箱+游戏，用户基数大）
+  tagline_alt:
+    条目集docx: 综合娱乐站（开箱/Roll/对战玩法集合）
+    清单xlsx: 综合类站点（开箱+游戏，用户基数大）
+  use: 开箱、游戏玩法
+  use_alt:
+    条目集docx: 虚拟开箱与多玩法娱乐
+    清单xlsx: 开箱、游戏玩法
+  key_params: 用户基数大、提款快（第三方评测口径）
+  key_params_alt:
+    条目集docx: 运营方 Max Stacks Limited（圣基茨和尼维斯）（据第三方核查 2026.11）；Provably Fair 公开验证；Roll Chips 结算机制
+    清单xlsx: 用户基数大、提款快（第三方评测口径）
+  features: 新人免费箱
+  features_alt:
+    条目集docx: 多玩法集合、社区活动
+    清单xlsx: 新人免费箱
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；玩法更接近娱乐博彩，风险高于普通开箱站；非官方站点，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-csgotrader-app
+  name: CSGO Trader（CS2 Trader）
+  aliases: []
+  url: csgotrader.app
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 商人工具（独立）
+  sources:
+  - 条目集docx
+  tagline: 开源交易者浏览器扩展（价格标注/报价管理/批量操作；2026.11 补充收录）
+  use: 库存与报价页价格叠加、利润计算、批量上架
+  key_params: Chrome/Edge/Firefox；开源（github.com/gergelyszabo94/csgo-trader-extension）；v3.7（2026.9 更新）；Chrome 商店 40 万+ 安装
+  features: 磨损与多普勒相位显示、批量上架、交易锁倒计时、SteamRep 骗子标记、多价格源（Steam/CS.MONEY/Bitskins/LOOT.FARM/CSGO.TM）
+  language: 英文为主（含多语言翻译）
+  risk: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 商人、高频交易者
+  review: ok
+- id: res-csgotrader-app-csgo-trader
+  name: CSGO Trader 扩展
+  aliases: []
+  url: csgotrader.app
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 商人工具
+  sources:
+  - 清单xlsx
+  tagline: Steam 交易增强浏览器扩展
+  use: 报价增强、比价、批量操作
+  key_params: 开源项目（GitHub 可查源码）
+  features: 价格图表、报价模板
+  language: 英文
+  risk: 需确认符合各平台用户协议，存在账号风险；浏览器扩展需谨慎授权权限
+  as_of: 2026-11 复核
+  link_status: 待复核
+  audience: 饰品商人
+  review: needs_review
+- id: res-daddyskins-com
+  name: DaddySkins
+  aliases: []
+  url: daddyskins.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  sources:
+  - 清单xlsx
+  tagline: 2016 年 12 月起运营的开箱站
+  use: 在线开箱、Case Battle
+  key_params: 自称 provably fair；X 官方号 2026-11 仍在周更活动（约 17 万粉）
+  features: 新手免费箱、周度抽奖
+  language: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11 联网检索核验仍在运营）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  review: verified
+  verified_note: 冲突修正：docx '暂缓收录'说法过时，多源确认仍在运营（2016 起）。
+- id: res-datdrop-com
+  name: DatDrop
+  aliases: []
+  url: datdrop.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 2018 年起运营的开箱站
+  tagline_alt:
+    条目集docx: 开箱站（2026.11 第三方评测高分口径）
+    清单xlsx: 2018 年起运营的开箱站
+  use: 开箱、Case Battle
+  use_alt:
+    条目集docx: 虚拟开箱、对战与升级
+    清单xlsx: 开箱、Case Battle
+  key_params: 2026 年第三方指南在列
+  key_params_alt:
+    条目集docx: 运营方 Gameonomics LP（英国）（据第三方核查 2026.11）；Provably Fair（公开验证页）
+    清单xlsx: 2026 年第三方指南在列
+  features: 对战房
+  features_alt:
+    条目集docx: Case Battle 对战模式、升级器
+    清单xlsx: 对战房
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主
+    清单xlsx: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-farmskins-com
+  name: Farmskins
+  aliases: []
+  url: farmskins.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 老牌开箱站（累计千万级玩家口径）
+  tagline_alt:
+    条目集docx: 老牌开箱站，早年面向国内市场做过支付适配
+    清单xlsx: 老牌开箱站（累计千万级玩家口径）
+  use: 在线开箱、Case Battle
+  use_alt:
+    条目集docx: 虚拟开箱与饰品提取
+    清单xlsx: 在线开箱、Case Battle
+  key_params: 2026 年仍在更新内容与活动
+  key_params_alt:
+    条目集docx: 老牌运营；Provably Fair 未公开确认（第三方评测口径 2026.11）
+    清单xlsx: 2026 年仍在更新内容与活动
+  features: 水晶任务系统、自定义箱
+  features_alt:
+    条目集docx: 箱子设计多样、签到与任务福利、充值渠道本地化历史
+    清单xlsx: 水晶任务系统、自定义箱
+  language: 英文/多语言
+  language_alt:
+    条目集docx: 多语言（含中文界面）
+    清单xlsx: 英文/多语言
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-github-com-jessecar96-steamdesktopauthenticator
+  name: Steam Desktop Authenticator（SDA）
+  aliases: []
+  url: github.com/Jessecar96/SteamDesktopAuthenticator
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 商人工具（独立）
+  sources:
+  - 条目集docx
+  tagline: 开源桌面端 Steam 令牌/交易确认工具
+  use: 桌面端确认交易与登录（替代手机令牌）
+  key_params: Windows；开源项目；需本地保管凭据与会话文件
+  features: 桌面确认交易与登录、代管 Steam Guard 令牌
+  language: 英文
+  risk: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 仅限有技术能力的高级用户（账号安全风险极高，谨慎评估）
+  review: ok
+- id: res-hellcase-com
+  name: Hellcase
+  aliases: []
+  url: hellcase.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 老牌国际开箱站（2016 年运营至今，注册主体 Hellcase OÜ，爱沙尼亚）
+  tagline_alt:
+    条目集docx: 2016 年上线的老牌开箱站
+    清单xlsx: 老牌国际开箱站（2016 年运营至今，注册主体 Hellcase OÜ，爱沙尼亚）
+  use: 在线开箱、Case Battle、升级
+  use_alt:
+    条目集docx: 虚拟开箱、箱子对战、饰品升级与提取
+    清单xlsx: 在线开箱、Case Battle、升级
+  key_params: 自称约 300 种专属箱子；Trustpilot 3.4（8,778 条，2026-11 第三方核验）
+  key_params_alt:
+    条目集docx: 运营方 Molteon Pte. Limited（新加坡）/ Yomoly LTD（塞浦路斯）（据第三方核查 2026.11）；用户 120 万+（评测口径）；Provably Fair（SHA-256）
+    清单xlsx: 自称约 300 种专属箱子；Trustpilot 3.4（8,778 条，2026-11 第三方核验）
+  features: 免费箱活动、促销码
+  features_alt:
+    条目集docx: 箱库丰富、每日免费箱、Case Battle 对战与升级模式
+    清单xlsx: 免费箱活动、促销码
+  language: 英文/多语言
+  language_alt:
+    条目集docx: 多语言（含中文界面）
+    清单xlsx: 英文/多语言
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-hypedrop-com
+  name: HypeDrop
+  aliases: []
+  url: hypedrop.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 神秘盒子 + CS2 箱子双线平台（2026-11 多家评测在列）
+  tagline_alt:
+    条目集docx: 盲盒类平台（覆盖 CS2 等多品类）
+    清单xlsx: 神秘盒子 + CS2 箱子双线平台（2026-11 多家评测在列）
+  use: 开箱、实物寄送、加密货币提款
+  use_alt:
+    条目集docx: 多品类盲盒开箱与提取
+    清单xlsx: 开箱、实物寄送、加密货币提款
+  key_params: 盒子 $0.17 起（第三方评测口径）
+  key_params_alt:
+    条目集docx: 多品类盲盒模式；具体运营主体与规则以官网披露为准
+    清单xlsx: 盒子 $0.17 起（第三方评测口径）
+  features: 新人 3 个免费盒
+  features_alt:
+    条目集docx: 盲盒开箱、直播开箱联动
+    清单xlsx: 新人 3 个免费盒
+  language: 英文
+  language_alt:
+    条目集docx: 英文为主（多语言）
+    清单xlsx: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-key-drop-com
+  name: Key-Drop
+  aliases:
+  - Key-Drop 饰品充值通道（Pay By Skins）
+  url: key-drop.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 充值类
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 开箱站内饰品充值通道示例
+  tagline_alt:
+    条目集docx: 2017 年上线的大型开箱站（2026.11 多榜单首位口径）
+    清单xlsx: 开箱站内饰品充值通道示例
+  use: 用库存饰品为站点余额充值
+  use_alt:
+    条目集docx: 虚拟开箱、箱子对战与活动福利
+    清单xlsx: 用库存饰品为站点余额充值
+  key_params: 受 Steam 交易保护新政影响：到账分“立即/8 天后”两档
+  key_params_alt:
+    条目集docx: 运营方 AKONTES LTD（塞浦路斯）（据第三方核查 2026.11）；注册用户 1400 万+（评测口径）；Provably Fair（SHA-256）；提取速度评测口径小于 60 秒
+    清单xlsx: 受 Steam 交易保护新政影响：到账分“立即/8 天后”两档
+  features: 8 天冻结可付费加速
+  features_alt:
+    条目集docx: Case Battle 对战模式发源站之一（2019 年上线）、任务与活动体系
+    清单xlsx: 8 天冻结可付费加速
+  language: 英文
+  language_alt:
+    条目集docx: 多语言（含中文界面）
+    清单xlsx: 英文
+  risk: 账户与资金安全、平台合规风险、非官方渠道谨慎使用；叠加开箱类风险
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 账户与资金安全、平台合规风险、非官方渠道谨慎使用；叠加开箱类风险
+  as_of: 帮助文档 2026-05 更新
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 帮助文档 2026-05 更新
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户
+  review: conflict
+- id: res-skin-club
+  name: Skin.Club
+  aliases: []
+  url: skin.club
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 免费箱玩法见长的开箱站
+  tagline_alt:
+    条目集docx: 2020 年上线的开箱站
+    清单xlsx: 免费箱玩法见长的开箱站
+  use: 开箱、免费箱
+  use_alt:
+    条目集docx: 虚拟开箱与饰品提取
+    清单xlsx: 开箱、免费箱
+  key_params: 自称 80 万+ 用户（第三方评测口径）
+  key_params_alt:
+    条目集docx: 运营方 MOONTAIN LIMITED（塞浦路斯）（据第三方核查 2026.11）；用户 80 万+（评测口径）；支持卡与加密货币充值
+    清单xlsx: 自称 80 万+ 用户（第三方评测口径）
+  features: 每日免费箱
+  features_alt:
+    条目集docx: 自定义箱、升级模式、订阅活动
+    清单xlsx: 每日免费箱
+  language: 英文
+  language_alt:
+    条目集docx: 多语言（含中文界面）
+    清单xlsx: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  risk_alt:
+    条目集docx: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+    清单xlsx: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 核验在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+    清单xlsx: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  audience_alt:
+    条目集docx: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+    清单xlsx: 仅限成年用户（生态记录，不作推荐）
+  review: conflict
+- id: res-skinpay-com
+  name: SkinPay
+  aliases: []
+  url: skinpay.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 充值类
+  sources:
+  - 清单xlsx
+  tagline: 饰品支付网关（2016 年起），让站点接受“用饰品付款”
+  use: 用 CS2/Dota2 饰品向接入站点充值/支付
+  key_params: 自称 1000+ 站点接入；对接站点 0 佣金开通
+  features: API/SDK、次日结算或自动提现
+  language: 英文
+  risk: 账户与资金安全、平台合规风险、非官方渠道谨慎使用；接入站点风险各异，仅向可信站点使用
+  as_of: 2026-11 核验在线（Key-Drop/CaseHug 等在用）
+  link_status: 已核验·在线（2026-11）
+  audience: 仅限成年用户
+  review: ok
+- id: res-skins-cash
+  name: Skins.cash
+  aliases: []
+  url: skins.cash
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 充值类
+  sources:
+  - 清单xlsx
+  tagline: 饰品即时变现平台
+  use: 饰品换现金（Payoneer/Visa/加密货币等）
+  key_params: 自称成交 6200 万+ 件、用户 470 万+；加密类渠道约 15 分钟到账，卡类最长 5 个工作日
+  features: 即时报价、多出金渠道
+  language: 英文
+  risk: 账户与资金安全、平台合规风险、非官方渠道谨慎使用
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 仅限成年用户
+  review: ok
+- id: res-skinsback-com
+  name: SkinsBack
+  aliases: []
+  url: skinsback.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 充值类（独立）
+  sources:
+  - 条目集docx
+  tagline: 饰品支付/充值基础设施（用饰品为第三方网站充值付款）
+  use: 玩家以 CS2/DOTA2/Rust 饰品向接入网站充值；商家接入饰品支付
+  key_params: 官网口径：250 万+ 饰品库存、578+ 接入项目、1000 万+ 用户、运营近十年；仅需交易链接即可付款
+  features: B2B 饰品支付网关、消费者侧充值入口、API 集成
+  language: 英文/俄文等
+  risk: 账户与资金安全、平台合规风险；非官方渠道谨慎使用；充值余额与平台积分/代币存在使用限制与价值波动风险
+  as_of: 2026.11 核验（2026.11 补充收录）
+  link_status: 可访问（2026.11 抽检）
+  audience: 生态研究者、开发者（接入评估）
+  review: ok
+- id: res-skinsluck-com
+  name: SkinsLuck
+  aliases: []
+  url: skinsluck.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类（独立）
+  sources:
+  - 条目集docx
+  tagline: 2022 年上线的开箱站
+  use: 虚拟开箱与升级模式
+  key_params: 运营方 SL Nexora Ltd（伯利兹），披露 Anjouan 牌照 ALSI-202510017-FI1（据第三方核查 2026.11）；用户 50 万+（评测口径）；Provably Fair 公开验证页
+  features: 免费箱活动、升级模式
+  language: 英文为主（多语言）
+  risk: 监管灰色地带、未成年人不可参与；开箱具有随机博彩属性，存在成瘾与资金损失风险；非官方站点，饰品提取依赖第三方机器人，存在账号风险；不构成使用推荐
+  as_of: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
+  link_status: 可访问（2026.11 抽检）
+  audience: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
+  review: ok
+- id: res-steaminventoryhelper-com
+  name: Steam Inventory Helper（SIH）
+  aliases: []
+  url: steaminventoryhelper.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 商人工具
+  - 商人工具（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 库存批量管理扩展
+  tagline_alt:
+    条目集docx: Steam 交易增强扩展（批量出售/库存估值/比价）
+    清单xlsx: 库存批量管理扩展
+  use: 批量上架/下架、快速报价
+  use_alt:
+    条目集docx: 批量上架出售、库存估值、跨市场比价
+    清单xlsx: 批量上架/下架、快速报价
+  key_params: 装机量大的老扩展
+  key_params_alt:
+    条目集docx: Chrome/Edge 等浏览器扩展；与 Market.CSGO、SteamRep 数据集成（扩展商店披露口径）
+    清单xlsx: 装机量大的老扩展
+  features: 批量发送报价
+  features_alt:
+    条目集docx: 批量出售、库存总估值、多市场价格对比、交易通知与快速接受
+    清单xlsx: 批量发送报价
+  language: 英/中
+  language_alt:
+    条目集docx: 英文/中文（多语言）
+    清单xlsx: 英/中
+  risk: 需确认符合各平台用户协议，存在账号风险；浏览器扩展需谨慎授权权限
+  risk_alt:
+    条目集docx: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
+    清单xlsx: 需确认符合各平台用户协议，存在账号风险；浏览器扩展需谨慎授权权限
+  as_of: 2026-11 复核
+  as_of_alt:
+    条目集docx: 2026.11 核验
+    清单xlsx: 2026-11 复核
+  link_status: 待复核
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 待复核
+  audience: 饰品商人
+  audience_alt:
+    条目集docx: 商人、库存管理用户
+    清单xlsx: 饰品商人
+  review: needs_review
+- id: res-steampp-net
+  name: Watt Toolkit（原 Steam++）
+  aliases: []
+  url: steampp.net
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 商人工具（独立）
+  sources:
+  - 条目集docx
+  tagline: 开源 Steam 工具箱（网络加速/令牌管理/库存辅助）
+  use: Steam 访问加速、令牌管理与市场辅助
+  key_params: Windows/macOS/Linux/Android；开源（github.com/BeyondDimension/Steam++）
+  features: 本地网络加速、Steam Guard 令牌管理、市场与库存辅助
+  language: 中文/英文
+  risk: 需确认符合各平台用户协议，存在账号风险；扩展类工具注意来源与权限安全
+  as_of: 2026.11 核验
+  link_status: 可访问（2026.11 抽检）
+  audience: 国内 Steam 用户、商人
+  review: ok
+- id: res-wtcsgo-com
+  name: WTCSGO（万泰）
+  aliases: []
+  url: wtcsgo.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  sources:
+  - 清单xlsx
+  tagline: 中文 CS2 钥匙商城与自抽自开号站（武库星星号/一发入魂/多类官箱）
+  use: 上号开官箱、手机开箱
+  key_params: 支持手机端开箱；抖音/虎牙主播推广
+  features: 一发入魂拼箱、钥匙代购
+  language: 中文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；自开号/钥匙代购需提供 Steam 账号密码与令牌，账号风险高
+  as_of: 2026-11 核验在线
+  link_status: 已核验·在线（2026-11）
+  audience: 仅限成年用户（生态记录，不作推荐）
+  review: ok
+- id: res-wtfskins-com
+  name: WTFSkins
+  aliases: []
+  url: wtfskins.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 开箱类
+  sources:
+  - 清单xlsx
+  tagline: 老牌站点，2026-11 未检索到活跃运营证据
+  use: 开箱（历史）
+  key_params: 状态存疑，谨慎对待
+  features: —
+  language: 英文
+  risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；涉及账号与资金安全
+  as_of: 2026-11 未获活跃证据
+  link_status: 存疑·待复核
+  audience: 仅限成年用户（生态记录，不作推荐）
+  review: needs_review
+- id: res-zbt-com
+  name: ZBT（扎比特社区）
+  aliases:
+  - ZBT（扎比特）
+  url: www.zbt.com
+  taxonomy: risky
+  tags: []
+  category_src:
+  - 充值类
+  - 充值类（独立）
+  sources:
+  - 条目集docx
+  - 清单xlsx
+  tagline: 区块链游戏饰品社区（ZBT Global），饰品市场已稳定币化
+  tagline_alt:
+    条目集docx: 游戏数字资产社区与充值/兑换平台（C5GAME 关联品牌；2026.11 补充收录）
+    清单xlsx: 区块链游戏饰品社区（ZBT Global），饰品市场已稳定币化
+  use: 饰品市场交易、出入金
+  use_alt:
+    条目集docx: 游戏充值与道具兑换、饰品交易、社区任务与积分活动
+    清单xlsx: 饰品市场交易、出入金
+  key_params: 饰品市场以 USDT 结算；法币充值渠道已关闭，存量余额按规则提现（最低 5 美元）
+  key_params_alt:
+    条目集docx: 站内以 T 币计价结算；覆盖 CS2/DOTA2 等品类；自动发货与求购机制；社区积分（ZBT）可参与活动
+    清单xlsx: 饰品市场以 USDT 结算；法币充值渠道已关闭，存量余额按规则提现（最低 5 美元）
+  features: 稳定币出入金、社区积分体系
+  features_alt:
+    条目集docx: 饰品市场+社区生态、ROLL 房活动、任务获取积分
+    清单xlsx: 稳定币出入金、社区积分体系
+  language: 中/英
+  language_alt:
+    条目集docx: 中文/英文
+    清单xlsx: 中/英
+  risk: 账户与资金安全、平台合规风险、非官方渠道谨慎使用；涉及虚拟货币（USDT）合规风险
+  risk_alt:
+    条目集docx: 账户与资金安全、平台合规风险；非官方渠道谨慎使用；充值余额与平台积分/代币存在使用限制与价值波动风险
+    清单xlsx: 账户与资金安全、平台合规风险、非官方渠道谨慎使用；涉及虚拟货币（USDT）合规风险
+  as_of: 稳定币化升级公告；2026-11 复核在线
+  as_of_alt:
+    条目集docx: 2026.11 核验（2026.11 补充收录）
+    清单xlsx: 稳定币化升级公告；2026-11 复核在线
+  link_status: 已核验·在线（2026-11）
+  link_status_alt:
+    条目集docx: 可访问（2026.11 抽检）
+    清单xlsx: 已核验·在线（2026-11）
+  audience: 仅限成年用户
+  audience_alt:
+    条目集docx: 仅作生态研究参考，谨慎使用
+    清单xlsx: 仅限成年用户
+  review: conflict

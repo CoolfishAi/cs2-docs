@@ -1,0 +1,169 @@
+as_of: "2026-11-30"
+active_duty_season: "Premier Season 5（约 2026-07 起）"
+note: "现役 Active Duty 7 图口径综合自社区与赛事整理（2026-11-30），实际匹配池随赛季轮换，请以 Valve 官方更新日志为准。"
+
+maps:
+  - id: map-mirage
+    name: Mirage
+    zh_name: 荒漠迷城
+    pool: active_duty
+    rotation_note: "长期常驻现役竞技池的经典地图。"
+    summary: "最均衡的经典三线地图，以中路控制权为核心，攻防节奏清晰、道具点位最成熟。"
+    callouts:
+      - {zh: T家, en: T Spawn, alias: 匪家, desc: T 方出生点及后方外围区域。}
+      - {zh: A1 / A斜坡, en: A Ramp, alias: A1坡, desc: T 方地面进攻 A 包点的主要通道。}
+      - {zh: A二楼 / 皇宫, en: Palace, alias: 皇宫, desc: 通向 A 点的高台走廊，可直接架跳台或下包点。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 包含三箱（Triple）、火箱（Firebox）、默认包位等掩体。}
+      - {zh: 三明治, en: Sandwich, alias: 死点夹角, desc: A1 出口与跳台之间的贴墙凹槽近点。}
+      - {zh: 跳台, en: Stairs, alias: A跳台, desc: 连接丛林与 A 包点的高台阶梯，架枪关键点。}
+      - {zh: 丛林, en: Jungle, alias: Jungle, desc: 警家与中路连接之间的转点通道。}
+      - {zh: 连接, en: Connector, alias: A连接, desc: 连通中路与 A 包点/丛林的斜坡通道。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: CT 方出生点，含门口售票亭方向防线。}
+      - {zh: 售票亭 / 门票, en: Ticket Booth, alias: 亭子, desc: 警家进 A 点的带玻璃小亭及上方站位。}
+      - {zh: 中路, en: Mid, alias: 中路, desc: 全图节奏枢纽，连接 VIP、连接与 B 小。}
+      - {zh: VIP / 窗台, en: Window / Sniper's Nest, alias: 狙击位, desc: 中路正对面的高台窗口，狙击手常规架点。}
+      - {zh: 下水道, en: Underpass, alias: 地下道, desc: T 方通往 VIP 脚下与中路近点的地下通道。}
+      - {zh: B小, en: Short / Catwalk, alias: B短, desc: 中路通往 B 包点及中路包夹的狭长过道。}
+      - {zh: B二楼, en: B Apartments, alias: B2, desc: T 方进攻 B 包点的主要室内走廊。}
+      - {zh: 超市 / 厨房, en: Market / Kitchen, alias: 警家超市, desc: 警家通往 B 包点的室内通道与窗口。}
+      - {zh: 货车, en: Van, alias: 跳车, desc: B 二楼出口下方可踩上观察二楼的箱车。}
+      - {zh: 沙发, en: Bench, alias: 长椅, desc: B 包点靠角落的长椅掩体位。}
+      - {zh: B包点, en: B Site, alias: B点, desc: B 区下包点，柱子与角落可卡点。}
+
+  - id: map-inferno
+    name: Inferno
+    zh_name: 炼狱小镇
+    pool: active_duty
+    rotation_note: "长期常驻现役竞技池。"
+    summary: "窄巷众多、道具交换极其密集的地图，香蕉道控图与 A 区多点同步夹击是胜负关键。"
+    callouts:
+      - {zh: T家, en: T Spawn, alias: 匪家, desc: T 方出生点。}
+      - {zh: 中路, en: Mid, alias: 大中路, desc: T 家出门直通 A1 与链接的主路。}
+      - {zh: 侧道, en: Second Mid / Alt Mid, alias: 二中路, desc: 通向 A 二楼与中路夹角的侧翼道路。}
+      - {zh: 香蕉道, en: Banana, alias: 香蕉, desc: 通向 B 包点的唯一正面窄长通道，开局道具争夺核心。}
+      - {zh: 木堆 / 石板, en: Car / Logs, alias: 车位/半墙, desc: 香蕉道前段（石板/半墙）与中段掩体（木堆/车位）。}
+      - {zh: 棺材, en: Coffins, alias: 棺材位, desc: B 包点左后方通往警家的石棺高点掩体。}
+      - {zh: 三箱 / 新箱, en: New Box, alias: 一箱/二箱/三箱, desc: B 包点内的标志性箱体掩体组合。}
+      - {zh: B包点, en: B Site, alias: B点, desc: 包含喷泉（Fountain）、死点（Dark）等架点。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: CT 出生点及 B/A 回防必经之路。}
+      - {zh: 警家拱门, en: Arch, alias: A连接, desc: 中路左侧通往图书馆和 B 区回防的拱门通道。}
+      - {zh: 图书馆, en: Library, alias: 书房, desc: 紧邻 A 包点大坑后方的转点房间。}
+      - {zh: 锅炉房, en: Boiler, alias: 锅炉, desc: 中路通往 A 二楼的楼梯间连接点。}
+      - {zh: A1 / 马棚, en: Long / Lane, alias: 阳伞/马棚, desc: 中路右侧直入 A 包点的地面道路。}
+      - {zh: A二楼, en: Apartments, alias: A2, desc: 上方俯瞰 A 包点、连接阳台（Balcony）的室内走廊。}
+      - {zh: 大坑, en: Pit, alias: A坑, desc: A 包点右侧低洼处及小坑（Mini Pit），CT 最强守点之一。}
+      - {zh: 墓地, en: Graveyard, alias: 墓地, desc: 大坑上方带栏杆的高台架点。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 包含默认箱子与草车位。}
+
+  - id: map-dust2
+    name: Dust II
+    zh_name: 炙热沙城 II
+    pool: active_duty
+    rotation_note: "经典地图，目前位于现役竞技池。"
+    summary: "对枪法与架狙要求最直观的对称式地图，A 大争夺与 A 小夹击最为常见。"
+    callouts:
+      - {zh: T家, en: T Spawn, alias: 匪家, desc: 开局狙击手即可中门对狙的出生点高台。}
+      - {zh: A门, en: Long Doors, alias: A大门, desc: T 方进入 A 大道的双门房间。}
+      - {zh: A大, en: A Long, alias: A大道, desc: 宽阔远距离交火通道，决定 A 区外围控制权。}
+      - {zh: A大坑, en: Pit, alias: 大坑, desc: A 大右侧深坑，掩体极佳，适合狙击或断后。}
+      - {zh: A大车位, en: Car, alias: 蓝车, desc: A 大尽头靠墙汽车掩体。}
+      - {zh: 蓝箱 / 鹅位, en: Goose, alias: 鹅位, desc: A 包点最里侧角落喷漆墙位置。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 衔接 A 斜坡与 A 小的高台包点。}
+      - {zh: A斜坡, en: A Ramp, alias: 斜坡, desc: A 大斜上包点或警家通往 A 包点的坡道。}
+      - {zh: A小, en: A Short / Catwalk, alias: 小道, desc: 中路 XBOX 上方通向 A 包点的高台窄道。}
+      - {zh: 中路, en: Mid, alias: 中路, desc: 串联 T 家、A 小与中门的对狙走廊。}
+      - {zh: XBOX, en: Xbox, alias: 跳箱, desc: 中路靠近中门的木箱，封过点烟或单人垫步上 A 小的关键点。}
+      - {zh: 中门, en: Mid Doors, alias: 中路双门, desc: 分隔中路与警家/B 门的双扇木门。}
+      - {zh: 上B洞 / 下B洞, en: Upper / Lower B Tunnels, alias: B通, desc: T 方进攻 B 点或从中路反绕下水道/B 洞的暗道。}
+      - {zh: B包点, en: B Site, alias: B点, desc: 包含死点、大箱、车位等守点。}
+      - {zh: 狗洞 / B窗, en: Window, alias: 狗洞, desc: B 点靠中路方向的高台缺口，可回防或投掷道具。}
+      - {zh: B门, en: B Doors, alias: B大门, desc: 警家进入 B 包点的正面门洞。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: 位于 A 斜坡下方、中门后方的通道区域。}
+
+  - id: map-nuke
+    name: Nuke
+    zh_name: 核子危机
+    pool: active_duty
+    rotation_note: "长期常驻现役竞技池。"
+    summary: "罕见的上下双层垂直结构地图，声音辨位难度高，外场控图与正门/铁板同步夹 A 是经典节奏。"
+    callouts:
+      - {zh: 外场, en: Outside, alias: 室外, desc: 地图南侧开阔区域，烟墙过点与远距离对枪焦点。}
+      - {zh: 红箱, en: Red Box, alias: 大红箱, desc: 外场中央标志性红色集装箱，T 方过点前哨。}
+      - {zh: 正门, en: Main, alias: 蓝门/大门, desc: 外场直接拐入 A 包点的宽大门洞。}
+      - {zh: 铁门 / 小屋, en: Squeaky / Hut, alias: 吱嘎门/小黑屋, desc: 黄色大厅通往 A 点的可破坏单门（Squeaky）与右侧木屋（Hut）。}
+      - {zh: 黄房 / 大厅, en: Lobby, alias: 大厅, desc: T 方进内场与铁板前的室内集结大厅。}
+      - {zh: 铁板, en: Ramp, alias: 斜坡, desc: 连接黄房与地下 B 区斜坡的关键守区。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 上层核反应堆大厅，正门/铁门/小屋/三楼多方向交火。}
+      - {zh: 三楼 / 天堂, en: Heaven, alias: 死楼/高台, desc: 俯瞰整个 A 包点的二层围栏高台及背后小房（Hell）。}
+      - {zh: 管道 / 通风口, en: Vents, alias: 管道, desc: 从 A 点直通地下 B 区控制室旁的金属通风井。}
+      - {zh: 地下 / 秘密通道, en: Secret, alias: 地下阶梯, desc: 外场角落直下 B 点后方的楼梯暗道。}
+      - {zh: 控制室 / 广播室, en: Radio, alias: 广播室, desc: 黄房与铁板之间的室内转角房间。}
+      - {zh: B包点, en: B Site, alias: B点, desc: 下层反应堆核心区，包括死点暗房（Dark）与水池。}
+      - {zh: 单向门 / 双门, en: Double Doors, alias: B双门, desc: 连接 B 包点与控制室/死门区域的金属门。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: CT 出生点，可快速上天堂或下铁板、走外场。}
+
+  - id: map-ancient
+    name: Ancient
+    zh_name: 远古遗迹
+    pool: active_duty
+    rotation_note: "现役竞技池主力地图。"
+    summary: "植被与遗迹石墙为主的经典三线图，中路与甜甜圈的争夺直接决定转点速度。"
+    callouts:
+      - {zh: T家, en: T Spawn, alias: 匪家, desc: T 方出生点广场。}
+      - {zh: 中路, en: Mid, alias: 中路, desc: 开局抢点与烟雾对耗的核心开阔地带。}
+      - {zh: 甜甜圈, en: Donut, alias: 圆环房, desc: 连通中路与 A 包点的圆形通道，可包夹 A 或快速转点。}
+      - {zh: 红房 / 中路小屋, en: Red Room / House, alias: 小屋, desc: 靠近 T 方一侧中路的高台掩体房。}
+      - {zh: A大, en: A Main, alias: A主道, desc: T 方进攻 A 包点的正面长通道。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 开阔带石台包点。}
+      - {zh: 神庙 / 大殿, en: Temple, alias: 神庙, desc: 警家进入 A 包点后方的长廊通道。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: CT 方出生点，分往神庙与 B 区两条回防线。}
+      - {zh: B斜坡, en: B Ramp, alias: B大坡, desc: T 方进攻 B 区的前置阶梯与斜坡入口。}
+      - {zh: 黑屋 / 洞穴, en: Cave, alias: 洞穴/小黑屋, desc: 连通中路与 B 斜坡/B 点的黑暗通道。}
+      - {zh: B小 / 通道, en: Lane, alias: B小道, desc: 贴近黑屋侧翼直入 B 包点的室外长条路线。}
+      - {zh: B包点, en: B Site, alias: B点, desc: 包含大柱子（Pillar）与包点后方长廊（Back Site）。}
+
+  - id: map-anubis
+    name: Anubis
+    zh_name: 阿努比斯
+    pool: active_duty
+    rotation_note: "2025-07 曾被移出；2026-01-21（Premier S4）调整结构后重返现役池。"
+    summary: "带有独特水下运河路线的攻防地图，控住水路即可通过黑屋直接渗透 B 点或夹击中路。"
+    callouts:
+      - {zh: T家, en: T Spawn, alias: 匪家, desc: T 方出生点。}
+      - {zh: 运河 / 水下, en: Canal / Water, alias: 水路, desc: 地图中段低洼水渠，可通往黑屋及 A 大侧门阶梯。}
+      - {zh: 中路, en: Mid, alias: 中路, desc: 衔接桥面与双门、决定中路控图的主路。}
+      - {zh: 中路桥, en: Bridge, alias: 木桥/桥上, desc: 横跨运河的通路，可架中门或下水。}
+      - {zh: A大, en: A Main, alias: A大, desc: T 方进攻 A 包点的宽大入口。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 带喷泉台阶与柱子的宽阔包点。}
+      - {zh: 天堂 / A高台, en: Heaven, alias: 平台, desc: A 点俯瞰入口的二层高台及窗口。}
+      - {zh: 摄像机 / A连接, en: Camera / Connector, alias: 相机位, desc: 连通中路与 A 点的走廊。}
+      - {zh: 黑屋 / B连接, en: Dark / Connector, alias: 水下黑屋, desc: 水路通往 B 包点的地下暗道，进攻 B 点关键跳板。}
+      - {zh: B大, en: B Main, alias: B主道, desc: 街道直通 B 包点正面的入口。}
+      - {zh: 宫殿 / 神殿, en: Palace, alias: B后路, desc: 警家进入 B 包点的长廊通道。}
+      - {zh: 街道, en: Street, alias: 街区, desc: T 家左侧通向 B 大的通道。}
+      - {zh: B包点, en: B Site, alias: B点, desc: 石柱林立的包点，包含后点与拐角掩体。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: 连接 A 天堂与 B 宫殿的回防起点。}
+
+  - id: map-cache
+    name: Cache
+    zh_name: 死城之谜
+    pool: active_duty
+    rotation_note: "2026-04 重制回归匹配；2026-07-08（Premier S5）替换 Overpass 进入现役池（社区来源，待官方再核）。"
+    summary: "FMPONE 操刀重制的经典三线图，中路快速对抗与 A 大/蓝门夹 A 是标志性打法。"
+    callouts:
+      - {zh: T家, en: T Spawn, alias: 匪家, desc: T 方出生点。}
+      - {zh: A大, en: A Main, alias: A主道, desc: T 方正面前推 A 包点的宽通道。}
+      - {zh: 叉车, en: Forklift, alias: 红叉车, desc: A 包点靠近 A 大出口的经典掩体位。}
+      - {zh: 蓝门 / 铁门, en: Squeaky, alias: 吱嘎门, desc: 通向 A 包点侧翼的铁门房间。}
+      - {zh: 白箱, en: Quad, alias: 四箱, desc: A 包点靠近蓝门侧的多箱掩体区。}
+      - {zh: A包点, en: A Site, alias: A点, desc: 含默认包位与红箱掩体。}
+      - {zh: 高速 / A连接, en: Highway, alias: 高速路, desc: 中路与警家连接通往 A 包点的长直廊道。}
+      - {zh: 车库, en: Garage, alias: 车库, desc: T 方出中路的门洞室内区。}
+      - {zh: 中路, en: Mid, alias: 中路, desc: 宽阔开局交火区，决定高速与管道控制权。}
+      - {zh: 白房 / Z字连接, en: Z / Connector, alias: Z字房, desc: 警家正对中路的 Z 型连接通道。}
+      - {zh: 管道, en: Vent, alias: 通风管, desc: 中路通向棋盘格的金属爬行管道。}
+      - {zh: 棋盘格 / 毒气室, en: Checkers, alias: 毒气室, desc: B 区下方带黑白格地板的掩体室，紧连 B 大与管道。}
+      - {zh: B大, en: B Main, alias: B主道, desc: T 方正面进攻 B 包点与棋盘格的入口。}
+      - {zh: B二楼 / 天堂, en: Heaven, alias: B高台, desc: 俯瞰 B 包点的二层走廊，CT 主力守点。}
+      - {zh: B包点, en: B Site, alias: B点, desc: 含包点铁箱与死点角落（Headshot）。}
+      - {zh: 警家, en: CT Spawn, alias: CT家, desc: CT 出生点。}
