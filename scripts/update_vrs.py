@@ -5,8 +5,11 @@ import os
 import re
 import sys
 import tempfile
+import time
 from datetime import date
+from http.client import IncompleteRead
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 
@@ -24,8 +27,17 @@ def fetch(url):
     headers = {"User-Agent": "cs2-docs-vrs-sync"}
     if url.startswith(API + "/") and os.getenv("GITHUB_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
-    with urlopen(Request(url, headers=headers), timeout=30) as response:
-        return response.read().decode("utf-8-sig")
+    request = Request(url, headers=headers)
+    for attempt in range(4):
+        try:
+            with urlopen(request, timeout=30) as response:
+                return response.read().decode("utf-8-sig")
+        except (OSError, IncompleteRead) as error:
+            if isinstance(error, HTTPError) and error.code < 500 and error.code != 429:
+                raise
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
 
 
 def latest_files(entries, year):
@@ -119,7 +131,7 @@ if __name__ == "__main__":
     try:
         snapshot = fetch_snapshot()
         changed = save_snapshot(snapshot, OUTPUT)
-    except (OSError, ValueError, IndexError, KeyError) as error:
+    except (OSError, ValueError, IndexError, KeyError, IncompleteRead) as error:
         sys.exit(f"VRS update failed: {error}")
     print(f"VRS {snapshot['as_of']} ({snapshot['source_commit'][:12]}): "
           f"{'updated' if changed else 'unchanged'}")
