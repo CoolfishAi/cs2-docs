@@ -9,6 +9,8 @@ import tarfile
 import tempfile
 from urllib.request import urlopen
 
+from mkdocs.utils import get_relative_url
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from retrieval import Encoder, INDEX, MODEL_FILES, REVISION, ROOT, ensure_model, load_corpus, load_or_build_index
 
@@ -41,7 +43,18 @@ def runtime_archive():
     return archive
 
 
+def on_page_content(html, page, config, files):
+    if page.file.src_uri == "reference/weapons.md":
+        script = get_relative_url("assets/reading/weapon-comparison.js", page.url)
+        return f'{html}\n<script defer src="{script}"></script>'
+    return html
+
+
 def on_post_build(config):
+    reading = Path(config.site_dir, "assets/reading")
+    reading.mkdir(parents=True, exist_ok=True)
+    for name in ("reading.css", "mermaid.js", "weapon-comparison.js"):
+        shutil.copyfile(ROOT / "wiki" / name, reading / name)
     docs, corpus_hash = load_corpus()
     load_or_build_index(docs, corpus_hash, Encoder)
     dest = Path(config.site_dir, "assets/semantic")
