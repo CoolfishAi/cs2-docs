@@ -6,11 +6,43 @@ import sys
 
 import yaml
 
-from retrieval import (Encoder, FUSION, MODEL, REVISION, ROOT, Tfidf, hybrid_ranking,
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from scripts.retrieval import (Encoder, FUSION, MODEL, REVISION, ROOT, Tfidf, hybrid_ranking,
                        load_corpus, load_or_build_index, semantic_ranking, sha256, write_json)
 
 QUESTIONS = ROOT / "data" / "eval" / "questions.yaml"
 REPORT = ROOT / "build" / "retrieval_eval.json"
+GRADE_FIELDS = {"single": "first_hit_rank", "multi": "multi_hit_rank", "boundary": "evidence_hit_rank"}
+
+
+def jointly_coverable(matches, required, k):
+    """Can at most k distinct chunks supply all terms? Inputs are small keyword sets."""
+    choices = set(matches) - {frozenset()}
+    reached = {frozenset()}
+    for _ in range(min(k, len(required))):
+        combined = {a | b for a in reached for b in choices}
+        if required in combined:
+            return True
+        if combined <= reached:
+            break
+        reached.update(combined)
+    return False
+
+
+def score_top(top, matches, required, eligible):
+    seen = set()
+    single = multi = evidence = None
+    for rank, i in enumerate(top, 1):
+        if matches[i] == required:
+            single = single or rank
+            if i in eligible:
+                evidence = evidence or rank
+        seen.update(matches[i])
+        if seen == required:
+            multi = multi or rank
+    return {"first_hit_rank": single, "multi_hit_rank": multi, "evidence_hit_rank": evidence}
 
 
 def main():
@@ -38,10 +70,32 @@ def main():
 
     rows = []
     contents = [doc["text"].lower() for doc in documents]
+    corpus_pages = [doc["meta"]["path"].partition("#")[0] for doc in documents]
     for question in questions:
         keywords = [str(k).lower() for k in question["must"]]
-        relevant = {i for i, text in enumerate(contents) if all(k in text for k in keywords)}
-        row = {"q": question["q"], "must": keywords, "coverable": bool(relevant)}
+        required = frozenset(keywords)
+        if not required or "" in required:
+            raise ValueError(f"Empty keywords: {question['q']}")
+        matches = [frozenset(k for k in required if k in text) for text in contents]
+        kind = question.get("kind", "single")
+        if kind not in GRADE_FIELDS:
+            raise ValueError(f"Unknown evaluation kind {kind!r}: {question['q']}")
+        pages = question.get("evidence_pages", [])
+        if (kind == "boundary") != bool(pages):
+            raise ValueError(f"Only boundary questions require evidence_pages: {question['q']}")
+        if set(pages).difference(corpus_pages):
+            raise ValueError(f"Unknown evidence page: {question['q']}")
+        eligible = {i for i, page in enumerate(corpus_pages) if page in pages}
+        coverable = required in matches
+        task_coverable = coverable
+        if kind == "multi":
+            task_coverable = coverable or jointly_coverable(matches, required, args.k)
+        elif kind == "boundary":
+            task_coverable = any(matches[i] == required for i in eligible)
+        row = {"q": question["q"], "must": keywords, "kind": kind, "coverable": coverable,
+               "task_coverable": task_coverable}
+        if pages:
+            row["evidence_pages"] = pages
         rankings = {}
         if needs_lexical:
             rankings["tfidf"] = tfidf.rank(question["q"])
@@ -51,21 +105,28 @@ def main():
             rankings["hybrid"] = hybrid_ranking(rankings["bge"], rankings["tfidf"])
         for backend in backends:
             top = [i for i, score in rankings[backend][:args.k]]
-            first_hit = next((n for n, i in enumerate(top, 1) if i in relevant), None)
-            row[backend] = {"first_hit_rank": first_hit, "top_ids": [documents[i]["id"] for i in top]}
+            score = score_top(top, matches, required, eligible)
+            score["task_hit_rank"] = score[GRADE_FIELDS[kind]]
+            if kind != "boundary":
+                del score["evidence_hit_rank"]
+            row[backend] = {**score, "top_ids": [documents[i]["id"] for i in top]}
         rows.append(row)
 
     total = len(rows)
     coverable = sum(row["coverable"] for row in rows)
     report = {"question_count": total, "document_count": len(documents), "k": args.k,
-              "coverable": coverable, "corpus_sha256": corpus_hash,
+              "coverable": coverable, "task_coverable": sum(r["task_coverable"] for r in rows),
+              "corpus_sha256": corpus_hash,
               "questions_sha256": sha256(question_text.encode("utf-8")),
               "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
               "metrics": {}, "results": rows}
+    report["task_rule"] = ("single: all terms in one chunk; multi: every term in at least one of the first k "
+                           "chunks; boundary: all terms in one chunk from a listed evidence page.")
     if needs_vectors:
         report["model"] = MODEL
         report["revision"] = REVISION
-    print(f"questions={total}  chunks={len(documents)}  coverable={coverable}/{total}")
+    print(f"questions={total}  chunks={len(documents)}  single_coverable={coverable}/{total}  "
+          f"task_coverable={report['task_coverable']}/{total}")
     if "hybrid" in backends:
         report["fusion"] = FUSION
     for backend in backends:
@@ -75,11 +136,19 @@ def main():
         mrr = sum(1 / rank for rank in ranks if rank) / total
         report["metrics"][backend] = {"hit_at_1": hit1, "hit_at_k": hits,
                                       "hit_rate_at_k": hits / total, "mrr_at_k": mrr}
+        multi_hits = sum(bool(r[backend]["multi_hit_rank"]) for r in rows)
+        by_kind = {}
+        for kind in ("single", "multi", "boundary"):
+            group = [r for r in rows if r["kind"] == kind]
+            by_kind[kind] = {"count": len(group), "hits": sum(bool(r[backend]["task_hit_rank"]) for r in group)}
+        report["metrics"][backend].update(multi_hit_at_k=multi_hits, multi_hit_rate_at_k=multi_hits / total,
+                                           by_kind=by_kind)
         print(f"{backend:5}  hit@1={hit1}/{total}  hit@{args.k}={hits}/{total} "
               f"({hits / total:.1%})  MRR@{args.k}={mrr:.4f}")
+        print(f"       multi_hit@{args.k}={multi_hits}/{total}  task groups: {by_kind}")
         for row in rows:
-            if row[backend]["first_hit_rank"] is None:
-                print("  MISS", row["q"], "|", "语料可覆盖" if row["coverable"] else "语料缺关键词",
+            if row[backend]["task_hit_rank"] is None:
+                print("  MISS", row["q"], "|", "语料可覆盖" if row["task_coverable"] else "语料缺少所需证据",
                       "|", ", ".join(row[backend]["top_ids"]))
     if "hybrid" in backends and "bge" in backends:
         report["hybrid_vs_bge"] = {
