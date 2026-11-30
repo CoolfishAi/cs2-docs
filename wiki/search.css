@@ -1,0 +1,4 @@
+.semantic-input { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .3rem; }
+.semantic-input input { flex: 1 1 16rem; min-width: 0; padding: .5rem; border: 1px solid currentColor; border-radius: .15rem; font: inherit; }
+#semantic-results li { margin-bottom: 1.2rem; }
+#semantic-results p { margin: .25rem 0; white-space: pre-line; overflow-wrap: anywhere; }

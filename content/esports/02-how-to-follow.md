@@ -32,7 +32,7 @@ Major 期间请以官方公布的转播渠道为准，二路与切片作补充�
 | 地图池统计、比分 | bo3.gg |
 | 观赛人数统计 | Esports Charts（`escharts.com`） |
 | 世界排名 | HLTV 世界排名（每周更新） |
-| Major 邀请依据 | Valve 的 VRS（见 [赛事体系](01-tournament-system.md)） |
+| Major 邀请依据 | [Valve 官方 VRS 排名快照](../reference/vrs.md)（另见[赛事体系](01-tournament-system.md)） |
 
 互补用法：**HLTV 看新闻与统计，Liquipedia 查事实与历史**。
 

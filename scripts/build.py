@@ -3,11 +3,20 @@ Usage: python scripts/build.py
 Outputs: build/wiki/**.md, build/corpus.jsonl, build/build_report.md
 """
 import os, re, sys, json, glob, shutil, yaml
+from pathlib import Path
+from html import escape
+from itertools import count
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "build")
-shutil.rmtree(OUT, ignore_errors=True)
-os.makedirs(os.path.join(OUT, "wiki"))
+wiki = Path(OUT, "wiki")
+if wiki.resolve() != Path(ROOT, "build", "wiki"):
+    raise RuntimeError("Unexpected wiki output path")
+if wiki.exists():
+    shutil.rmtree(wiki)
+wiki.mkdir(parents=True)
+for page in ("index.md", "semantic.md"):
+    shutil.copyfile(Path(ROOT, "wiki", page), wiki / page)
 
 data = yaml.safe_load(open(os.path.join(ROOT, "data", "resources.yaml"), encoding="utf-8"))
 RES = {r["id"]: r for r in data["resources"]}
@@ -16,7 +25,17 @@ facts = yaml.safe_load(open(os.path.join(ROOT, "data", "facts.yaml"), encoding="
 gloss = yaml.safe_load(open(os.path.join(ROOT, "content", "glossary.yaml"), encoding="utf-8"))["terms"]
 report, corpus = [], []
 
+def anchor_id(cid):
+    return re.sub(r"[^\w-]+", "-", cid).strip("-")
+
+
+REF_PAGES = {"fact": "reference/facts.md", "glossary": "glossary.md",
+             "map": "reference/maps.md", "weapon": "reference/weapons.md", "update": "reference/updates.md"}
+
+
 def add(cid, ctype, title, text, meta):
+    if ctype in REF_PAGES:
+        meta["path"] = f"{REF_PAGES[ctype]}#{anchor_id(cid)}"
     corpus.append({"id": cid, "type": ctype, "title": title, "text": text.strip(), "meta": meta})
 
 # ---- articles ----
@@ -39,7 +58,9 @@ for p in sorted(glob.glob(os.path.join(ROOT, "content", "*", "*.md"))):
         meta_line += f"\n\n> {fm['disclaimer']}"
     dest = os.path.join(OUT, "wiki", rel)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    open(dest, "w", encoding="utf-8").write(body.strip() + rel_md + meta_line + "\n")
+    section_numbers = count(1)
+    linked_body = re.sub(r"^## .+$", lambda m: f"{m[0]} {{ #section-{next(section_numbers)} }}", body, flags=re.M)
+    open(dest, "w", encoding="utf-8").write(linked_body.strip() + rel_md + meta_line + "\n")
     # chunks by H2, with title prefix so each chunk is self-contained
     parts = re.split(r"\n(?=## )", body)
     h1 = re.search(r"^# (.+)$", body, re.M).group(1)
@@ -53,17 +74,27 @@ for p in sorted(glob.glob(os.path.join(ROOT, "content", "*", "*.md"))):
         if len(part.strip()) < 30: continue
         add(f"{fm['id']}#{i}", "article", h1, text,
             {"scenario": fm["scenario"], "as_of": str(fm["as_of"]), "confidence": fm["confidence"],
-             "volatility": fm["volatility"], "tags": fm.get("tags", []), "path": rel.replace("\\", "/")})
+             "volatility": fm["volatility"], "tags": fm.get("tags", []), "path": Path(rel).as_posix() + (f"#section-{i}" if i else "")})
 
 # ---- glossary ----
+terms_md = ["# CS2 中英术语表\n"]
 for t in gloss:
+    terms_md.extend([f"## {t['term']} · {t['zh']} {{ #{anchor_id('term-' + t['term'])} }}\n", f"{t['en']}。{t['def']}\n"])
     add(f"term-{t['term']}", "glossary", t["term"],
         f"术语「{t['term']}」（{t['en']}，{t['zh']}）：{t['def']}", {"scenario": t["scenario"]})
 
+(wiki / "glossary.md").write_text("\n".join(terms_md), encoding="utf-8")
+
 # ---- facts ----
+(wiki / "reference").mkdir(exist_ok=True)
+fact_lines = ["# 时效性事实与来源\n"]
 for f in facts:
+    fact_lines.extend([f"## {f['topic']} {{ #{anchor_id(f['id'])} }}\n", f"{f['statement']}\n",
+                       f"核验于 {f['as_of']} · 资料来源：{'、'.join(f['sources'])}\n"])
     add(f["id"], "fact", f["topic"], f"【{f['topic']}｜核验于 {f['as_of']}】{f['statement']}",
         {"as_of": str(f["as_of"]), "refresh": f.get("refresh", ""), "sources": f.get("sources", [])})
+
+(wiki / "reference/facts.md").write_text("\n".join(fact_lines), encoding="utf-8")
 
 # ---- resources ----
 resdir = os.path.join(OUT, "wiki", "resources")
@@ -71,20 +102,28 @@ os.makedirs(resdir, exist_ok=True)
 bytax = {}
 for r in data["resources"]:
     bytax.setdefault(r["taxonomy"], []).append(r)
-    parts = [f"「{r['name']}」是{r.get('tagline') or r.get('use','')}。官方入口：{r['url']}。分类：{TAX.get(r['taxonomy'], r['taxonomy'])}。"]
+    parts = [f"「{r['name']}」是{r.get('tagline') or r.get('use','')}。资料地址：{r['url']}。分类：{TAX.get(r['taxonomy'], r['taxonomy'])}。"]
     if r.get("use"): parts.append(f"主要用途：{r['use']}。")
     if r.get("key_params"): parts.append(f"关键参数：{r['key_params']}。")
     if r.get("features"): parts.append(f"特色：{r['features']}。")
     if r.get("risk"): parts.append(f"风险提示：{r['risk']}。")
     if r.get("as_of"): parts.append(f"时效：{r['as_of']}。")
+    if r.get("verified_note"): parts.append(f"复核记录：{r['verified_note']}")
     if r.get("review") in ("needs_review", "conflict"): parts.append("（该条目数据待复核。）")
     add(r["id"], "resource", r["name"], "".join(parts),
-        {"taxonomy": r["taxonomy"], "review": r.get("review"), "url": r["url"]})
+        {"taxonomy": r["taxonomy"], "review": r.get("review"), "url": r["url"],
+         "path": f"resources/{r['taxonomy']}.md#{anchor_id(r['id'])}", "review_sources": r.get("review_sources", [])})
 for tx, lst in bytax.items():
     lines = [f"# {TAX.get(tx, tx)}\n", "| 名称 | 网址 | 定位 | 关键参数 | 风险 | 状态 |", "|---|---|---|---|---|---|"]
     for r in lst:
         c = lambda s: (s or "").replace("|", "\\|").replace("\n", " ")
-        lines.append(f"| {c(r['name'])} | {c(r['url'])} | {c(r.get('tagline'))} | {c(r.get('key_params'))} | {c(r.get('risk'))} | {r.get('review')} |")
+        lines.append(f"| <span id='{anchor_id(r['id'])}'>{c(r['name'])}</span> | {c(r['url'])} | {c(r.get('tagline'))} | {c(r.get('key_params'))} | {c(r.get('risk'))} | {r.get('review')} |")
+    reviewed = [r for r in lst if r.get("review_sources")]
+    if reviewed:
+        lines.append("\n## 复核记录\n")
+        for r in reviewed:
+            sources = " · ".join(f"[来源 {i}]({url})" for i, url in enumerate(r["review_sources"], 1))
+            lines.append(f"- **{r['name']}**（{r.get('as_of', '')}）：{r.get('verified_note', '')} {sources}")
     open(os.path.join(resdir, f"{tx}.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 # ---- reference data: weapons / maps / updates ----
@@ -103,7 +142,7 @@ if os.path.exists(wpn_path):
     for w in wpn_data.get("weapons", []):
         cat_zh = CAT_CN.get(w["category"], w["category"])
         rpm_txt = f"{w['rpm']} RPM" if w.get("rpm") else "—"
-        w_lines.append(f"| {esc(w['name'])} | {esc(w['zh_name'])} | {cat_zh} | {esc(w['side'])} | ${w['price']:,} | ${w['kill_reward']} | {esc(w['damage'])} | {esc(w['armor_pen'])} | {rpm_txt} | {w['mag']} 发 | {esc(w['notes'])} |")
+        w_lines.append(f"| <span id='{anchor_id(w['id'])}'>{esc(w['name'])}</span> | {esc(w['zh_name'])} | {cat_zh} | {esc(w['side'])} | ${w['price']:,} | ${w['kill_reward']} | {esc(w['damage'])} | {esc(w['armor_pen'])} | {rpm_txt} | {w['mag']} 发 | {esc(w['notes'])} |")
         rpm_part = f"射速 {w['rpm']} RPM，" if w.get("rpm") else ""
         text = (f"【武器数据 / {w['name']}（{w['zh_name']}）】{w['name']}（{w['zh_name']}，{w['side']} 方{cat_zh}）："
                 f"价格 ${w['price']:,}，击杀奖励 ${w['kill_reward']}，基础身体伤害 {w['damage']}，穿甲率 {w['armor_pen']}，"
@@ -113,7 +152,7 @@ if os.path.exists(wpn_path):
 
     w_lines.extend(["\n## 投掷物\n", "| 道具 | 中文名 | 阵营 | 价格 | 持续时间 | 效果与机制 |", "|---|---|---|---|---|---|"])
     for g in wpn_data.get("grenades", []):
-        w_lines.append(f"| {esc(g['name'])} | {esc(g['zh_name'])} | {esc(g['side'])} | ${g['price']} | {esc(g['duration'])} | {esc(g['effect'])} |")
+        w_lines.append(f"| <span id='{anchor_id(g['id'])}'>{esc(g['name'])}</span> | {esc(g['zh_name'])} | {esc(g['side'])} | ${g['price']} | {esc(g['duration'])} | {esc(g['effect'])} |")
         text = (f"【投掷物数据 / {g['name']}（{g['zh_name']}）】{g['name']}（{g['zh_name']}，{g['side']} 方）："
                 f"价格 ${g['price']}，持续 {g['duration']}。效果：{g['effect']}（核验于 {w_as_of}）")
         add(g["id"], "weapon", f"{g['name']}（{g['zh_name']}）", text,
@@ -121,7 +160,7 @@ if os.path.exists(wpn_path):
 
     w_lines.extend(["\n## 护甲与装备\n", "| 装备 | 中文名 | 阵营 | 价格 | 作用与机制 |", "|---|---|---|---|---|"])
     for gr in wpn_data.get("gear", []):
-        w_lines.append(f"| {esc(gr['name'])} | {esc(gr['zh_name'])} | {esc(gr['side'])} | ${gr['price']} | {esc(gr['effect'])} |")
+        w_lines.append(f"| <span id='{anchor_id(gr['id'])}'>{esc(gr['name'])}</span> | {esc(gr['zh_name'])} | {esc(gr['side'])} | ${gr['price']} | {esc(gr['effect'])} |")
         text = (f"【装备数据 / {gr['name']}（{gr['zh_name']}）】{gr['name']}（{gr['zh_name']}，{gr['side']} 方）："
                 f"价格 ${gr['price']}。作用：{gr['effect']}（核验于 {w_as_of}）")
         add(gr["id"], "weapon", f"{gr['name']}（{gr['zh_name']}）", text,
@@ -136,7 +175,7 @@ if os.path.exists(map_path):
     m_lines = [f"# CS2 现役竞技地图与核心点位\n",
                f"> 当前口径：{map_data.get('active_duty_season', '')} · {map_data.get('note', '')}（核验日期：{m_as_of}）\n"]
     for mp in map_data.get("maps", []):
-        m_lines.append(f"## {mp['name']}（{mp['zh_name']}）\n")
+        m_lines.append(f"## {mp['name']}（{mp['zh_name']}） {{ #{anchor_id(mp['id'])} }}\n")
         m_lines.append(f"- 图池状态：{mp['pool']}（{mp['rotation_note']}）\n- 地图简介：{mp['summary']}\n")
         m_lines.append("| 中文报点 | 英文 | 俗称/别名 | 说明 |\n|---|---|---|---|")
         c_parts = []
@@ -160,12 +199,35 @@ if os.path.exists(upd_path):
                f"> {upd_data.get('note', '')}（核验日期：{u_as_of}）\n",
                "| 日期 | 标题 | 类别 | 内容摘要 | 影响 | 置信度 |", "|---|---|---|---|---|---|"]
     for ms in upd_data.get("milestones", []):
-        u_lines.append(f"| {esc(ms['date'])} | {esc(ms['title'])} | {esc(ms['category'])} | {esc(ms['summary'])} | {esc(ms['impact'])} | {esc(ms['confidence'])} |")
+        u_lines.append(f"| <span id='{anchor_id(ms['id'])}'>{esc(ms['date'])}</span> | {esc(ms['title'])} | {esc(ms['category'])} | {esc(ms['summary'])} | {esc(ms['impact'])} | {esc(ms['confidence'])} |")
         text = (f"【版本更新史 / {ms['date']} {ms['title']}】分类：{ms['category']}。"
                 f"内容：{ms['summary']} 影响：{ms['impact']}（置信度：{ms['confidence']}，整理于 {u_as_of}）")
         add(ms["id"], "update", f"{ms['date']} {ms['title']}", text,
             {"date": str(ms["date"]), "category": ms["category"], "confidence": ms["confidence"], "as_of": str(u_as_of)})
     open(os.path.join(refdir, "updates.md"), "w", encoding="utf-8").write("\n".join(u_lines) + "\n")
+
+# 4. official VRS snapshot
+snapshot = json.loads(Path(ROOT, "data/vrs.json").read_text(encoding="utf-8"))
+vrs_date = snapshot["as_of"]
+v_lines = ["# Valve 战队排名（VRS）\n",
+           f"榜单日期 **{vrs_date}**。下表列出全球和各赛区前 {snapshot['limit']} 名，队员为该期榜单登记阵容。\n"]
+regions = {"global": "全球", "europe": "欧洲", "americas": "美洲", "asia": "亚洲"}
+for key, label in regions.items():
+    standing = snapshot["standings"][key]
+    url = standing["source_url"]
+    v_lines.extend([f"## {label}榜 {{ #{key} }}\n",
+                    f"本期共 {standing['total']} 支队伍。[查看 Valve 完整榜单]({url})\n",
+                    "| 排名 | 战队 | 积分 | 阵容 |", "| ---: | --- | ---: | --- |"])
+    for team in standing["teams"]:
+        rank, name, points = team["rank"], team["team"], team["points"]
+        roster = "、".join(team["roster"])
+        v_lines.append(f"| {rank} | <span id='{key}-{rank}'>{esc(escape(name))}</span> | {points} | {esc(escape(roster))} |")
+        title = f"{name} · VRS {label}榜第 {rank} 名"
+        add(f"vrs-{key}-{rank}", "vrs", title,
+            f"Valve 战队排名（VRS，{vrs_date}）：{name} 排名{label}第 {rank}，积分 {points}。队员：{roster}。",
+            {"as_of": vrs_date, "region": key, "source_url": url, "path": f"reference/vrs.md#{key}-{rank}"})
+    v_lines.append("")
+(wiki / "reference/vrs.md").write_text("\n".join(v_lines), encoding="utf-8")
 
 with open(os.path.join(OUT, "corpus.jsonl"), "w", encoding="utf-8") as fh:
     for c in corpus:

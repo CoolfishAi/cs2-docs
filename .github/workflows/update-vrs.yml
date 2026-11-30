@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: update-vrs-${{ github.ref }}
@@ -15,9 +15,13 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.sync.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Test the standings importer
@@ -44,3 +48,12 @@ jobs:
           git add -- data/vrs.json build/wiki build/corpus.jsonl build/build_report.md
           git commit -m "Update official Valve Regional Standings"
           git push
+
+  deploy:
+    needs: sync
+    if: github.ref == 'refs/heads/main' && needs.sync.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

@@ -1,0 +1,56 @@
+site_name: CS2 知识库
+site_description: Counter-Strike 2 中文资料、赛事排名与资源索引
+docs_dir: build/wiki
+site_dir: site
+theme:
+  name: material
+  language: zh
+  font: false
+  palette:
+    primary: blue grey
+    accent: deep orange
+  features:
+    - search.highlight
+plugins:
+  - search
+markdown_extensions:
+  - attr_list
+  - tables
+hooks:
+  - scripts/wiki_assets.py
+nav:
+  - 首页: index.md
+  - 语义检索: semantic.md
+  - 新手入门:
+    - newbie/01-getting-started.md
+    - newbie/02-economy-and-rules.md
+    - newbie/03-rank-and-maps.md
+  - 游戏机制:
+    - gameplay/01-weapons-and-gear.md
+    - gameplay/02-map-callouts.md
+  - 饰品交易:
+    - trading/01-skin-basics.md
+    - trading/02-steam-rules-and-account-safety.md
+    - trading/03-platforms-and-scam-prevention.md
+  - 电竞赛事:
+    - esports/01-tournament-system.md
+    - esports/02-how-to-follow.md
+    - reference/vrs.md
+  - 参考资料:
+    - glossary.md
+    - reference/facts.md
+    - reference/weapons.md
+    - reference/maps.md
+    - history/01-update-timeline.md
+    - reference/updates.md
+  - 资源目录:
+    - resources/official.md
+    - resources/esports.md
+    - resources/match.md
+    - resources/learn.md
+    - resources/analytics.md
+    - resources/community.md
+    - resources/market.md
+    - resources/pricing.md
+    - resources/dev.md
+    - resources/risky.md
