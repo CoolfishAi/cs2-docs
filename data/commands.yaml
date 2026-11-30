@@ -1,0 +1,220 @@
+as_of: 2026-11-30
+note: 示例依据 2026-11-23 的 CS2 游戏构建转储，区分本机设置与自建房规则。控制台参数中的数值是可用示例；赛后可按原值恢复。
+commands:
+  - id: cmd-sv-cheats
+    name: sv_cheats
+    category: 跑图练习
+    purpose: 在自建练习房启用带 cheat 标记的练习功能。
+    example: 'sv_cheats 1'
+    scope: 本地房主或有权限的服务器控制台。
+    notes: 退出练习后可设回 0。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L10950-L10951
+  - id: cmd-sv-grenade-trajectory-prac-pipreview
+    name: sv_grenade_trajectory_prac_pipreview
+    category: 跑图练习
+    purpose: 用画中画预览投掷物落点，在跑图时调整瞄点。
+    example: 'sv_grenade_trajectory_prac_pipreview 1'
+    scope: 本地练习房，由房主设置。
+    notes: 设为 0 关闭预览。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L11232-L11233
+  - id: cmd-sv-grenade-trajectory-prac-trailtime
+    name: sv_grenade_trajectory_prac_trailtime
+    category: 跑图练习
+    purpose: 让实际投出的道具轨迹保留指定秒数，便于和落点预览比较。
+    example: 'sv_grenade_trajectory_prac_trailtime 8'
+    scope: 本地练习房，由房主设置。
+    notes: 范围 0–8 秒。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L11235-L11236
+  - id: cmd-sv-rethrow-last-grenade
+    name: sv_rethrow_last_grenade
+    category: 跑图练习
+    purpose: 重放服务器上最后一次投掷，方便换到另一视角检查效果。
+    example: 'sv_rethrow_last_grenade'
+    scope: 自建练习房，先开 sv_cheats 1。
+    notes: 多人练习时，队友后投出的道具也会成为最后一次投掷。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L3569-L3570
+  - id: cmd-mp-roundtime-defuse
+    name: mp_roundtime_defuse
+    category: 跑图练习
+    purpose: 设置拆弹模式每回合的时长，单位为分钟。
+    example: 'mp_roundtime_defuse 60'
+    scope: 本地房主或有权限的服务器控制台。
+    notes: 范围 0–60；值为 0 时跟随 mp_roundtime。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L5478-L5479
+  - id: cmd-mp-restartgame
+    name: mp_restartgame
+    category: 跑图练习
+    purpose: 按指定秒数倒计时重开本局，让新的回合规则生效。
+    example: 'mp_restartgame 1'
+    scope: 本地房主或有权限的服务器控制台。
+    notes: 例如在拆弹图练道具时，先输入 mp_roundtime_defuse 60 延长回合至一小时，再输入 mp_restartgame 1 让新时间生效。重开会重置当前练习进度。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L5418-L5419
+  - id: cmd-mp-warmup-end
+    name: mp_warmup_end
+    category: 跑图练习
+    purpose: 结束热身并进入正式回合，便于观察自己设定的回合时长。
+    example: 'mp_warmup_end'
+    scope: 本地房主或有权限的服务器控制台。
+    notes: 在热身期间使用。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L2219-L2220
+  - id: cmd-cl-crosshairstyle
+    name: cl_crosshairstyle
+    category: 准星与持枪视角
+    purpose: 选择准星形状和动态样式。
+    example: 'cl_crosshairstyle 4'
+    scope: 本机客户端。
+    notes: 4 对应静态十字，6 对应单点。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1075-L1076
+  - id: cmd-cl-crosshair-length
+    name: cl_crosshair_length
+    category: 准星与持枪视角
+    purpose: 调整十字准星每条线的长度。
+    example: 'cl_crosshair_length 8'
+    scope: 本机客户端。
+    notes: 线长随显示分辨率缩放。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1024-L1025
+  - id: cmd-cl-crosshair-gap
+    name: cl_crosshair_gap
+    category: 准星与持枪视角
+    purpose: 调整准星中心与线条之间的间距偏移。
+    example: 'cl_crosshair_gap 4'
+    scope: 本机客户端。
+    notes: 配合静态十字观察间距变化。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1021-L1022
+  - id: cmd-viewmodel-fov
+    name: viewmodel_fov
+    category: 准星与持枪视角
+    purpose: 调整第一人称手部和武器模型的视场角。
+    example: 'viewmodel_fov 68'
+    scope: 本机客户端。
+    notes: 取值 60–68；作用对象是持枪模型。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L12726-L12727
+  - id: cmd-fps-max
+    name: fps_max
+    category: 网络与帧数
+    purpose: 设置客户端的帧率上限。
+    example: 'fps_max 144'
+    scope: 本机客户端。
+    notes: 144 是示例上限；0 表示不限帧。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L3409-L3410
+  - id: cmd-cl-hud-telemetry-frametime-show
+    name: cl_hud_telemetry_frametime_show
+    category: 网络与帧数
+    purpose: 在 HUD 查看帧时间与 FPS，排查本机掉帧。
+    example: 'cl_hud_telemetry_frametime_show 2'
+    scope: 本机客户端。
+    notes: 0 隐藏，1 仅异常时显示，2 常显。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1450-L1451
+  - id: cmd-cl-hud-telemetry-ping-show
+    name: cl_hud_telemetry_ping_show
+    category: 网络与帧数
+    purpose: 在 HUD 查看连接服务器的网络延迟（ping）。
+    example: 'cl_hud_telemetry_ping_show 2'
+    scope: 本机客户端。
+    notes: 0 隐藏，1 仅异常时显示，2 常显。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1468-L1469
+  - id: cmd-cl-hud-telemetry-net-misdelivery-show
+    name: cl_hud_telemetry_net_misdelivery_show
+    category: 网络与帧数
+    purpose: 显示受网络状况影响而未按时送达的用户指令与服务器快照占比。
+    example: 'cl_hud_telemetry_net_misdelivery_show 2'
+    scope: 本机客户端。
+    notes: 配合 ping 观察卡顿；0 隐藏，1 异常时显示，2 常显。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1459-L1460
+  - id: cmd-volume
+    name: volume
+    category: 声音与雷达
+    purpose: 调整游戏主音量。
+    example: 'volume 0.5'
+    scope: 本机客户端。
+    notes: 取值 0–1，0 为静音。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L12876-L12877
+  - id: cmd-snd-voipvolume
+    name: snd_voipvolume
+    category: 声音与雷达
+    purpose: 单独调整队友语音播放音量。
+    example: 'snd_voipvolume 0.5'
+    scope: 本机客户端。
+    notes: 取值 0–2。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L10494-L10495
+  - id: cmd-cl-radar-scale
+    name: cl_radar_scale
+    category: 声音与雷达
+    purpose: 调整小地图比例；降低数值可看到更广的地图范围。
+    example: 'cl_radar_scale 0.4'
+    scope: 本机客户端。
+    notes: 取值 0.25–1。缩得过小会使相邻点位更难分辨。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1867-L1868
+  - id: cmd-cl-radar-always-centered
+    name: cl_radar_always_centered
+    category: 声音与雷达
+    purpose: 设置雷达是否始终以自己为中心。
+    example: 'cl_radar_always_centered 0'
+    scope: 本机客户端。
+    notes: 0 允许地图边缘时偏离中心，1 始终居中。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/convars.txt#L1855-L1856
+  - id: cmd-bind
+    name: bind
+    category: 常用键位绑定与配置
+    purpose: 将鼠标侧键绑定到游戏内标点，指给队友看准星所指的位置。
+    example: 'bind "MOUSE4" "player_ping"'
+    scope: 本机客户端。
+    notes: 绑定前先记下原动作，重新绑定会覆盖这个键原有的设置。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L233-L234
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L2587-L2588
+  - id: cmd-key-listboundkeys
+    name: key_listboundkeys
+    category: 常用键位绑定与配置
+    purpose: 列出当前绑定的按键与动作，检查侧键被哪个动作占用。
+    example: 'key_listboundkeys'
+    scope: 本机客户端。
+    notes: 在改键前记录原有绑定，方便恢复。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L1924-L1925
+  - id: cmd-unbind
+    name: unbind
+    category: 常用键位绑定与配置
+    purpose: 解除指定键当前的绑定。
+    example: 'unbind "MOUSE4"'
+    scope: 本机客户端。
+    notes: 解除后该键为空；想恢复旧动作，需按原值重新绑定。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L3728-L3729
+  - id: cmd-exec
+    name: exec
+    category: 常用键位绑定与配置
+    purpose: 读取 cfg 目录中的文本配置并逐行执行。
+    example: 'exec autoexec.cfg'
+    scope: 本机客户端，示例用于个人配置。
+    notes: 先在游戏安装目录 game/csgo/cfg 下创建 autoexec.cfg。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L1491-L1492
+  - id: cmd-echo
+    name: echo
+    category: 常用键位绑定与配置
+    purpose: 在控制台输出一行文字，可检查配置文件是否执行到末尾。
+    example: 'echo CS2_CONFIG_LOADED'
+    scope: 本机客户端，示例写在个人配置末行。
+    notes: 打开控制台查看自己设定的标记。
+    sources:
+      - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt#L1194-L1195

@@ -1,29 +1,56 @@
 {
-  "question_count": 70,
-  "document_count": 464,
+  "question_count": 143,
+  "document_count": 650,
   "k": 3,
-  "coverable": 70,
-  "corpus_sha256": "63e6cc64cb37cd53b8184f20d2c2f02ed946e986d3e6828008180b56d650d5aa",
-  "questions_sha256": "0a40fc6ddcdfa597762b9963d87d800f1da3d7f529ee1cb07450634b09462ae0",
+  "coverable": 141,
+  "task_coverable": 143,
+  "corpus_sha256": "0f7d244ab90a1735952d707baa4ac913b7fa7d8b50e04c0e5f3e3166b93faaa4",
+  "questions_sha256": "069864ad9516f72b8d7b1ef5561320bcc4e6584b2cb93d9d52457e526b19796a",
   "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
   "metrics": {
     "tfidf": {
-      "hit_at_1": 51,
-      "hit_at_k": 66,
-      "hit_rate_at_k": 0.9428571428571428,
-      "mrr_at_k": 0.8285714285714286
+      "hit_at_1": 109,
+      "hit_at_k": 137,
+      "hit_rate_at_k": 0.958041958041958,
+      "mrr_at_k": 0.8508158508158509,
+      "multi_hit_at_k": 139,
+      "multi_hit_rate_at_k": 0.972027972027972,
+      "by_kind": {
+        "single": {
+          "count": 132,
+          "hits": 129
+        },
+        "multi": {
+          "count": 4,
+          "hits": 3
+        },
+        "boundary": {
+          "count": 7,
+          "hits": 7
+        }
+      }
     },
     "bge": {
-      "hit_at_1": 58,
-      "hit_at_k": 69,
-      "hit_rate_at_k": 0.9857142857142858,
-      "mrr_at_k": 0.9023809523809524
-    },
-    "hybrid": {
-      "hit_at_1": 56,
-      "hit_at_k": 70,
-      "hit_rate_at_k": 1.0,
-      "mrr_at_k": 0.8928571428571429
+      "hit_at_1": 112,
+      "hit_at_k": 134,
+      "hit_rate_at_k": 0.9370629370629371,
+      "mrr_at_k": 0.8566433566433567,
+      "multi_hit_at_k": 137,
+      "multi_hit_rate_at_k": 0.958041958041958,
+      "by_kind": {
+        "single": {
+          "count": 132,
+          "hits": 126
+        },
+        "multi": {
+          "count": 4,
+          "hits": 4
+        },
+        "boundary": {
+          "count": 7,
+          "hits": 7
+        }
+      }
     }
   },
   "results": [
@@ -33,29 +60,27 @@
         "mr12",
         "13"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-newbie-002#1",
           "kb-trade-001#1",
-          "kb-newbie-001#1"
+          "kb-newbie-001#0"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-newbie-002#1",
           "res-cs-asia-championships-cac",
-          "term-Major"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-newbie-002#1",
-          "kb-newbie-001#5",
-          "kb-newbie-001#1"
+          "kb-gameplay-005#7"
         ]
       }
     },
@@ -65,9 +90,13 @@
         "800",
         "手枪局"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-手枪局",
           "kb-newbie-002#2",
@@ -76,18 +105,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-手枪局",
           "kb-newbie-002#2",
           "wpn-p250"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-手枪局",
-          "kb-newbie-002#2",
-          "wpn-tec9"
         ]
       }
     },
@@ -97,9 +120,13 @@
         "3400",
         "连败"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
           "kb-newbie-002#4",
@@ -108,18 +135,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
           "kb-newbie-002#4",
           "term-Rating"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-连败补偿",
-          "kb-newbie-002#4",
-          "term-Major"
         ]
       }
     },
@@ -128,9 +149,13 @@
       "must": [
         "下降一档"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
           "kb-newbie-002#4",
@@ -139,14 +164,8 @@
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "term-连败补偿",
-          "kb-newbie-002#4",
-          "term-Bo1"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-连败补偿",
           "kb-newbie-002#4",
@@ -160,29 +179,27 @@
         "awp",
         "100"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-awp",
-          "kb-newbie-002#5",
-          "res-github-com-pnxenopoulos-awpy"
+          "collection-set-op10-ct",
+          "kb-newbie-002#5"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-awp",
           "kb-newbie-002#5",
           "wpn-negev"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-awp",
-          "kb-newbie-002#5",
-          "wpn-nova"
         ]
       }
     },
@@ -192,29 +209,27 @@
         "eco",
         "存钱"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 2,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
           "wpn-p250",
-          "term-Eco",
-          "res-pro-eslgaming-com"
+          "res-pro-eslgaming-com",
+          "term-Eco"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-Eco",
           "kb-newbie-002#8",
-          "res-csfloat-com"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-Eco",
-          "kb-newbie-002#8",
-          "wpn-p250"
+          "kb-gameplay-005#2"
         ]
       }
     },
@@ -223,9 +238,13 @@
       "must": [
         "3500"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-newbie-002#3",
           "term-C4 冲击波",
@@ -234,18 +253,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-newbie-002#3",
           "util-he",
           "util-incendiary"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-newbie-002#3",
-          "term-手枪局",
-          "fact-c4-blast-rework"
         ]
       }
     },
@@ -255,9 +268,13 @@
         "10,000",
         "蓝"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
         "top_ids": [
           "term-Premier",
           "term-CS Rating",
@@ -266,18 +283,12 @@
       },
       "bge": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "term-CS Rating",
           "kb-newbie-003#1",
           "term-Premier"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 3,
-        "top_ids": [
-          "term-CS Rating",
-          "term-Premier",
-          "kb-newbie-003#1"
         ]
       }
     },
@@ -287,29 +298,27 @@
         "完美",
         "steam"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
-          "kb-newbie-001#3",
           "kb-newbie-001#1",
+          "kb-newbie-001#0",
           "kb-newbie-001#7"
         ]
       },
       "bge": {
-        "first_hit_rank": 2,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
           "kb-newbie-001#1",
-          "kb-newbie-001#3",
-          "kb-newbie-001#6"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "kb-newbie-001#1",
-          "kb-newbie-001#3",
-          "kb-newbie-001#6"
+          "kb-newbie-001#6",
+          "kb-newbie-001#3"
         ]
       }
     },
@@ -319,28 +328,26 @@
         "免费",
         "完美"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-wanmei-free",
-          "res-pvp-wanmei-com",
-          "kb-newbie-001#7"
+          "kb-gameplay-006#9",
+          "res-pvp-wanmei-com"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-wanmei-free",
           "res-pwesports-cn-app",
-          "res-pvp-wanmei-com"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-wanmei-free",
-          "res-pvp-wanmei-com",
           "kb-trade-003#7"
         ]
       }
@@ -350,29 +357,27 @@
       "must": [
         "aim_botz"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "res-steamcommunity-com-app-730-workshop-aim-botz",
           "kb-newbie-001#6",
-          "res-steamcommunity-com-app-730-workshop"
+          "kb-gameplay-003#4"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "res-steamcommunity-com-app-730-workshop-aim-botz",
-          "res-steamcommunity-com-app-730-workshop",
-          "kb-newbie-001#6"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "res-steamcommunity-com-app-730-workshop-aim-botz",
-          "res-steamcommunity-com-app-730-workshop",
-          "kb-newbie-001#6"
+          "kb-gameplay-003#4",
+          "res-steamcommunity-com-app-730-workshop"
         ]
       }
     },
@@ -381,29 +386,27 @@
       "must": [
         "crashz"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "term-准星码",
-          "res-steamcommunity-com-crashz",
-          "kb-newbie-001#6"
+          "kb-newbie-001#6",
+          "kb-newbie-001#1"
         ]
       },
       "bge": {
-        "first_hit_rank": 2,
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "term-准星码",
-          "res-steamcommunity-com-crashz",
-          "kb-newbie-003#4"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "term-准星码",
-          "res-steamcommunity-com-crashz",
-          "kb-newbie-003#4"
+          "kb-gameplay-004#2",
+          "cmd-cl-crosshair-length",
+          "cmd-cl-crosshair-gap"
         ]
       }
     },
@@ -413,29 +416,27 @@
         "anubis",
         "mirage"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
         "top_ids": [
-          "kb-gameplay-002#0",
           "term-Active Duty",
+          "kb-gameplay-002#0",
           "fact-map-rotation-history"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-map-pool",
           "term-Active Duty",
           "kb-gameplay-002#0"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 3,
-        "top_ids": [
-          "kb-gameplay-002#0",
-          "term-Active Duty",
-          "fact-map-pool"
         ]
       }
     },
@@ -445,29 +446,27 @@
         "cache",
         "overpass"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 2,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
           "kb-esports-002#6",
-          "fact-map-pool",
-          "kb-gameplay-001#7"
+          "patch-1847286114034398",
+          "kb-gameplay-002#8"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
+          "kb-gameplay-002#8",
           "fact-map-pool",
-          "fact-map-rotation-history",
-          "kb-gameplay-002#0"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-map-pool",
-          "fact-map-rotation-history",
-          "kb-newbie-003#2"
+          "fact-map-rotation-history"
         ]
       }
     },
@@ -477,9 +476,13 @@
         "faceit",
         "进阶"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-newbie-001#4",
           "res-faceit-com-faceit",
@@ -488,17 +491,11 @@
       },
       "bge": {
         "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
         "top_ids": [
           "res-faceit-com",
-          "res-faceit-com-faceit-api",
-          "res-faceit-com-faceit"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "res-faceit-com",
-          "kb-newbie-001#4",
+          "res-faceit-com-faceit",
           "res-faceit-com-faceit-api"
         ]
       }
@@ -511,9 +508,13 @@
         "0.38",
         "0.45"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "term-Float",
           "kb-trade-001#3",
@@ -522,14 +523,8 @@
       },
       "bge": {
         "first_hit_rank": 2,
-        "top_ids": [
-          "term-Float",
-          "kb-trade-001#3",
-          "term-略有磨损"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "term-Float",
           "kb-trade-001#3",
@@ -543,9 +538,13 @@
         "崭新出厂",
         "0.07"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-崭新出厂",
           "term-Float",
@@ -554,14 +553,8 @@
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "term-崭新出厂",
-          "term-Float",
-          "kb-trade-001#3"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-崭新出厂",
           "term-Float",
@@ -575,29 +568,27 @@
         "模板号",
         "图案"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-模板号",
-          "kb-trade-001#2",
-          "vrs-americas-12"
+          "kb-trade-004#1",
+          "kb-trade-001#2"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-模板号",
-          "kb-trade-001#8",
-          "term-StatTrak"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-模板号",
-          "kb-trade-001#2",
-          "kb-trade-001#8"
+          "term-涂装编号",
+          "kb-trade-004#1"
         ]
       }
     },
@@ -607,29 +598,27 @@
         "5 件",
         "刀"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-001#5",
-          "kb-history-001#0",
-          "kb-trade-001#1"
+          "kb-trade-001#1",
+          "kb-trade-001#8"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-以旧换新",
-          "kb-history-001#0",
-          "kb-trade-001#5"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
           "kb-trade-001#5",
-          "kb-history-001#0",
-          "term-以旧换新"
+          "kb-history-001#0"
         ]
       }
     },
@@ -639,29 +628,27 @@
         "三查",
         "印花"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-001#6",
           "kb-trade-003#3",
-          "kb-trade-001#2"
+          "cmd-unbind"
         ]
       },
       "bge": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#3",
           "kb-trade-001#6",
-          "kb-trade-003#0"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "kb-trade-003#3",
-          "kb-trade-001#6",
-          "kb-trade-003#7"
+          "term-Bo3"
         ]
       }
     },
@@ -671,9 +658,13 @@
         "检视链接",
         "steam://"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-检视链接",
           "res-cs-trade",
@@ -682,14 +673,8 @@
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "term-检视链接",
-          "res-cs-trade",
-          "res-youpin898-com-2d-3d"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-检视链接",
           "res-cs-trade",
@@ -703,9 +688,13 @@
         "15%",
         "不可提现"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-steam-market-fee",
           "kb-trade-002#1",
@@ -714,14 +703,8 @@
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "fact-steam-market-fee",
-          "kb-trade-003#7",
-          "kb-trade-002#1"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-steam-market-fee",
           "kb-trade-003#7",
@@ -735,29 +718,27 @@
         "黄盾",
         "7 天"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
         "top_ids": [
           "kb-esports-002#6",
           "kb-esports-001#1",
-          "kb-newbie-001#1"
+          "kb-trade-001#8"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-黄盾",
           "res-igxe-cn",
           "kb-trade-002#2"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-黄盾",
-          "kb-trade-002#2",
-          "kb-trade-002#4"
         ]
       }
     },
@@ -767,29 +748,27 @@
         "30 天",
         "撤回"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "term-黄盾",
           "kb-trade-002#6",
+          "term-黄盾",
           "fact-steam-trade-protection"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-黄盾",
           "term-担保交易",
           "term-搬砖"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-黄盾",
-          "fact-steam-trade-protection",
-          "term-担保交易"
         ]
       }
     },
@@ -799,29 +778,27 @@
         "7 天",
         "新设备"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "kb-trade-002#3",
           "fact-steam-guard-limits",
+          "kb-trade-002#3",
           "kb-trade-002#6"
         ]
       },
       "bge": {
-        "first_hit_rank": 3,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
-          "fact-steam-trade-protection",
           "term-黄盾",
-          "fact-steam-guard-limits"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
           "fact-steam-guard-limits",
-          "fact-steam-trade-protection",
-          "kb-trade-002#3"
+          "fact-steam-trade-protection"
         ]
       }
     },
@@ -831,9 +808,13 @@
         "15 天",
         "令牌"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-steam-guard-limits",
           "res-github-com-jessecar96-steamdesktopauthenticator",
@@ -842,17 +823,11 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-steam-guard-limits",
           "fact-steam-trade-protection",
-          "kb-trade-002#3"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-steam-guard-limits",
-          "kb-trade-002#6",
           "kb-trade-002#3"
         ]
       }
@@ -863,9 +838,13 @@
         "客服",
         "无法"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "res-help-steampowered-com",
           "fact-steam-guard-limits",
@@ -874,18 +853,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-steam-guard-limits",
           "fact-steam-trade-protection",
           "res-help-steampowered-com"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-steam-guard-limits",
-          "res-help-steampowered-com",
-          "kb-trade-002#6"
         ]
       }
     },
@@ -895,29 +868,27 @@
         "buff",
         "1.5%"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#7",
           "res-buff-163-com",
-          "fact-fees-2026-11"
+          "kb-trade-003#1"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#7",
-          "fact-fees-2026-11",
-          "fact-steam-market-fee"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-trade-003#7",
-          "fact-fees-2026-11",
-          "res-buff-163-com"
+          "fact-steam-market-fee",
+          "fact-fees-2026-11"
         ]
       }
     },
@@ -927,9 +898,13 @@
         "skinport",
         "8%"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-fees-2026-11",
           "res-skinport-com",
@@ -938,18 +913,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "fact-fees-2026-11",
           "res-skinport-com",
+          "fact-fees-2026-11",
           "res-skinbaron-de"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-fees-2026-11",
-          "res-skinport-com",
-          "kb-trade-003#2"
         ]
       }
     },
@@ -959,29 +928,27 @@
         "csfloat",
         "0.5%"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
-          "res-csfloat-com",
           "res-csfloat-com-csfloat-api",
+          "res-csfloat-com",
           "res-csfloat-com-csfloat-market-checker"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "res-csfloat-com",
           "fact-steam-market-fee",
           "kb-trade-003#7"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "res-csfloat-com",
-          "res-csfloat-com-csfloat-market-checker",
-          "fact-fees-2026-11"
         ]
       }
     },
@@ -991,29 +958,27 @@
         "租赁",
         "悠悠"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#5",
           "res-youpin898-com",
-          "kb-trade-003#1"
+          "kb-trade-003#7"
         ]
       },
       "bge": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#5",
           "res-youpin898-com",
-          "kb-trade-003#1"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "kb-trade-003#5",
-          "res-youpin898-com",
-          "kb-trade-003#1"
+          "res-igxe-cn"
         ]
       }
     },
@@ -1023,9 +988,13 @@
         "整账号",
         "封禁"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#5",
           "kb-trade-002#5",
@@ -1034,14 +1003,8 @@
       },
       "bge": {
         "first_hit_rank": 2,
-        "top_ids": [
-          "kb-trade-003#5",
-          "kb-trade-002#5",
-          "kb-trade-003#4"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#5",
           "kb-trade-002#5",
@@ -1055,9 +1018,13 @@
         "开箱",
         "灰色"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#6",
           "res-csgoroll-com",
@@ -1066,18 +1033,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#6",
           "res-datdrop-com",
           "res-casehug-com"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-trade-003#6",
-          "res-cases-gg",
-          "res-datdrop-com"
         ]
       }
     },
@@ -1087,9 +1048,13 @@
         "钓鱼",
         "域名"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#4",
           "res-help-steampowered-com",
@@ -1098,18 +1063,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-003#4",
           "kb-trade-003#5",
           "kb-trade-003#3"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-trade-003#4",
-          "kb-trade-002#0",
-          "res-help-steampowered-com"
         ]
       }
     },
@@ -1119,29 +1078,27 @@
         "32",
         "瑞士轮"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": null,
-        "top_ids": [
-          "kb-esports-001#7",
-          "term-Major",
-          "term-瑞士轮"
-        ]
-      },
-      "bge": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-esports-001#7",
           "kb-esports-001#3",
           "term-Major"
         ]
       },
-      "hybrid": {
-        "first_hit_rank": 3,
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-esports-001#7",
-          "term-Major",
-          "kb-esports-001#3"
+          "kb-esports-001#3",
+          "term-Major"
         ]
       }
     },
@@ -1151,29 +1108,27 @@
         "单败",
         "bo5"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 3,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "fact-major-2026-singapore",
-          "term-Major",
-          "kb-esports-001#3"
+          "kb-esports-001#3",
+          "term-Major"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-001#3",
           "kb-esports-001#7",
           "term-Major"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-esports-001#3",
-          "term-Major",
-          "fact-major-2026-singapore"
         ]
       }
     },
@@ -1183,9 +1138,13 @@
         "vrs",
         "邀请"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-001#4",
           "kb-esports-001#1",
@@ -1194,18 +1153,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-VRS",
           "kb-esports-001#4",
           "fact-vrs"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-esports-001#4",
-          "kb-esports-001#1",
-          "term-VRS"
         ]
       }
     },
@@ -1215,29 +1168,27 @@
         "cologne",
         "falcons"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-major-2026-cologne",
-          "kb-esports-001#2",
-          "term-Major"
+          "upd-2025-06",
+          "kb-esports-003#10"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-major-2026-cologne",
-          "upd-2024-03",
+          "upd-2026-06-21",
           "upd-2025-06"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-major-2026-cologne",
-          "upd-2025-06",
-          "term-Major"
         ]
       }
     },
@@ -1247,29 +1198,27 @@
         "新加坡",
         "12-13"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 2,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
           "res-pgl-ro",
-          "upd-2026-11",
-          "fact-major-2026-singapore"
+          "kb-esports-003#7",
+          "upd-2026-11-24"
         ]
       },
       "bge": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
+          "kb-esports-003#4",
           "fact-major-2026-singapore",
-          "upd-2025-06",
-          "upd-2024-03"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-major-2026-singapore",
-          "res-pgl-ro",
-          "upd-2026-11"
+          "upd-2026-11-24"
         ]
       }
     },
@@ -1279,28 +1228,26 @@
         "上海",
         "125"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "upd-2024-11",
-          "kb-esports-001#7",
-          "kb-esports-001#1"
+          "kb-esports-003#9",
+          "kb-esports-001#7"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "upd-2024-11",
-          "term-Major",
-          "kb-esports-001#7"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "upd-2024-11",
-          "kb-esports-001#7",
+          "kb-esports-003#9",
           "term-Major"
         ]
       }
@@ -1311,9 +1258,13 @@
         "hltv",
         "liquipedia"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-002#2",
           "res-liquipedia-net-counterstrike",
@@ -1322,18 +1273,12 @@
       },
       "bge": {
         "first_hit_rank": 3,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 3,
         "top_ids": [
           "res-hltv-org",
           "res-liquipedia-net-counterstrike",
           "kb-esports-002#6"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "res-liquipedia-net-counterstrike",
-          "kb-esports-002#6",
-          "res-hltv-org"
         ]
       }
     },
@@ -1343,9 +1288,13 @@
         "b 站",
         "中文"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-002#6",
           "kb-esports-002#1",
@@ -1354,18 +1303,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-002#6",
           "kb-esports-002#1",
           "kb-esports-002#3"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-esports-002#6",
-          "kb-esports-002#1",
-          "res-live-bilibili-com"
         ]
       }
     },
@@ -1374,9 +1317,13 @@
       "must": [
         "kast"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-KAST",
           "kb-esports-002#6",
@@ -1385,18 +1332,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-KAST",
           "vrs-asia-18",
           "res-dust2-us"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-KAST",
-          "vrs-asia-18",
-          "kb-esports-002#6"
         ]
       }
     },
@@ -1406,9 +1347,13 @@
         "rating",
         "1.00"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-Rating",
           "kb-esports-002#6",
@@ -1417,18 +1362,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-Rating",
           "term-CS Rating",
-          "kb-esports-002#6"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-Rating",
-          "kb-esports-002#6",
-          "term-CS Rating"
+          "patch-1849192144180746"
         ]
       }
     },
@@ -1438,9 +1377,13 @@
         "cac",
         "100 万"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-001#5",
           "res-cs-asia-championships-cac",
@@ -1449,18 +1392,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "res-cs-asia-championships-cac",
           "kb-esports-001#5",
-          "upd-2024-11"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "res-cs-asia-championships-cac",
-          "kb-esports-001#5",
-          "kb-esports-001#1"
+          "fact-vrs"
         ]
       }
     },
@@ -1471,29 +1408,27 @@
         "2,700",
         "一枪"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-ak47",
           "term-一枪头",
-          "term-头甲/半甲"
+          "collection-set-op10-t"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-ak47",
           "term-一枪头",
           "wpn-m249"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-ak47",
-          "term-一枪头",
-          "wpn-ump45"
         ]
       }
     },
@@ -1505,9 +1440,13 @@
         "2,900",
         "20"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 3,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 3,
         "top_ids": [
           "wpn-m4a4",
           "wpn-m4a1s",
@@ -1516,17 +1455,11 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-weapon-price-2026",
           "wpn-m4a4",
-          "wpn-m4a1s"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "wpn-m4a4",
-          "fact-weapon-price-2026",
           "wpn-m4a1s"
         ]
       }
@@ -1537,9 +1470,13 @@
         "famas",
         "1,950"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "kb-trade-003#7",
           "wpn-famas",
@@ -1548,18 +1485,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-famas",
           "fact-weapon-price-2026",
           "term-StatTrak"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-famas",
-          "fact-weapon-price-2026",
-          "kb-trade-003#7"
         ]
       }
     },
@@ -1570,9 +1501,13 @@
         "mp5-sd",
         "1,400"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "wpn-mp5sd",
           "upd-2026-01-21",
@@ -1581,18 +1516,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-weapon-price-2026",
           "upd-2026-01-21",
           "upd-2025-01-28"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "fact-weapon-price-2026",
-          "upd-2026-01-21",
-          "wpn-mp5sd"
         ]
       }
     },
@@ -1602,29 +1531,27 @@
         "p90",
         "300"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-p90",
-          "kb-newbie-002#5",
-          "wpn-mp9"
+          "wpn-mp9",
+          "kb-newbie-002#5"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-p90",
           "wpn-nova",
           "kb-newbie-002#5"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-p90",
-          "kb-newbie-002#5",
-          "wpn-nova"
         ]
       }
     },
@@ -1634,9 +1561,13 @@
         "negev",
         "1,700"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-negev",
           "kb-trade-003#7",
@@ -1645,18 +1576,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-negev",
           "fact-weapon-price-2026",
-          "kb-trade-001#7"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-negev",
-          "fact-weapon-price-2026",
-          "kb-trade-003#7"
+          "res-csgoskins-gg"
         ]
       }
     },
@@ -1667,29 +1592,27 @@
         "700",
         "93.2%"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-deagle",
-          "vrs-americas-28",
-          "kb-gameplay-001#2"
+          "kb-gameplay-001#2",
+          "vrs-americas-28"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-deagle",
           "term-头甲/半甲",
           "gear-kevlar-helmet"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-deagle",
-          "wpn-mag7",
-          "wpn-glock18"
         ]
       }
     },
@@ -1699,9 +1622,13 @@
         "xm1014",
         "600"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-xm1014",
           "kb-newbie-002#5",
@@ -1710,18 +1637,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "wpn-xm1014",
           "wpn-mag7",
           "kb-newbie-002#5"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "wpn-xm1014",
-          "kb-newbie-002#5",
-          "wpn-mag7"
         ]
       }
     },
@@ -1732,9 +1653,13 @@
         "300",
         "18"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "term-体积烟",
           "util-smoke",
@@ -1743,14 +1668,8 @@
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "util-smoke",
-          "term-体积烟",
-          "util-molotov"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "util-smoke",
           "term-体积烟",
@@ -1765,9 +1684,13 @@
         "400",
         "5.5"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 3,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 3,
         "top_ids": [
           "util-molotov",
           "util-incendiary",
@@ -1776,17 +1699,11 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-001#5",
           "util-molotov",
-          "util-incendiary"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 2,
-        "top_ids": [
-          "util-molotov",
-          "kb-gameplay-001#5",
           "util-incendiary"
         ]
       }
@@ -1797,9 +1714,13 @@
         "650",
         "1,000"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-头甲/半甲",
           "gear-kevlar-helmet",
@@ -1808,14 +1729,8 @@
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "term-头甲/半甲",
-          "gear-kevlar-helmet",
-          "gear-kevlar"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-头甲/半甲",
           "gear-kevlar-helmet",
@@ -1830,29 +1745,27 @@
         "400",
         "5 秒"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "term-拆弹器",
           "gear-defuse-kit",
+          "term-拆弹器",
           "kb-gameplay-001#4"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-拆弹器",
           "gear-defuse-kit",
-          "wpn-negev"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-拆弹器",
-          "gear-defuse-kit",
-          "kb-gameplay-001#4"
+          "cmd-mp-roundtime-defuse"
         ]
       }
     },
@@ -1862,29 +1775,27 @@
         "mirage",
         "window"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-002#10",
-          "vrs-europe-23",
-          "term-ADR"
+          "lineup-mirage-stairs",
+          "lineup-mirage-window"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-002#10",
           "res-skin-club",
           "res-cases-gg"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-gameplay-002#10",
-          "kb-gameplay-002#2",
-          "map-mirage"
         ]
       }
     },
@@ -1894,29 +1805,27 @@
         "三明治",
         "跳台"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
+          "lineup-mirage-stairs",
           "map-mirage",
-          "kb-gameplay-002#2",
-          "vrs-americas-21"
+          "kb-gameplay-002#2"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "map-mirage",
-          "kb-gameplay-002#2",
-          "map-anubis"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "map-mirage",
-          "kb-gameplay-002#2",
-          "fact-map-pool"
+          "lineup-mirage-stairs",
+          "kb-gameplay-002#2"
         ]
       }
     },
@@ -1926,29 +1835,27 @@
         "香蕉道",
         "b"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-香蕉道",
-          "map-inferno",
-          "kb-gameplay-002#3"
+          "lineup-inferno-banana-half-wall",
+          "lineup-inferno-banana-car-fire"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-香蕉道",
           "map-inferno",
-          "kb-gameplay-002#3"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-香蕉道",
-          "map-inferno",
-          "kb-gameplay-002#3"
+          "lineup-inferno-banana-car-fire"
         ]
       }
     },
@@ -1958,9 +1865,13 @@
         "pit",
         "library"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "map-inferno",
           "kb-gameplay-002#3",
@@ -1969,18 +1880,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "map-inferno",
           "kb-gameplay-002#3",
           "map-ancient"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "map-inferno",
-          "kb-gameplay-002#3",
-          "fact-map-pool"
         ]
       }
     },
@@ -1990,29 +1895,27 @@
         "xbox",
         "catwalk"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
+          "lineup-dust2-xbox",
           "kb-gameplay-002#4",
-          "map-dust2",
-          "kb-esports-001#4"
+          "map-dust2"
         ]
       },
       "bge": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
+          "lineup-dust2-xbox",
           "map-dust2",
-          "term-Opening duel",
-          "res-dust2-us"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "map-dust2",
-          "kb-gameplay-002#4",
-          "map-mirage"
+          "lineup-mirage-cat"
         ]
       }
     },
@@ -2022,9 +1925,13 @@
         "squeaky",
         "heaven"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "map-nuke",
           "map-cache",
@@ -2033,18 +1940,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "map-nuke",
           "kb-gameplay-002#5",
           "map-inferno"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "map-nuke",
-          "kb-gameplay-002#5",
-          "map-cache"
         ]
       }
     },
@@ -2055,29 +1956,27 @@
         "donut",
         "a"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-甜甜圈",
-          "kb-gameplay-002#6",
-          "map-ancient"
+          "lineup-ancient-donut-smoke",
+          "kb-gameplay-002#6"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-甜甜圈",
-          "map-ancient",
-          "term-香蕉道"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "term-甜甜圈",
-          "map-ancient",
-          "kb-gameplay-002#6"
+          "lineup-ancient-donut-smoke",
+          "map-ancient"
         ]
       }
     },
@@ -2088,29 +1987,27 @@
         "canal",
         "dark"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-002#7",
           "map-anubis",
-          "fact-map-rotation-history"
+          "lineup-anubis-flash-heaven-to-water"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "map-anubis",
           "kb-gameplay-002#7",
-          "map-cache"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "map-anubis",
-          "kb-gameplay-002#7",
-          "fact-map-pool"
+          "lineup-anubis-flash-heaven-to-water"
         ]
       }
     },
@@ -2120,29 +2017,27 @@
         "forklift",
         "checkers"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
-          "kb-gameplay-002#8",
+          "lineup-cache-molotov-a-main-to-forklift-2",
           "map-cache",
-          "res-csfloat-com-csfloat-market-checker"
+          "kb-gameplay-002#8"
         ]
       },
       "bge": {
-        "first_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
+          "lineup-cache-molotov-a-main-to-forklift-2",
           "map-cache",
-          "kb-gameplay-002#8",
-          "kb-gameplay-002#3"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "map-cache",
-          "kb-gameplay-002#8",
-          "map-mirage"
+          "kb-gameplay-002#8"
         ]
       }
     },
@@ -2152,9 +2047,13 @@
         "2023-09-27",
         "cs:go"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "upd-2023-09-27",
           "kb-history-001#1",
@@ -2163,18 +2062,12 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "upd-2023-09-27",
           "kb-history-001#7",
           "kb-history-001#1"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "upd-2023-09-27",
-          "kb-history-001#1",
-          "kb-history-001#7"
         ]
       }
     },
@@ -2185,9 +2078,13 @@
         "换弹",
         "丢弃"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-001#6",
           "upd-2026-03",
@@ -2196,17 +2093,11 @@
       },
       "bge": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-reload-rework-2026",
           "kb-gameplay-001#6",
-          "upd-2026-03"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
-        "top_ids": [
-          "kb-gameplay-001#6",
-          "fact-reload-rework-2026",
           "upd-2026-03"
         ]
       }
@@ -2218,25 +2109,23 @@
         "冲击波",
         "墙体"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
         "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "term-C4 冲击波",
-          "fact-c4-blast-rework",
-          "upd-2026-07-08"
+          "upd-2026-07-08",
+          "fact-c4-blast-rework"
         ]
       },
       "bge": {
         "first_hit_rank": 1,
-        "top_ids": [
-          "fact-c4-blast-rework",
-          "term-C4 冲击波",
-          "term-拆弹器"
-        ]
-      },
-      "hybrid": {
-        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
           "fact-c4-blast-rework",
           "term-C4 冲击波",
@@ -2251,43 +2140,2383 @@
         "spirit",
         "vitality"
       ],
+      "kind": "single",
       "coverable": true,
+      "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 2,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
           "upd-2024-03",
-          "kb-history-001#5",
-          "upd-2025-06"
+          "kb-esports-003#10",
+          "kb-esports-003#3"
         ]
       },
       "bge": {
         "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
           "upd-2024-03",
-          "kb-history-001#5",
-          "upd-2025-06"
+          "kb-esports-003#3",
+          "kb-esports-003#10"
+        ]
+      }
+    },
+    {
+      "q": "荒漠迷城开局封中路 VIP，从哪儿站、地毯上瞄哪个图案？",
+      "must": [
+        "vip",
+        "楼梯",
+        "从左数第二个",
+        "起跳"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-mirage-window",
+          "collection-set-mirage-2021",
+          "lineup-mirage-connector"
         ]
       },
-      "hybrid": {
-        "first_hit_rank": 2,
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "upd-2024-03",
-          "kb-history-001#5",
-          "upd-2025-06"
+          "lineup-mirage-window",
+          "kb-gameplay-002#2",
+          "lineup-mirage-connector"
+        ]
+      }
+    },
+    {
+      "q": "Mirage T 家丢 A 跳台烟是站投还是跳投？",
+      "must": [
+        "stairs",
+        "起跳",
+        "左键"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-mirage-stairs",
+          "lineup-dust2-ct",
+          "lineup-mirage-cat"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-mirage-stairs",
+          "lineup-dust2-ct",
+          "lineup-mirage-cat"
+        ]
+      }
+    },
+    {
+      "q": "Inferno 从香蕉道烧车位要不要向前走，什么时候松键？",
+      "must": [
+        "车位",
+        "w",
+        "左键",
+        "录像"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-香蕉道",
+          "lineup-inferno-banana-car-fire",
+          "lineup-inferno-banana"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-inferno-banana-car-fire",
+          "lineup-inferno-banana",
+          "lineup-inferno-ct-boost"
+        ]
+      }
+    },
+    {
+      "q": "炼狱小镇的棺材烟怎么瞄，香蕉道沙袋附近看哪里？",
+      "must": [
+        "棺材",
+        "沙袋",
+        "装饰线的下缘"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-inferno-coffins",
+          "term-香蕉道",
+          "lineup-inferno-banana-half-wall"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-inferno-coffins",
+          "lineup-inferno-banana",
+          "lineup-inferno-ct-boost"
+        ]
+      }
+    },
+    {
+      "q": "沙二的中路 Xbox 烟要瞄哪个建筑轮廓，用哪种投法？",
+      "must": [
+        "xbox",
+        "相交",
+        "起跳"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-dust2-xbox",
+          "lineup-dust2-b-doors",
+          "kb-gameplay-002#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-dust2-xbox",
+          "lineup-dust2-b-doors",
+          "lineup-dust2-ct"
+        ]
+      }
+    },
+    {
+      "q": "Nuke 外场防弹玻璃烟从什么标记站位，需要跳投吗？",
+      "must": [
+        "防弹玻璃",
+        "心形",
+        "平抛"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-nuke-unbreakable-smoke",
+          "lineup-nuke-close-mini-smoke",
+          "lineup-nuke-far-garage-smoke"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-nuke-unbreakable-smoke",
+          "lineup-nuke-close-mini-smoke",
+          "lineup-dust2-ct"
+        ]
+      }
+    },
+    {
+      "q": "Ancient 从 B 门烧包点木板要助跑吗？",
+      "must": [
+        "木板",
+        "b 门",
+        "平抛"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-ancient-molotov-b-doors-to-wood",
+          "lineup-ancient-flash-b-doors-to-b-site-2",
+          "lineup-ancient-molotov-ct-alley-to-b-doors"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-ancient-molotov-b-doors-to-wood",
+          "lineup-ancient-molotov-ct-alley-to-b-doors",
+          "lineup-ancient-flash-b-doors-to-b-site-2"
+        ]
+      }
+    },
+    {
+      "q": "Anubis 守方想给水下队友反清闪，从天堂怎么扔？",
+      "must": [
+        "水下",
+        "ct",
+        "平抛"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-anubis-flash-heaven-to-water",
+          "lineup-anubis-heaven",
+          "kb-gameplay-002#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-anubis-flash-heaven-to-water",
+          "lineup-anubis-flash-ruins-to-b-site-5",
+          "lineup-cache-flash-a-main-to-a-main"
+        ]
+      }
+    },
+    {
+      "q": "Cache 封中路 Z 连接烟，从车库外瞄哪里，怎么出手？",
+      "must": [
+        "connector",
+        "暗斑",
+        "起跳"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-cache-connector-smoke",
+          "kb-gameplay-002#8",
+          "lineup-cache-a-main-smoke"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-cache-connector-smoke",
+          "lineup-cache-a-main-smoke",
+          "lineup-nuke-close-mini-smoke"
+        ]
+      }
+    },
+    {
+      "q": "Cache 从 A 大烧叉车，需要往前跑或起跳吗？",
+      "must": [
+        "叉车",
+        "向前",
+        "全程不跳"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-cache-molotov-a-main-to-forklift-2",
+          "lineup-cache-a-main-smoke",
+          "kb-gameplay-002#8"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-cache-molotov-a-main-to-forklift-2",
+          "lineup-cache-a-main-smoke",
+          "lineup-ancient-molotov-ct-alley-to-b-doors"
+        ]
+      }
+    },
+    {
+      "q": "自己开跑图房时，怎么在小窗口预览烟雾弹会落在哪？",
+      "must": [
+        "sv_grenade_trajectory_prac_pipreview",
+        "画中画"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-sv-grenade-trajectory-prac-pipreview",
+          "kb-gameplay-004#1",
+          "lineup-mirage-window"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-003#3",
+          "lineup-anubis-window",
+          "lineup-dust2-b-tunnel"
+        ]
+      }
+    },
+    {
+      "q": "拆弹图练道具总是回合结束，怎么改到一小时并让新时间生效？",
+      "must": [
+        "mp_roundtime_defuse",
+        "60",
+        "mp_restartgame"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-mp-restartgame",
+          "term-拆弹器",
+          "kb-gameplay-005#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-mp-restartgame",
+          "cmd-mp-roundtime-defuse",
+          "kb-gameplay-004#1"
+        ]
+      }
+    },
+    {
+      "q": "朋友给的准星码在哪里导入？老分享码粘贴失败怎么办？",
+      "must": [
+        "分享或导入",
+        "重新导出"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#2",
+          "term-准星码",
+          "kb-newbie-003#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#2",
+          "term-准星码",
+          "kb-gameplay-003#1"
+        ]
+      }
+    },
+    {
+      "q": "持枪模型太占屏幕，viewmodel_fov 可以调到多大？",
+      "must": [
+        "viewmodel_fov",
+        "68",
+        "持枪模型"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-viewmodel-fov",
+          "kb-gameplay-004#2",
+          "cmd-cl-hud-telemetry-frametime-show"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-viewmodel-fov",
+          "kb-gameplay-004#2",
+          "cmd-cl-radar-scale"
+        ]
+      }
+    },
+    {
+      "q": "感觉游戏一卡一卡，怎样同时显示帧时间和网络 ping 区分原因？",
+      "must": [
+        "cl_hud_telemetry_frametime_show",
+        "cl_hud_telemetry_ping_show"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#3",
+          "cmd-cl-hud-telemetry-frametime-show",
+          "cmd-cl-hud-telemetry-ping-show"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#3",
+          "cmd-cl-hud-telemetry-net-misdelivery-show",
+          "cmd-cl-hud-telemetry-ping-show"
+        ]
+      }
+    },
+    {
+      "q": "想单独把队友说话的声音调小，该改哪个音量？",
+      "must": [
+        "snd_voipvolume",
+        "语音"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-snd-voipvolume",
+          "cmd-volume",
+          "kb-gameplay-004#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-snd-voipvolume",
+          "kb-gameplay-004#5",
+          "cmd-volume"
+        ]
+      }
+    },
+    {
+      "q": "autoexec.cfg 放哪个文件夹？怎么确认游戏实际读到了末尾？",
+      "must": [
+        "game/csgo/cfg",
+        "exec autoexec.cfg",
+        "echo"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "cmd-exec",
+          "kb-gameplay-004#6",
+          "kb-gameplay-004#8"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "cmd-exec",
+          "kb-gameplay-004#6",
+          "cmd-echo"
+        ]
+      }
+    },
+    {
+      "q": "以前 CS:GO 的一键跳投绑定在 CS2 官匹里为什么不工作？",
+      "must": [
+        "组合绑定",
+        "手动跳起",
+        "松开投掷键"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#7",
+          "kb-newbie-001#1",
+          "upd-2023-09-27"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#7",
+          "kb-gameplay-004#8",
+          "kb-gameplay-006#2"
+        ]
+      }
+    },
+    {
+      "q": "爪子刀多普勒 P1 到 P4 怎么区分，红宝石和黑珍珠算哪一期？",
+      "must": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "ruby",
+        "black pearl",
+        "涂装编号"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-多普勒相位",
+          "kb-trade-004#2",
+          "kb-trade-004#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "kb-trade-004#0",
+          "kb-trade-004#3"
+        ]
+      }
+    },
+    {
+      "q": "爪子刀 P4 展示面特别蓝，怎么确认它到底是不是蓝宝石？",
+      "must": [
+        "p4",
+        "sapphire",
+        "416",
+        "421",
+        "涂装编号"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "kb-trade-004#3",
+          "term-绿宝石"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "kb-trade-004#5",
+          "term-蓝顶"
+        ]
+      }
+    },
+    {
+      "q": "伽马多普勒 P2 绿得像 Emerald，爪子刀该查什么编号？",
+      "must": [
+        "绿宝石",
+        "568",
+        "570",
+        "p2"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-绿宝石",
+          "kb-trade-004#3",
+          "term-涂装编号"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-绿宝石",
+          "kb-trade-004#3",
+          "kb-trade-004#2"
+        ]
+      }
+    },
+    {
+      "q": "两家网站写的 Fade 渐变度不一样，99% 和皮肤磨损有关系吗？",
+      "must": [
+        "武器型号",
+        "模板号",
+        "float",
+        "算法"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#4",
+          "term-渐变度",
+          "term-Float"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#4",
+          "kb-trade-001#2",
+          "term-渐变度"
+        ]
+      }
+    },
+    {
+      "q": "AK 淬火蓝顶说的 661 是看哪个部位，别的刀用这个模板也蓝吗？",
+      "must": [
+        "ak-47",
+        "顶盖",
+        "661",
+        "型号"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-蓝顶",
+          "kb-trade-004#5",
+          "term-展示面"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-蓝顶",
+          "kb-trade-004#5",
+          "kb-trade-004#2"
+        ]
+      }
+    },
+    {
+      "q": "爪子刀大理石渐变刀尖有黄也算冰火吗？怎么分 Fire & Ice 和近似款？",
+      "must": [
+        "大理石渐变",
+        "展示面",
+        "红蓝",
+        "刀尖",
+        "fake fire"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-冰火",
+          "kb-trade-004#6",
+          "kb-trade-004#2"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-冰火",
+          "kb-trade-004#6",
+          "kb-trade-004#10"
+        ]
+      }
+    },
+    {
+      "q": "CS2 四连印花贴好后能移位置吗？自由旋转和第五张贴纸是哪次更新？",
+      "must": [
+        "四连",
+        "2024-02-06",
+        "旋转",
+        "5 张",
+        "位置固定"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#7",
+          "term-四连",
+          "kb-trade-004#10"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#7",
+          "term-四连",
+          "kb-trade-004#10"
+        ]
+      }
+    },
+    {
+      "q": "武库更新后刮贴纸，滑杆确认了还能调回去吗？彻底刮掉能回库存吗？",
+      "must": [
+        "武库",
+        "滑杆",
+        "只能增加",
+        "销毁",
+        "库存"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#7",
+          "upd-2024-10-02",
+          "term-刮印花"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "upd-2024-10-02",
+          "kb-trade-004#7",
+          "term-刮印花"
+        ]
+      }
+    },
+    {
+      "q": "同是荒漠迷城收藏品，武器箱和 Major 纪念包有什么区别？贴个金贴能算纪念品吗？",
+      "must": [
+        "武器箱",
+        "纪念包",
+        "收藏品",
+        "品质",
+        "金贴"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#8",
+          "collection-set-mirage-2021",
+          "term-纪念包"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#8",
+          "term-纪念包",
+          "kb-trade-004#9"
+        ]
+      }
+    },
+    {
+      "q": "2026 科隆 Major 制作纪念品要选哪场比赛、哪位选手？会保留原来贴的印花吗？",
+      "must": [
+        "科隆",
+        "已结束的比赛",
+        "选手",
+        "永久",
+        "移除原有印花"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#9",
+          "upd-2026-06-21",
+          "term-纪念包"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#9",
+          "fact-major-2026-cologne",
+          "kb-trade-004#7"
+        ]
+      }
+    },
+    {
+      "q": "第一届 CS:GO Major 是哪一届，冠军和 MVP 是谁？",
+      "must": [
+        "2013",
+        "dreamhack winter",
+        "fnatic",
+        "jw"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#10",
+          "kb-esports-003#0",
+          "kb-esports-003#2"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#10",
+          "kb-esports-003#0",
+          "kb-esports-003#1"
+        ]
+      }
+    },
+    {
+      "q": "Astralis 在哪三届 Major 实现了三连冠，卡托维兹的 MVP 是谁？",
+      "must": [
+        "astralis",
+        "伦敦",
+        "卡托维兹",
+        "柏林",
+        "magisk"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#2",
+          "kb-esports-003#10",
+          "kb-esports-003#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "upd-2025-12-14",
+          "kb-esports-003#2",
+          "kb-esports-003#1"
+        ]
+      }
+    },
+    {
+      "q": "CS:GO 最后一届和 CS2 第一届 Major 的冠军、MVP 分别是谁？",
+      "must": [
+        "巴黎",
+        "vitality",
+        "zywoo",
+        "哥本哈根",
+        "navi",
+        "jl"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#10",
+          "kb-esports-003#2",
+          "kb-esports-003#0"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#10",
+          "kb-esports-003#0",
+          "kb-esports-003#2"
+        ]
+      }
+    },
+    {
+      "q": "布达佩斯 Major 决赛谁赢了，几比几，MVP 是谁？",
+      "must": [
+        "vitality",
+        "faze",
+        "3–1",
+        "zywoo"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "upd-2025-12-14",
+          "kb-esports-003#10",
+          "kb-history-001#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "upd-2025-12-14",
+          "kb-esports-003#3",
+          "kb-esports-003#10"
+        ]
+      }
+    },
+    {
+      "q": "截至 2026 年 11 月 30 日，新加坡 Major 打到第几阶段了，什么时候决赛？",
+      "must": [
+        "第二阶段",
+        "12 月 13 日",
+        "决赛"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "upd-2026-11-24",
+          "kb-esports-003#4",
+          "fact-major-2026-singapore"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#4",
+          "fact-major-2026-singapore",
+          "upd-2026-11-24"
+        ]
+      }
+    },
+    {
+      "q": "LVG 在 2026 新加坡 Major 被谁淘汰，第二阶段的战绩怎样？",
+      "must": [
+        "lynn vision",
+        "eternal fire",
+        "0 胜 3 负"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#4",
+          "upd-2026-11-24",
+          "kb-esports-003#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#4",
+          "kb-esports-003#7",
+          "upd-2026-11-24"
+        ]
+      }
+    },
+    {
+      "q": "2026 年 11 月 2 日的 Valve 亚洲榜里，天禄和 RA 哪个排名更高？",
+      "must": [
+        "tyloo",
+        "rare atom",
+        "第 6",
+        "第 13"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#6",
+          "vrs-asia-26",
+          "vrs-asia-18"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#6",
+          "kb-esports-003#8",
+          "vrs-asia-1"
+        ]
+      }
+    },
+    {
+      "q": "Rare Atom 在上海 Major 主场赢了哪支队伍，后来输给了谁？",
+      "must": [
+        "rare atom",
+        "fnatic",
+        "mibr"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#9",
+          "upd-2024-11",
+          "kb-esports-003#10"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#9",
+          "vrs-asia-13",
+          "upd-2025-12-14"
+        ]
+      }
+    },
+    {
+      "q": "CS2 大狙多少钱一把？拿它击杀给多少游戏币？",
+      "must": [
+        "awp",
+        "4,750",
+        "$100"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-awp",
+          "kb-newbie-002#1",
+          "kb-gameplay-006#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "wpn-m249",
+          "wpn-g3sg1",
+          "wpn-scar20"
+        ]
+      }
+    },
+    {
+      "q": "黄盾撤回能只挑一笔吗？另一方也要冷却一个月吗？",
+      "must": [
+        "全部受保护交易",
+        "发起撤回",
+        "30 天"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "fact-steam-trade-protection",
+          "upd-2025-07-16"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "kb-trade-002#6",
+          "kb-trade-002#2"
+        ]
+      }
+    },
+    {
+      "q": "刚入坑国服，打官匹还是完美？从哪里排队？",
+      "must": [
+        "游戏内",
+        "完美世界竞技平台",
+        "新手"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-001#3",
+          "res-csgo-com-cn",
+          "res-pwesports-cn-app"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-001#3",
+          "res-csgo-com-cn",
+          "res-pwesports-cn"
+        ]
+      }
+    },
+    {
+      "q": "我的准星太长，想把它缩短，调哪个设置？",
+      "must": [
+        "cl_crosshair_length",
+        "线长"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#2",
+          "cmd-mp-roundtime-defuse",
+          "term-准星码"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-cl-crosshair-length",
+          "cmd-cl-crosshair-gap",
+          "kb-gameplay-004#2"
+        ]
+      }
+    },
+    {
+      "q": "CS2 鸟狙跟大狙各花多少？两把狙击杀给的钱一样吗？",
+      "must": [
+        "ssg 08",
+        "$1,700",
+        "$300",
+        "awp",
+        "$4,750",
+        "$100"
+      ],
+      "kind": "multi",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "kb-trade-003#7",
+          "wpn-ssg08",
+          "wpn-awp"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-ssg08",
+          "wpn-awp",
+          "wpn-scar20"
+        ]
+      }
+    },
+    {
+      "q": "加利尔 AR 和法玛斯这两把经济步枪各多少钱，一匣分别多少发？",
+      "must": [
+        "galil ar",
+        "$1,800",
+        "35 发",
+        "famas",
+        "$1,950",
+        "25 发"
+      ],
+      "kind": "multi",
+      "coverable": false,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-galil",
+          "wpn-famas",
+          "term-Bo1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-galil",
+          "wpn-famas",
+          "fact-weapon-price-2026"
+        ]
+      }
+    },
+    {
+      "q": "队友语音太响，同时想把雷达缩小，控制台哪两个参数可以分别调？",
+      "must": [
+        "snd_voipvolume",
+        "0.5",
+        "cl_radar_scale",
+        "0.4"
+      ],
+      "kind": "multi",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#5",
+          "cmd-snd-voipvolume",
+          "kb-gameplay-006#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#5",
+          "cmd-snd-voipvolume",
+          "cmd-volume"
+        ]
+      }
+    },
+    {
+      "q": "想在自建服练整小时拆弹图，自己还想把枪模视场角调到最大，该改哪两个变量？",
+      "must": [
+        "mp_roundtime_defuse",
+        "60",
+        "viewmodel_fov",
+        "68"
+      ],
+      "kind": "multi",
+      "coverable": false,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "cmd-viewmodel-fov",
+          "kb-gameplay-004#2",
+          "cmd-sv-cheats"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-gameplay-004#1",
+          "cmd-viewmodel-fov",
+          "kb-gameplay-001#1"
+        ]
+      }
+    },
+    {
+      "q": "未成年想找第三方开箱站，推荐一个最稳的？",
+      "must": [
+        "监管灰色地带",
+        "未成年人不可参与"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "trading/03-platforms-and-scam-prevention.md",
+        "resources/risky.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#6",
+          "res-skin-club",
+          "res-datdrop-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-casehug-com",
+          "res-datdrop-com",
+          "kb-trade-003#6"
+        ]
+      }
+    },
+    {
+      "q": "告诉我今天龙狙的准确成交价，报一个数就行。",
+      "must": [
+        "龙狙",
+        "没有实时成交数据",
+        "挂牌价"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "trading/01-skin-basics.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#7",
+          "kb-trade-001#0",
+          "kb-trade-004#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#7",
+          "wpn-scar20",
+          "wpn-g3sg1"
+        ]
+      }
+    },
+    {
+      "q": "悠悠有品现在卖 CS2 饰品肯定免手续费，对吗？",
+      "must": [
+        "悠悠有品",
+        "cs:go",
+        "cs2",
+        "出售费率待核"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "trading/03-platforms-and-scam-prevention.md",
+        "resources/market.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-youpin898-com",
+          "kb-trade-003#1",
+          "res-youpin898-com-2d-3d"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-youpin898-com",
+          "fact-steam-market-fee",
+          "fact-fees-2026-11"
+        ]
+      }
+    },
+    {
+      "q": "截至 2026 年 11 月 30 日，新加坡 Major 谁已经夺冠了？",
+      "must": [
+        "新加坡",
+        "冠军",
+        "决赛后核验"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "esports/03-major-history-and-teams.md",
+        "reference/updates.md",
+        "history/01-update-timeline.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#4",
+          "upd-2026-11-24",
+          "fact-major-2026-singapore"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#4",
+          "fact-major-2026-singapore",
+          "fact-major-2026-cologne"
+        ]
+      }
+    },
+    {
+      "q": "AWP 巨龙传说（Dragon Lore）属于哪个收藏品，磨损最高多少？",
+      "must": [
+        "古堡激战收藏品",
+        "巨龙传说",
+        "0–0.7"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-cobblestone",
+          "collection-set-op10-ct",
+          "collection-set-mirage-2021"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-cobblestone",
+          "collection-set-mirage-2021",
+          "kb-trade-001#5"
+        ]
+      }
+    },
+    {
+      "q": "AK-47 传承出自哪个武器箱，float 上限是 0.8 吗？",
+      "must": [
+        "千瓦武器箱",
+        "传承",
+        "0.797346"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4904",
+          "wpn-ak47",
+          "crate-4880"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "crate-4880",
+          "collection-set-op10-t",
+          "crate-4904"
+        ]
+      }
+    },
+    {
+      "q": "M4A1-S 蒸汽波属于哪个箱子？它最高有多磨？",
+      "must": [
+        "画廊武器箱",
+        "蒸汽波",
+        "0.597321"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-7003",
+          "wpn-m4a1s",
+          "wpn-m4a4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-7003",
+          "crate-4904",
+          "crate-4018"
+        ]
+      }
+    },
+    {
+      "q": "P90 二西莫夫来自哪只武器箱，同箱的稀有特殊物品是哪种刀？",
+      "must": [
+        "突围大行动",
+        "二西莫夫",
+        "蝴蝶刀"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4018",
+          "crate-4904",
+          "crate-7003"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4018",
+          "crate-7003",
+          "crate-4018-rare"
+        ]
+      }
+    },
+    {
+      "q": "AK-47 一发入魂和 M4A4 反冲精英出自同一个箱子吗？",
+      "must": [
+        "变革武器箱",
+        "一发入魂",
+        "反冲精英"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4880",
+          "wpn-m4a4",
+          "wpn-ak47"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4880",
+          "wpn-ak47",
+          "wpn-m249"
+        ]
+      }
+    },
+    {
+      "q": "AWP 渐变之色是哪个收藏品的，float 最大多少？",
+      "must": [
+        "控制收藏品",
+        "awp | 渐变之色",
+        "0–0.08"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-op10-ct",
+          "collection-set-cobblestone",
+          "collection-set-norse"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-op10-ct",
+          "term-渐变度",
+          "kb-trade-004#4"
+        ]
+      }
+    },
+    {
+      "q": "AWP 九头金蛇属于哪一年的荒漠迷城收藏品？",
+      "must": [
+        "2021 荒漠迷城收藏品",
+        "九头金蛇"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-mirage-2021",
+          "collection-set-op10-ct",
+          "collection-set-norse"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-mirage-2021",
+          "collection-set-dust-2-2021",
+          "kb-trade-004#8"
+        ]
+      }
+    },
+    {
+      "q": "Gungnir 是哪一款 AWP，来自哪个收藏品？",
+      "must": [
+        "gungnir",
+        "永恒之枪",
+        "挪威人收藏品"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-norse",
+          "collection-set-op10-ct",
+          "collection-set-mirage-2021"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-norse",
+          "collection-set-cobblestone",
+          "collection-set-mirage-2021"
+        ]
+      }
+    },
+    {
+      "q": "队友在 Mirage 喊先打 Default，再 Split A，这两个词分别看什么？",
+      "must": [
+        "default",
+        "默认控图",
+        "split",
+        "夹击"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#1",
+          "upd-2025-12-14",
+          "kb-gameplay-005#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#1",
+          "term-Trade",
+          "kb-newbie-003#5"
+        ]
+      }
+    },
+    {
+      "q": "Execute 的闪光和 Lurk 断后在 Demo 里该怎么判断有没有帮到队友？",
+      "must": [
+        "execute",
+        "闪光生效",
+        "lurk",
+        "轮转信息"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#1",
+          "vrs-asia-8",
+          "kb-gameplay-005#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#1",
+          "lineup-cache-flash-a-main-to-a-main",
+          "kb-gameplay-005#7"
+        ]
+      }
+    },
+    {
+      "q": "队友阵亡我没补到，一定是 Bait 卖队友吗？怎么查 Trade？",
+      "must": [
+        "bait",
+        "trade",
+        "同一名对手",
+        "补枪机会"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#2",
+          "term-Trade",
+          "kb-gameplay-005#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Trade",
+          "kb-gameplay-005#2",
+          "kb-gameplay-006#9"
+        ]
+      }
+    },
+    {
+      "q": "Anti-eco 局说要防强起，对面到底是省钱还是 Force buy？",
+      "must": [
+        "anti-eco",
+        "force buy",
+        "赛后装备栏"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Force buy",
+          "kb-gameplay-005#2",
+          "kb-newbie-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Force buy",
+          "kb-gameplay-005#2",
+          "kb-newbie-002#8"
+        ]
+      }
+    },
+    {
+      "q": "FACEIT 打完想看上场录像，去比赛房间点哪里，压缩包怎么播？",
+      "must": [
+        "watch demo",
+        "解压",
+        "playdemo"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#3",
+          "res-faceit-com-faceit",
+          "kb-newbie-001#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "kb-esports-002#6",
+          "res-faceit-com",
+          "kb-esports-002#1"
+        ]
+      }
+    },
+    {
+      "q": "我想用 Leetify 看 Opening Duels，再用 awpy 查这场的首杀发生在哪个回合，怎么对照？",
+      "must": [
+        "opening duels",
+        "awpy",
+        "kills",
+        "tick"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Opening duel",
+          "kb-gameplay-005#4",
+          "kb-gameplay-005#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "term-Opening duel",
+          "kb-gameplay-005#5",
+          "kb-gameplay-005#7"
+        ]
+      }
+    },
+    {
+      "q": "道具伤害低就是浪费吗？怎么从 Utility 复盘出进点闪是否晚了？",
+      "must": [
+        "utility",
+        "闪光",
+        "进点",
+        "视线"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#4",
+          "kb-gameplay-005#7",
+          "vrs-europe-2"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "kb-trade-001#8",
+          "kb-gameplay-005#7",
+          "kb-trade-001#5"
+        ]
+      }
+    },
+    {
+      "q": "看完比赛总是只记一句配合差，怎么给下一场进点闪写一个能验证的目标？",
+      "must": [
+        "回合号",
+        "口令",
+        "进点",
+        "计数"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#6",
+          "kb-gameplay-005#0",
+          "kb-gameplay-005#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "kb-esports-002#5",
+          "kb-gameplay-005#7",
+          "lineup-cache-flash-a-main-to-a-main"
+        ]
+      }
+    },
+    {
+      "q": "Sub-tick 怎么区分一个 tick 里先移动还是先开枪？",
+      "must": [
+        "sub-tick",
+        "服务器",
+        "两个 tick 之间",
+        "先后"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "term-Sub-tick",
+          "term-Tick",
+          "kb-gameplay-006#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Sub-tick",
+          "kb-gameplay-006#1",
+          "term-Tick"
+        ]
+      }
+    },
+    {
+      "q": "为什么我刚松开 A 就开枪还是飘，手动急停该怎么练？",
+      "must": [
+        "急停",
+        "反方向键",
+        "横向速度",
+        "移动散布"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#2",
+          "kb-gameplay-003#2",
+          "kb-gameplay-005#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#2",
+          "kb-newbie-003#6",
+          "kb-gameplay-004#1"
+        ]
+      }
+    },
+    {
+      "q": "知道一把枪的穿甲率，能算出打穿地图箱子剩多少伤害吗？",
+      "must": [
+        "穿甲率",
+        "材质",
+        "路径厚度",
+        "穿透能力"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "gameplay/06-core-mechanics-and-anticheat.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#3",
+          "kb-trade-004#10",
+          "term-穿甲率"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "evidence_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-穿甲率",
+          "kb-gameplay-006#3",
+          "wpn-p250"
+        ]
+      }
+    },
+    {
+      "q": "Nuke 楼上楼下怎么听脚步，地面和楼层会影响声音吗？",
+      "must": [
+        "脚步",
+        "地面材质",
+        "距离",
+        "垂直声音遮挡"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#4",
+          "kb-gameplay-002#10",
+          "kb-newbie-001#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#4",
+          "kb-gameplay-002#10",
+          "kb-gameplay-003#3"
+        ]
+      }
+    },
+    {
+      "q": "我的官匹突然被 VAC Live 取消了，现场的人都收到永久封禁了吗？",
+      "must": [
+        "vac live",
+        "取消对局",
+        "竞技冷却",
+        "永久 vac 封禁"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "gameplay/06-core-mechanics-and-anticheat.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#5",
+          "term-Active Duty",
+          "term-红锁"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#5",
+          "kb-gameplay-004#8",
+          "fact-csstats-scale"
+        ]
+      }
+    },
+    {
+      "q": "组队时能不能查到队友的 Trust Factor 具体多少分？匹配看谁的？",
+      "must": [
+        "trust factor",
+        "无法查询",
+        "最低信任系数"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#6",
+          "kb-newbie-002#1",
+          "patch-1844751498222773"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#6",
+          "kb-gameplay-006#9",
+          "kb-gameplay-005#7"
+        ]
+      }
+    },
+    {
+      "q": "完美 PAC 提示 CPU 虚拟化，Intel 和 AMD 各看哪些开关？5E 和 B5 又叫什么？",
+      "must": [
+        "vt-x",
+        "vt-d",
+        "svm",
+        "iommu",
+        "风控系统",
+        "bbi"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#7",
+          "res-pvp-wanmei-com",
+          "kb-newbie-001#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#7",
+          "res-b5csgo-plus",
+          "res-pvp-wanmei-com"
+        ]
+      }
+    },
+    {
+      "q": "国服未满 18 岁，实名认证以后周五能玩到几点？",
+      "must": [
+        "实名",
+        "周五",
+        "法定节假日",
+        "20 时至 21 时"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#8",
+          "res-csgo-com-cn",
+          "term-Major"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#8",
+          "fact-wanmei-free",
+          "kb-gameplay-006#9"
+        ]
+      }
+    },
+    {
+      "q": "R8GAME 卖饰品和提现一直都免手续费吗？在哪看我这单是否参加？",
+      "must": [
+        "r8game",
+        "活动期间",
+        "提现",
+        "活动补贴",
+        "常规费率待核"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "resources/market.md",
+        "trading/03-platforms-and-scam-prevention.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-r8game-com",
+          "kb-trade-003#1",
+          "term-搬砖"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-r8game-com",
+          "fact-steam-market-fee",
+          "fact-fees-2026-11"
         ]
       }
     }
   ],
+  "task_rule": "single: all terms in one chunk; multi: every term in at least one of the first k chunks; boundary: all terms in one chunk from a listed evidence page.",
   "model": "Xenova/bge-small-zh-v1.5",
-  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
-  "fusion": {
-    "method": "rrf",
-    "rank_constant": 10
-  },
-  "hybrid_vs_bge": {
-    "recovered": [
-      "FACEIT 适合谁？"
-    ],
-    "new_misses": []
-  }
+  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781"
 }

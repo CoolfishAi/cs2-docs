@@ -14,9 +14,9 @@ PGL Major Singapore 2026 赛程为 2026-11-24 至 2026-12-13，地点新加坡 K
 
 ## Steam/交易规则 { #fact-steam-trade-protection }
 
-CS2 交易保护（黄盾）：通过交易获得的 CS2 物品 7 天内可在游戏内使用，但不能再交易、上架市场、改装（贴/撕印花）或放入储存箱；7 天内可从交易历史页一键撤回所有受保护交易，发起撤回的账号会受到 30 天交易与市场冷却。
+CS2 交易保护（黄盾）：通过交易获得的 CS2 物品 7 天内可在游戏内使用，但不能再交易、上架市场、改装（贴/撕印花）或放入储存箱。一键撤回会撤销过去 7 天内的全部受保护交易。只有发起撤回的账号进入 30 天交易与市场冷却。
 
-核验于 2026-11-30 · 资料来源：store.steampowered.com 官方公告、多个交易平台说明
+核验于 2026-11-30 · 资料来源：https://help.steampowered.com/en/faqs/view/365F-4BEE-2AE2-7BDD
 
 ## Steam/交易规则 { #fact-steam-market-fee }
 
@@ -32,15 +32,15 @@ Steam 社区市场对 CS2 饰品合计约 15% 手续费（5% Steam 费 + 10% 游
 
 ## 饰品交易平台费率 { #fact-fees-2026-11 }
 
-BUFF 出售费 1.5%；Skinport 卖家 8%（≥€1000 为 6%，私下交易 2%，买家 0%）；CSFloat 卖家 2%、提现 0.5–2.5%；HaloSkins 卖家 3%（促销 1%）、买家 0%。
+BUFF 出售费 1.5%；Skinport 卖家 8%（≥€1000 为 6%，私下交易 2%，买家 0%）；CSFloat 卖家 2%、提现 0.5–2.5%。HaloSkins 服务条款约定费率按交易情形在官网首页或 App 公示，五月促销费率仅适用于当期活动。
 
-核验于 2026-11-30 · 资料来源：skinport.com help、csfloat.com FAQ、第三方评测
+核验于 2026-11-30 · 资料来源：skinport.com help、https://csfloat.com/sell、https://csfloat.com/faq、https://www.haloskins.com/es/protocol/Terms_Of_Use、https://www.haloskins.com/zh-CN、第三方评测
 
 ## 数据工具 { #fact-csstats-scale }
 
-csstats.gg 追踪约 4.12 亿局对局、约 4500 万玩家、约 570 万 VAC 封禁（站点实时统计）。
+csstats.gg 首页自报累计处理约 4.121 亿局、记录约 4510 万玩家、跟踪约 570 万次 VAC 封禁（2026-11-30 快照）。
 
-核验于 2026-11-30 · 资料来源：csstats.gg
+核验于 2026-11-30 · 资料来源：https://csstats.gg/
 
 ## Steam/账号安全 { #fact-steam-guard-limits }
 

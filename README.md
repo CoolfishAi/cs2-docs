@@ -25,11 +25,15 @@ py -3.12 -m venv .venv
 | `data/overrides.yaml` | 经复核的修正，含资料出处、核查日期、结论及未决原因 |
 | `data/conflicts.md`、`data/link_report.csv` | 历史措辞差异、链接的 HTTP 检测结果 |
 | `data/facts.yaml`、`data/updates.yaml` | 分别记录核验日期、来源和版本里程碑 |
+| [Valve 补丁快照](data/patch_notes.json) | 最近 20 条已收录官方更新的英文节选、UTC 发布日期、Steam 新闻 GID 和原文链接 |
 | `data/weapons.yaml`、`data/maps.yaml` | 游戏装备数值、竞技地图及中英报点 |
+| [道具点位](data/lineups.yaml) | 七张地图的站位、瞄点、投法、效果和出处，对应 Wiki 点位参考页与 `lineup` 语料 |
+| [武器箱与收藏品索引](data/collections_index.json) | 精选 4 个武器箱和 7 个收藏品，含隐秘级涂装的归属与磨损区间，以及所选箱子的稀有特殊物品。使用 `python scripts/sync_skins_meta.py` 可从固定上游提交重建快照 |
+| [控制台指令](data/commands.yaml) | 指令示例、用途、适用范围和版本来源，对应 Wiki 指令参考页与 `command` 语料 |
 | `data/vrs.json` | Valve 全球、欧洲、美洲和亚洲各榜前 30 名的积分及阵容，含榜单日期和固定提交来源 |
-| `content/` | 11 篇场景文章及 53 条术语 |
+| `content/` | 17 篇场景文章及 63 条术语，含[战术与 Demo 复盘](content/gameplay/05-tactics-and-demo-review.md)、[游戏机制与反作弊](content/gameplay/06-core-mechanics-and-anticheat.md)、[饰品模板与收藏品](content/trading/04-patterns-and-collections.md)和[Major 历史与战队](content/esports/03-major-history-and-teams.md) |
 
-2026-11-30 对原有 13 条待核资源逐项复查，12 条已处置，悠悠有品当前 CS2 出售费率仍待官方明确。BitSkins 和 WTFSkins 保留为历史记录，CSGO Trader 的两条记录合并并保留双方来源。资源页“复核记录”可查看逐项依据。状态 `verified` 对应记录中的核验范围，`needs_review` 表示仍有待查事项，`conflict` 表示来源存在未解决差异。
+2026-11-30 对原有 13 条待核资源逐项复查，11 条已处置。悠悠有品当前 CS2 出售费率与 R8GAME 活动外费率仍待官方明确。BitSkins 和 WTFSkins 保留为历史记录，CSGO Trader 的两条记录合并并保留双方来源。资源页“复核记录”可查看逐项依据。状态 `verified` 对应记录中的核验范围，`needs_review` 表示仍有待查事项，`conflict` 表示来源存在未解决差异。
 
 改动原始资源修正后可重新生成目录。以下命令使用上述虚拟环境中的 Python。
 
@@ -46,7 +50,21 @@ python scripts/build.py
 
 [同步工作流](.github/workflows/update-vrs.yml)支持手动触发，也会在默认分支每日北京时间 12:23 检查。榜单有变更时提交快照、生成的 Wiki 和语料，并在 `main` 调用发布流程。启用托管时，默认分支使用 `main`，允许同步作业写入该分支，并将仓库 **Settings → Pages → Source** 设为 **GitHub Actions**。[CI 工作流](.github/workflows/ci.yml)在 push 和 PR 时检查数据、资源引用、风险提示、Wiki 锚点、严格构建和 TF-IDF 回归；推送到 `main` 时，验证成功后部署本次受测的 `site/`。[Pages 工作流](.github/workflows/pages.yml)也支持手动发布及 VRS 同步后的同一套验收。若需阻止合并失败的 PR，在仓库规则中将 CI 的 `verify` 设为必需状态检查。
 
-## 混合检索与 70 题评测
+## 补丁同步与资源巡检
+
+`python scripts/fetch_patch_notes.py` 从 Steam News 的 CS2 官方公告源读取带 `patchnotes` 标签的记录，按 GID 去重并保留最近 20 条。快照的 `as_of` 是最新一条补丁的 UTC 发布日期。运行构建后，可从 Wiki 的「Valve 官方补丁日志」或语义检索进入公告原文。[Steam News API](https://partner.steamgames.com/doc/webapi/ISteamNews)
+
+[补丁检查工作流](.github/workflows/check-updates.yml)每天北京时间 11:43 检查，也支持手动触发。运行摘要显示快照是否变化，`cs2-patch-notes` 附件提供完整 JSON。维护者可在本地重新抓取后核对差异，将重要变更编入中文里程碑。
+
+[月度巡检工作流](.github/workflows/link-check.yml)每月 1 日北京时间 10:23 检查资源链接，运行摘要列出状态计数，CSV 附件保留 90 天。本次检查 126 条资源，107 条访问正常、16 条受限、3 条跨域跳转。二次核查修正了教学频道旧地址，悠悠有品的 CS2 出售费率与 R8GAME 活动外费率仍待官方公示。[11 月逐项复核记录](data/link_reviews/2026-11.md)
+
+## Wiki 工具与本地 MCP
+
+打开[本地武器参考页](http://127.0.0.1:8765/reference/weapons/)即可选两把游戏武器对比价格、基础伤害、穿甲率、射速和弹匣。关闭 JavaScript 后仍可阅读完整数据表。文章标题下方展示核验日期、置信度、易变性，以及文章已有的风险提示。
+
+MCP 客户端可通过 stdio 调用混合检索、武器、地图报点、VRS 和资源查询。在虚拟环境安装 `requirements-mcp.txt` 后，将 `mcp_config.json` 的 `mcpServers.cs2-kb.command` 设为该环境的 Python 绝对路径，`args` 设为仅包含 `scripts/mcp_server.py` 绝对路径的数组。首次检索需要准备模型，更新语料后重启客户端的服务进程。[可复制的配置与五个工具示例](docs/MCP.md)
+
+## 混合检索与 143 题评测
 
 ```shell
 python scripts/search.py "队伍连输几局还能领多少钱？" -k 3
@@ -55,17 +73,17 @@ python scripts/eval_retrieval.py 3 --backend all
 
 命令行和浏览器默认使用倒数排名融合（RRF）。BGE 分支按 512 维归一化向量的余弦相似度排序；TF-IDF 分支按相邻字符匹配。两路等权，每路第 r 名贡献 `1/(10+r)`，无关键词匹配时沿用语义排序。命令行可用 `--backend bge` 或 `--backend tfidf` 单独检索。[模型说明](https://huggingface.co/BAAI/bge-small-zh-v1.5)
 
-[70 道题](data/eval/questions.yaml)沿用 Sprint 1 前的关键词判据。只要同一段包含题目全部必需关键词便可命中。2026-11-30，464 段语料覆盖了所有 70 题。
+[评测集](data/eval/questions.yaml)保留原 126 题，并为 Demo 复盘、核心机制与反作弊专题各增加 8 题，另有 1 题核查 R8GAME 手续费优惠的适用范围。2026-11-30 构建的 650 段语料中，141 题的全部关键词可在同一段找到，143 题均有满足题型要求的证据。
 
-| 检索器 | Hit@1 | Hit@3 | MRR@3 |
-| --- | ---: | ---: | ---: |
-| BGE + TF-IDF（RRF） | 56/70 | 70/70（100%） | 0.8929 |
-| 中文 BGE | 58/70 | 69/70（98.6%） | 0.9024 |
-| 字符 bigram TF-IDF | 51/70 | 66/70（94.3%） | 0.8286 |
+| 检索器 | 单段 Hit@1 | 单段 Hit@3 | 单段 MRR@3 | 前三段联合覆盖 | 边界题证据召回 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| BGE + TF-IDF（RRF） | 112/143 | 140/143 | 0.8753 | 143/143 | 7/7 |
+| 中文 BGE | 112/143 | 134/143 | 0.8566 | 137/143 | 7/7 |
+| 字符 bigram TF-IDF | 109/143 | 137/143 | 0.8531 | 139/143 | 7/7 |
 
-原有 461 段语料上，BGE 的 Hit@3 为 66/70，单独加 RRF 后为 67/70。补全竞技回合胜分、爆炸获胜奖励、FACEIT 人群和双方燃烧道具对比小节后，这四题在混合检索中分别于第 1、1、2、2 条命中。混合检索多覆盖一道前三条结果，纯 BGE 的首条命中多两题。浏览器端和 CLI 均实测混合 Hit@3 为 70/70。[逐题报告](build/retrieval_eval.json)
+单段 Hit@3 要求前三条结果中有一段含全部关键词。联合覆盖允许不同片段分别提供答案要点。边界题还要求在指定资料页的单个片段中找到完整证据。按题型评分，混合检索命中普通题 132/132、跨条目题 4/4、边界题 7/7。在原 126 题上，混合检索、BGE、TF-IDF 的单段 Hit@3 分别为 123、121、120 题。[逐题报告](build/retrieval_eval.json)
 
-本地验收先在已安装 Wiki 依赖的 Python 3.12 虚拟环境中安装 `pytest python-docx openpyxl`，然后依次执行：
+本地验收先在已安装 Wiki 依赖的 Python 3.12 虚拟环境中执行 `python -m pip install -r requirements-mcp.txt pytest python-docx openpyxl`，然后依次执行：
 
 ```shell
 python scripts/build.py
@@ -77,7 +95,7 @@ python -m pytest
 
 ## 开发清单与协作规范
 
-- [后续开发清单与提示词手册](docs/DEVELOPMENT_CHECKLIST.md)：4 个阶段共 15 项后续任务（含 P0/P1/P2 优先级、Sprint 排期与可直接复用的 AI 提示词）。
+- [开发清单与提示词手册](docs/DEVELOPMENT_CHECKLIST.md)记录了 4 个阶段共 15 项已完成任务、验收结果与可复用的提示词。
 - [项目协作规则](AGENTS.md)：单一数据源、环境命令、合规红线与验证要求。
 - 工作区 Skills（`.agents/skills/`）：
   - `cs2-kb-article`：场景文章、术语表与时效事实编写规范。

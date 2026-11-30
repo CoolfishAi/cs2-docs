@@ -1,0 +1,527 @@
+{
+  "as_of": "2026-11-27",
+  "source_commit": "1e191425a78389f25093e10c3e74f72da95701bf",
+  "sources": {
+    "skins": "https://github.com/ByMykel/CSGO-API/blob/1e191425a78389f25093e10c3e74f72da95701bf/public/api/zh-CN/skins.json",
+    "english": "https://github.com/ByMykel/CSGO-API/blob/1e191425a78389f25093e10c3e74f72da95701bf/public/api/en/skins.json",
+    "crates": "https://github.com/ByMykel/CSGO-API/blob/1e191425a78389f25093e10c3e74f72da95701bf/public/api/zh-CN/crates.json",
+    "collections": "https://github.com/ByMykel/CSGO-API/blob/1e191425a78389f25093e10c3e74f72da95701bf/public/api/zh-CN/collections.json"
+  },
+  "license_url": "https://github.com/ByMykel/CSGO-API/blob/1e191425a78389f25093e10c3e74f72da95701bf/LICENSE",
+  "license_notice": "MIT License\n\nCopyright (c) 2023 ByMykel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+  "records": [
+    {
+      "id": "crate-4018",
+      "name": "“突围大行动”武器箱",
+      "kind": "case",
+      "covert": [
+        {
+          "name": "P90 | 二西莫夫",
+          "min_float": 0,
+          "max_float": 0.92,
+          "name_en": "P90 | Asiimov"
+        },
+        {
+          "name": "M4A1消音版 | 次时代",
+          "min_float": 0,
+          "max_float": 0.5,
+          "name_en": "M4A1-S | Cyrex"
+        }
+      ],
+      "name_en": "Operation Breakout Weapon Case",
+      "release_year": 2014,
+      "release_source": "https://blog.counter-strike.net/2014/07/9804/",
+      "rare_special": [
+        {
+          "name": "蝴蝶刀（★）",
+          "min_float": null,
+          "max_float": null
+        },
+        {
+          "name": "蝴蝶刀（★） | 渐变之色",
+          "min_float": 0,
+          "max_float": 0.08
+        },
+        {
+          "name": "蝴蝶刀（★） | 深红之网",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "蝴蝶刀（★） | 屠夫",
+          "min_float": 0.01,
+          "max_float": 0.26
+        },
+        {
+          "name": "蝴蝶刀（★） | 表面淬火",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "蝴蝶刀（★） | 都市伪装",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "蝴蝶刀（★） | 蓝钢",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "蝴蝶刀（★） | 噩梦之夜",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "蝴蝶刀（★） | 人工染色",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "蝴蝶刀（★） | 森林 DDPAT",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "蝴蝶刀（★） | 北方森林",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "蝴蝶刀（★） | 枯焦之色",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "蝴蝶刀（★） | 狩猎网格",
+          "min_float": 0.06,
+          "max_float": 0.8
+        }
+      ],
+      "collection_name": "突围收藏品"
+    },
+    {
+      "id": "crate-4880",
+      "name": "变革武器箱",
+      "kind": "case",
+      "covert": [
+        {
+          "name": "M4A4 | 反冲精英",
+          "min_float": 0,
+          "max_float": 0.8,
+          "name_en": "M4A4 | Temukau"
+        },
+        {
+          "name": "AK-47 | 一发入魂",
+          "min_float": 0,
+          "max_float": 1,
+          "name_en": "AK-47 | Head Shot"
+        }
+      ],
+      "name_en": "Revolution Case",
+      "release_year": 2023,
+      "release_source": "https://blog.counter-strike.net/2023/02/41047/",
+      "rare_special": [
+        {
+          "name": "驾驶手套（★） | 蓝紫格子",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "驾驶手套（★） | 王蛇",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "驾驶手套（★） | 墨绿色调",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "驾驶手套（★） | 超越",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "裹手（★） | 钴蓝骷髅",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "裹手（★） | 套印",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "裹手（★） | 森林色调",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "裹手（★） | 防水布胶带",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "九头蛇手套（★） | 表面淬火",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "九头蛇手套（★） | 翡翠色调",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "九头蛇手套（★） | 响尾蛇",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "九头蛇手套（★） | 红树林",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "摩托手套（★） | 嘭！",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "摩托手套（★） | 多边形",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "摩托手套（★） | 玳瑁",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "摩托手套（★） | 交运",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "专业手套（★） | 深红之网",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "专业手套（★） | 大腕",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "专业手套（★） | 渐变之色",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "专业手套（★） | 狩鹿",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "运动手套（★） | 迈阿密风云",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "运动手套（★） | 双栖",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "运动手套（★） | 欧米伽",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "运动手套（★） | 青铜形态",
+          "min_float": 0.06,
+          "max_float": 0.8
+        }
+      ],
+      "collection_name": "变革收藏品"
+    },
+    {
+      "id": "crate-4904",
+      "name": "千瓦武器箱",
+      "kind": "case",
+      "covert": [
+        {
+          "name": "AWP | 镀铬大炮",
+          "min_float": 0,
+          "max_float": 1,
+          "name_en": "AWP | Chrome Cannon"
+        },
+        {
+          "name": "AK-47 | 传承",
+          "min_float": 0,
+          "max_float": 0.797346,
+          "name_en": "AK-47 | Inheritance"
+        }
+      ],
+      "name_en": "Kilowatt Case",
+      "release_year": 2024,
+      "release_source": "https://steamcommunity.com/games/CSGO/announcements/detail/4064004264605234736",
+      "rare_special": [
+        {
+          "name": "廓尔喀刀（★）",
+          "min_float": null,
+          "max_float": null
+        },
+        {
+          "name": "廓尔喀刀（★） | 渐变之色",
+          "min_float": 0,
+          "max_float": 0.08
+        },
+        {
+          "name": "廓尔喀刀（★） | 屠夫",
+          "min_float": 0.01,
+          "max_float": 0.26
+        },
+        {
+          "name": "廓尔喀刀（★） | 蓝钢",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "廓尔喀刀（★） | 人工染色",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "廓尔喀刀（★） | 表面淬火",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "廓尔喀刀（★） | 森林 DDPAT",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 北方森林",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 深红之网",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 枯焦之色",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 狩猎网格",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 夜色",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 都市伪装",
+          "min_float": 0.06,
+          "max_float": 0.8
+        }
+      ],
+      "collection_name": "千瓦收藏品"
+    },
+    {
+      "id": "crate-7003",
+      "name": "画廊武器箱",
+      "kind": "case",
+      "covert": [
+        {
+          "name": "格洛克18型 | 大金牙",
+          "min_float": 0,
+          "max_float": 0.730496,
+          "name_en": "Glock-18 | Gold Toof"
+        },
+        {
+          "name": "M4A1消音版 | 蒸汽波",
+          "min_float": 0,
+          "max_float": 0.597321,
+          "name_en": "M4A1-S | Vaporwave"
+        }
+      ],
+      "name_en": "Gallery Case",
+      "release_year": 2024,
+      "release_source": "https://steamcommunity.com/games/CSGO/announcements/detail/4674264042199559951",
+      "rare_special": [
+        {
+          "name": "廓尔喀刀（★）",
+          "min_float": null,
+          "max_float": null
+        },
+        {
+          "name": "廓尔喀刀（★） | 渐变之色",
+          "min_float": 0,
+          "max_float": 0.08
+        },
+        {
+          "name": "廓尔喀刀（★） | 屠夫",
+          "min_float": 0.01,
+          "max_float": 0.26
+        },
+        {
+          "name": "廓尔喀刀（★） | 蓝钢",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "廓尔喀刀（★） | 人工染色",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "廓尔喀刀（★） | 表面淬火",
+          "min_float": 0,
+          "max_float": 1
+        },
+        {
+          "name": "廓尔喀刀（★） | 森林 DDPAT",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 北方森林",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 深红之网",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 枯焦之色",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 狩猎网格",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 夜色",
+          "min_float": 0.06,
+          "max_float": 0.8
+        },
+        {
+          "name": "廓尔喀刀（★） | 都市伪装",
+          "min_float": 0.06,
+          "max_float": 0.8
+        }
+      ],
+      "collection_name": "画廊收藏品"
+    },
+    {
+      "id": "collection-set-cobblestone",
+      "name": "古堡激战收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AWP | 巨龙传说",
+          "min_float": 0,
+          "max_float": 0.7,
+          "name_en": "AWP | Dragon Lore"
+        }
+      ],
+      "release_year": 2014
+    },
+    {
+      "id": "collection-set-norse",
+      "name": "挪威人收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AWP | 永恒之枪",
+          "min_float": 0,
+          "max_float": 0.6,
+          "name_en": "AWP | Gungnir"
+        }
+      ],
+      "release_year": 2019
+    },
+    {
+      "id": "collection-set-stmarc",
+      "name": "圣马克镇收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AK-47 | 野荷",
+          "min_float": 0,
+          "max_float": 1,
+          "name_en": "AK-47 | Wild Lotus"
+        }
+      ],
+      "release_year": 2019
+    },
+    {
+      "id": "collection-set-op10-ct",
+      "name": "控制收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AWP | 渐变之色",
+          "min_float": 0,
+          "max_float": 0.08,
+          "name_en": "AWP | Fade"
+        }
+      ],
+      "release_year": 2020
+    },
+    {
+      "id": "collection-set-op10-t",
+      "name": "浩劫收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AK-47 | X 射线",
+          "min_float": 0,
+          "max_float": 1,
+          "name_en": "AK-47 | X-Ray"
+        }
+      ],
+      "release_year": 2020
+    },
+    {
+      "id": "collection-set-dust-2-2021",
+      "name": "2021 炙热沙城 II 收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AK-47 | 黄金藤蔓",
+          "min_float": 0,
+          "max_float": 0.7,
+          "name_en": "AK-47 | Gold Arabesque"
+        }
+      ],
+      "release_year": 2021
+    },
+    {
+      "id": "collection-set-mirage-2021",
+      "name": "2021 荒漠迷城收藏品",
+      "kind": "collection",
+      "covert": [
+        {
+          "name": "AWP | 九头金蛇",
+          "min_float": 0,
+          "max_float": 0.6,
+          "name_en": "AWP | Desert Hydra"
+        }
+      ],
+      "release_year": 2021
+    }
+  ]
+}

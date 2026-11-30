@@ -6,6 +6,7 @@ import os, re, sys, json, glob, shutil, yaml
 from pathlib import Path
 from html import escape
 from itertools import count
+from collections import defaultdict
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "build")
@@ -30,7 +31,9 @@ def anchor_id(cid):
 
 
 REF_PAGES = {"fact": "reference/facts.md", "glossary": "glossary.md",
-             "map": "reference/maps.md", "weapon": "reference/weapons.md", "update": "reference/updates.md"}
+             "map": "reference/maps.md", "weapon": "reference/weapons.md", "update": "reference/updates.md",
+             "lineup": "reference/lineups.md", "command": "reference/commands.md",
+             "patch": "reference/patch-notes.md", "collection": "reference/collections.md"}
 
 
 def add(cid, ctype, title, text, meta):
@@ -39,6 +42,20 @@ def add(cid, ctype, title, text, meta):
     corpus.append({"id": cid, "type": ctype, "title": title, "text": text.strip(), "meta": meta})
 
 # ---- articles ----
+def article_metadata(fm):
+    levels = {"official": "官方", "high": "高", "medium": "中", "low": "低"}
+    date = escape(str(fm["as_of"]))
+    details = [("核验日期", f'<time datetime="{date}">{date}</time>'),
+               ("置信度", escape(levels[fm["confidence"]])),
+               ("易变性", escape(levels[fm["volatility"]]))]
+    badges = "".join(f"<div><dt>{label}</dt><dd>{value}</dd></div>" for label, value in details)
+    html = f'<dl class="article-metadata" aria-label="文章核验信息">{badges}</dl>'
+    if fm.get("disclaimer"):
+        html += (f'\n<aside class="article-disclaimer" aria-label="风险提示">'
+                 f'<strong>风险提示</strong> {escape(fm["disclaimer"])}</aside>')
+    return html
+
+
 for p in sorted(glob.glob(os.path.join(ROOT, "content", "*", "*.md"))):
     raw = open(p, encoding="utf-8-sig").read().replace("\r\n", "\n")
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
@@ -54,14 +71,13 @@ for p in sorted(glob.glob(os.path.join(ROOT, "content", "*", "*.md"))):
             (f"- {RES[r]['name']} — {RES[r].get('risk', '')}" if RES[r]["taxonomy"] == "risky" else
              f"- [{RES[r]['name']}](https://{re.sub('^https?://','',RES[r]['url']).split('（')[0]}) — {RES[r].get('tagline','')}")
             for r in fm["related_resources"] if r in RES)
-    meta_line = f"\n\n---\n*核验日期：{fm['as_of']} · 置信度：{fm['confidence']} · 易变性：{fm['volatility']}*"
-    if fm.get("disclaimer"):
-        meta_line += f"\n\n> {fm['disclaimer']}"
     dest = os.path.join(OUT, "wiki", rel)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     section_numbers = count(1)
     linked_body = re.sub(r"^## .+$", lambda m: f"{m[0]} {{ #section-{next(section_numbers)} }}", body, flags=re.M)
-    open(dest, "w", encoding="utf-8").write(linked_body.strip() + rel_md + meta_line + "\n")
+    linked_body = re.sub(r"^# .+$", lambda m: m[0] + "\n\n" + article_metadata(fm),
+                         linked_body, count=1, flags=re.M)
+    open(dest, "w", encoding="utf-8").write(linked_body.strip() + rel_md + "\n")
     # chunks by H2, with title prefix so each chunk is self-contained
     parts = re.split(r"\n(?=## )", body)
     h1 = re.search(r"^# (.+)$", body, re.M).group(1)
@@ -154,12 +170,16 @@ if os.path.exists(wpn_path):
     w_as_of = wpn_data.get("as_of", "")
     CAT_CN = {"rifle": "步枪", "sniper": "狙击枪", "pistol": "手枪", "smg": "冲锋枪", "shotgun": "霰弹枪", "mg": "机枪"}
     w_lines = [f"# CS2 武器、投掷物与装备数据表\n", f"> {wpn_data.get('note', '')}（核验日期：{w_as_of}）\n",
-               "## 武器\n", "| 武器 | 中文名 | 类别 | 阵营 | 价格 | 击杀奖励 | 基础伤害 | 穿甲率 | 射速(RPM) | 弹匣 | 特点 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+               "## 武器\n", '<div id="weapon-comparison"></div>\n',
+               "| 武器 | 中文名 | 类别 | 阵营 | <span data-compare-stat>价格</span> | 击杀奖励 | "
+               "<span data-compare-stat>基础伤害</span> | <span data-compare-stat>穿甲率</span> | "
+               "<span data-compare-stat>射速(RPM)</span> | <span data-compare-stat>弹匣</span> | 特点 |",
+               "|---|---|---|---|---|---|---|---|---|---|---|"]
     w_lines.insert(2, source_links(wpn_data["sources"]) + "\n")
     for w in wpn_data.get("weapons", []):
         cat_zh = CAT_CN.get(w["category"], w["category"])
         rpm_txt = f"{w['rpm']} RPM" if w.get("rpm") else "—"
-        w_lines.append(f"| <span id='{anchor_id(w['id'])}'>{esc(w['name'])}</span> | {esc(w['zh_name'])} | {cat_zh} | {esc(w['side'])} | ${w['price']:,} | ${w['kill_reward']} | {esc(w['damage'])} | {esc(w['armor_pen'])} | {rpm_txt} | {w['mag']} 发 | {esc(w['notes'])} |")
+        w_lines.append(f"| <span id='{anchor_id(w['id'])}' data-compare-weapon>{esc(escape(w['name']))}</span> | {esc(w['zh_name'])} | {cat_zh} | {esc(w['side'])} | ${w['price']:,} | ${w['kill_reward']} | {esc(w['damage'])} | {esc(w['armor_pen'])} | {rpm_txt} | {w['mag']} 发 | {esc(w['notes'])} |")
         rpm_part = f"射速 {w['rpm']} RPM，" if w.get("rpm") else ""
         text = (f"【武器数据 / {w['name']}（{w['zh_name']}）】{w['name']}（{w['zh_name']}，{w['side']} 方{cat_zh}）："
                 f"价格 ${w['price']:,}，击杀奖励 ${w['kill_reward']}，基础身体伤害 {w['damage']}，穿甲率 {w['armor_pen']}，"
@@ -215,14 +235,34 @@ if os.path.exists(upd_path):
     u_as_of = upd_data.get("as_of", "")
     u_lines = [f"# CS2 版本更新与生态里程碑（2023–2026）\n",
                f"> {upd_data.get('note', '')}（核验日期：{u_as_of}）\n",
-               "| 日期 | 标题 | 类别 | 内容摘要 | 影响 | 置信度 |", "|---|---|---|---|---|---|"]
+               "| 日期 | 标题 | 类别 | 内容摘要 | 影响 | 置信度 | 来源 |", "|---|---|---|---|---|---|---|"]
     for ms in upd_data.get("milestones", []):
-        u_lines.append(f"| <span id='{anchor_id(ms['id'])}'>{esc(ms['date'])}</span> | {esc(ms['title'])} | {esc(ms['category'])} | {esc(ms['summary'])} | {esc(ms['impact'])} | {esc(ms['confidence'])} |")
+        sources = " · ".join(f"[资料 {i}]({url})" if url.startswith("https://") else esc(escape(url))
+                             for i, url in enumerate(ms["sources"], 1))
+        u_lines.append(f"| <span id='{anchor_id(ms['id'])}'>{esc(ms['date'])}</span> | {esc(ms['title'])} | {esc(ms['category'])} | {esc(ms['summary'])} | {esc(ms['impact'])} | {esc(ms['confidence'])} | {sources} |")
         text = (f"【版本更新史 / {ms['date']} {ms['title']}】分类：{ms['category']}。"
                 f"内容：{ms['summary']} 影响：{ms['impact']}（置信度：{ms['confidence']}，整理于 {u_as_of}）")
         add(ms["id"], "update", f"{ms['date']} {ms['title']}", text,
-            {"date": str(ms["date"]), "category": ms["category"], "confidence": ms["confidence"], "as_of": str(u_as_of)})
+            {"date": str(ms["date"]), "category": ms["category"], "confidence": ms["confidence"],
+             "as_of": str(u_as_of), "sources": ms["sources"]})
     open(os.path.join(refdir, "updates.md"), "w", encoding="utf-8").write("\n".join(u_lines) + "\n")
+
+patches = json.loads(Path(ROOT, "data/patch_notes.json").read_text(encoding="utf-8"))
+p_lines = ["# Valve 官方补丁日志\n",
+           f"最近一期发布于 {patches['as_of']}（UTC）。以下为 Steam 官方补丁的英文原文节选。"
+           "完整改动见每条公告，已整理的中文说明见[版本里程碑](updates.md)。\n"]
+for note in patches["notes"]:
+    cid = f"patch-{note['gid']}"
+    title = f"{note['date']} · {note['title']}"
+    # Raw HTML text nodes keep external excerpts literal, including Markdown punctuation.
+    p_lines.extend([f"## {note['date']} {{ #{cid} }}\n",
+                    f"<p><strong>{escape(note['title'])}</strong></p>\n",
+                    f"<p lang=\"en\">{escape(note['content_excerpt'])}</p>\n",
+                    f'<p><a href="{escape(note["url"], quote=True)}">Steam 公告全文</a></p>\n'])
+    add(cid, "patch", title, f"【CS2 官方补丁 / {note['date']}】{note['title']}。"
+        f"Valve 英文原文节选：{note['content_excerpt']}",
+        {"as_of": note["date"], "gid": note["gid"], "sources": [note["url"]]})
+(wiki / REF_PAGES["patch"]).write_text("\n".join(p_lines), encoding="utf-8")
 
 # 4. official VRS snapshot
 snapshot = json.loads(Path(ROOT, "data/vrs.json").read_text(encoding="utf-8"))
@@ -246,6 +286,116 @@ for key, label in regions.items():
             {"as_of": vrs_date, "region": key, "source_url": url, "path": f"reference/vrs.md#{key}-{rank}"})
     v_lines.append("")
 (wiki / "reference/vrs.md").write_text("\n".join(v_lines), encoding="utf-8")
+
+# Practice references use one heading and one independently retrievable chunk per record.
+def grouped(rows, field):
+    groups = defaultdict(list)
+    for row in rows:
+        groups[row[field]].append(row)
+    return groups.items()
+
+
+lineups = yaml.safe_load(Path(ROOT, "data/lineups.yaml").read_text(encoding="utf-8"))
+map_names = {mp["name"]: mp["zh_name"] for mp in map_data["maps"]}
+as_of = str(lineups["as_of"])
+lines = ["# CS2 地图道具投掷点位\n", f"资料核对日期：{as_of}。{lineups['note']}\n",
+         f"{lineups['jumpthrow']} [跳投与练习方法](../gameplay/03-utility-lineups.md)\n"]
+for map_name, records in grouped(lineups["lineups"], "map"):
+    label = f"{map_name}（{map_names[map_name]}）"
+    lines.append(f"## {label}\n")
+    for row in records:
+        title = f"{label} · {row['name']}"
+        lines.extend([f"### {escape(row['name'])} {{ #{anchor_id(row['id'])} }}\n",
+                      f"{row['side']} 方 · {row['utility']}\n",
+                      f"1. **站位**　{escape(row['start'])}",
+                      f"2. **瞄点**　{escape(row['aim'])}",
+                      f"3. **投法**　{escape(row['throw'])}\n",
+                      f"**落点效果**　{escape(row['effect'])}\n",
+                      f"**易错处**　{escape(row['mistake'])}\n", source_links(row["sources"]) + "\n"])
+        text = (f"【游戏道具点位 / {title}】{row['side']} 方使用{row['utility']}。"
+                f"站位：{row['start']} 瞄点：{row['aim']} 投法：{row['throw']} "
+                f"落点效果：{row['effect']} 易错处：{row['mistake']}（资料核对于 {as_of}）")
+        add(row["id"], "lineup", title, text, {"map": map_name, "side": row["side"],
+            "utility": row["utility"], "sources": row["sources"], "as_of": as_of})
+(wiki / REF_PAGES["lineup"]).write_text("\n".join(lines), encoding="utf-8")
+
+commands = yaml.safe_load(Path(ROOT, "data/commands.yaml").read_text(encoding="utf-8"))
+as_of = str(commands["as_of"])
+lines = ["# CS2 控制台指令速查\n", f"资料核对日期：{as_of}。{commands['note']}\n",
+         "[打开控制台、配置文件与启动项说明](../gameplay/04-config-and-console.md)\n"]
+for category, records in grouped(commands["commands"], "category"):
+    lines.append(f"## {category}\n")
+    for row in records:
+        title = f"{row['name']} · {row['purpose']}"
+        lines.extend([f"### `{row['name']}` {{ #{anchor_id(row['id'])} }}\n",
+                      f"{escape(row['purpose'])}\n", f"示例：`{row['example']}`\n",
+                      f"适用范围：{escape(row['scope'])}\n"])
+        note = row.get("notes", "")
+        if note:
+            lines.append(f"{escape(note)}\n")
+        lines.append(source_links(row["sources"]) + "\n")
+        text = (f"【CS2 控制台 / {category} / {row['name']}】{row['purpose']} "
+                f"输入示例：{row['example']}。适用范围：{row['scope']} {note}（资料核对于 {as_of}）")
+        add(row["id"], "command", title, text, {"category": category, "name": row["name"],
+            "sources": row["sources"], "as_of": as_of})
+(wiki / REF_PAGES["command"]).write_text("\n".join(lines), encoding="utf-8")
+
+# Selected case and collection records retain the wear caps for each individual finish.
+skins_index = json.loads(Path(ROOT, "data/collections_index.json").read_text(encoding="utf-8"))
+as_of, sources = skins_index["as_of"], skins_index["sources"]
+lines = ["# 武器箱与收藏品的皮肤归属及磨损范围\n",
+         f"ByMykel/CSGO-API 社区数据快照日期为 **{as_of}**。本页精选武器箱与收藏品，"
+         "列出其中的隐秘级武器，以及武器箱单独列出的稀有特殊物品（刀具或手套）。"
+         "float 上下限是各涂装的磨损设定，原版刀具按上游空值标记。\n",
+         f"[上游中文数据]({sources['skins']}) · [ByMykel 的 MIT 许可]({skins_index['license_url']})\n"]
+for record in skins_index["records"]:
+    cid, name = record["id"], record["name"]
+    is_case = record["kind"] == "case"
+    title = f"{name}（{record['name_en']}）" if is_case else name
+    intro = f"{name}于 {record['release_year']} 年上线。"
+    if is_case:
+        intro += f"箱中的隐秘级武器归入{record['collection_name']}。"
+    lines.extend([f"## {escape(title)} {{ #{anchor_id(cid)} }}\n", intro + "\n"])
+    record_sources = [sources["crates" if is_case else "collections"], sources["skins"], sources["english"]]
+    if is_case:
+        record_sources.append(record["release_source"])
+    meta = {"as_of": as_of, "kind": record["kind"], "release_year": record["release_year"], "sources": record_sources}
+    stamp = f"（ByMykel/CSGO-API，{as_of}）"
+    families = "、".join(dict.fromkeys(s["name"].split("（★）")[0] for s in record.get("rare_special", [])))
+    for field, category in (("covert", "隐秘级武器"), ("rare_special", "稀有特殊物品")):
+        if field not in record:
+            continue
+        rare = field == "rare_special"
+        chunk_id = f"{cid}-rare" if rare else cid
+        if rare:
+            lines.append(f"### 稀有特殊物品 {{ #{anchor_id(chunk_id)} }}\n")
+        lines.extend([f"| {category} | 磨损区间（float） |", "| --- | --- |"])
+        items, short_names = [], []
+        for skin in record[field]:
+            label = skin["name"]
+            if skin.get("name_en"):
+                label += f"（{skin['name_en']}）"
+            if skin.get("phase"):
+                label += f"（{skin['phase']}）"
+            wear = ("原版，未列磨损上下限" if skin["min_float"] is None else
+                    f"{skin['min_float']}–{skin['max_float']}")
+            lines.append(f"| {esc(escape(label))} | {wear} |")
+            items.append(f"{label}（{wear}）")
+            if not rare:
+                model = skin["name_en"].partition(" | ")[0]
+                short_names.append(f"{model} {skin['name'].partition(' | ')[2]}")
+        lines.extend(["", source_links(record_sources) + "\n"])
+        if rare:
+            chunk_title = f"{name} · {families}的涂装与磨损"
+            text = f"【{title} / {category}】各款{families}的磨损区间为" + "、".join(items) + "。"
+        else:
+            names = "、".join(short_names)
+            chunk_title = f"{names} · {name}"
+            text = f"【饰品归属 / {title}】{names}出自{name}。{intro}隐秘级武器的磨损区间为" + "、".join(items) + "。"
+            if families:
+                text += f"同箱的稀有特殊物品包括{families}。"
+        add(chunk_id, "collection", chunk_title, text + stamp, dict(meta))
+(wiki / REF_PAGES["collection"]).write_text("\n".join(lines), encoding="utf-8")
 
 with open(os.path.join(OUT, "corpus.jsonl"), "w", encoding="utf-8") as fh:
     for c in corpus:

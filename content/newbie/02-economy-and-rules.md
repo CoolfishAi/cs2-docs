@@ -14,6 +14,19 @@ related_resources: [res-counter-strike-net, res-steamdb-info, res-prosettings-ne
 
 > 本页数值来自多个社区整理（联网检索，2026-11-30），**以 Valve 更新日志为准**。数值被改动时请更新本页并刷新 `as_of`。
 
+
+```mermaid
+flowchart TD
+    A[回合结束] --> B[查看个人与队伍资金]
+    B --> C{下一回合目标}
+    C -->|完整装备| D[Full buy]
+    C -->|保留资金| E[Eco 或半起]
+    C -->|打断对手经济| F[Anti-eco]
+    D --> G[同步护甲、道具和保枪计划]
+    E --> G
+    F --> G
+```
+
 ## 竞技模式多少分赢
 
 CS2 的 5v5 竞技赛制是 **MR12**。每赢一个回合得 1 分，上半场打满 12 回合后换边。常规时间先拿到 **13 分**就赢，例如比分到 13 比 9 时比赛结束。

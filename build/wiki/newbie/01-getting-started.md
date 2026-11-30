@@ -1,5 +1,21 @@
 # 新手入门：CS2 是什么、怎么开始玩
 
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>低</dd></div></dl>
+
+
+```mermaid
+flowchart TD
+    A[第一次接触 CS2] --> B[完成基本设置]
+    B --> C[练习移动、瞄准和投掷]
+    C --> D{选择匹配入口}
+    D -->|官匹| E[Premier 或竞技]
+    D -->|完美| F[完美平台匹配]
+    D -->|进阶| G[FACEIT]
+    E --> H[复盘并逐步扩展地图池]
+    F --> H
+    G --> H
+```
+
 ## 一句话介绍 { #section-1 }
 《反恐精英2》（Counter-Strike 2，简称 CS2）是 Valve 开发的 5v5 第一人称战术射击游戏，2023 年 9 月作为 CS:GO 的免费升级版本上线。中国大陆由完美世界代理国服。
 
@@ -10,11 +26,13 @@
 - **每回合只有一条命**：死亡后本回合不能复活，因此「存活」和「信息」很重要。
 - **每回合买装备**：金钱来自上一回合结果，见 [经济与规则](02-economy-and-rules.md)。
 
-## 怎么开始（国内玩家） { #section-3 }
+## 国服新手怎么开始：官匹和完美从哪里排队 { #section-3 }
+
+国服玩家常说的「官匹」从 CS2 游戏内排队。想打完美平台的天梯，则从完美世界竞技平台进入匹配。
 1. **安装游戏**：通过 Steam 下载（Steam 商店页 AppID 730）。
 2. **选择对战入口**（三选一或多选）：
    - **官方匹配 / Premier**：游戏内直接排队，使用 Valve 官方服务器。
-   - **完美世界竞技平台**（`pvp.wanmei.com`）：国服官方对战平台，128 tick、PAC 反作弊；平台目前已全免费运营（原付费会员已关闭）。
+   - **完美世界竞技平台**（`pvp.wanmei.com`）：从平台客户端进入天梯匹配，使用平台的 PAC 反作弊。关于 PAC 提示与官匹 VAC 的区别，见[机制与反作弊指南](../gameplay/06-core-mechanics-and-anticheat.md)。
    - **第三方平台**：5E（`5eplay.com`）、B5（`b5csgo.plus`），都需绑定 Steam 账号。
 3. **先熟悉再排位**：建议先用创意工坊练习图热身（见下）。
 
@@ -55,8 +73,5 @@ FACEIT 适合已熟悉 CS2 基本规则、想按 Elo 水平与实力相近的对
 - [完美世界竞技平台（完美对战平台）](https://pvp.wanmei.com) — 国服官方对战平台
 - [5E 对战平台](https://www.5eplay.com) — 国内主流对战平台（品牌始于 2011，平台 2016-01-01 公测）
 - [B5 对战平台](https://www.b5csgo.plus) — 硬核向国内平台（苏州对战信息科技运营，约 2016 年上线）
-- [FACEIT](https://www.faceit.com) — 全球最大第三方 CS 竞技平台（2012 年创立，ESL FACEIT Group 旗下）
+- [FACEIT](https://www.faceit.com) — 提供 CS2 天梯匹配与联赛的第三方平台
 - [Steam 创意工坊（CS2）](https://steamcommunity.com/app/730/workshop) — CS2 创意工坊（地图/模型 UGC）
-
----
-*核验日期：2026-11-30 · 置信度：medium · 易变性：low*

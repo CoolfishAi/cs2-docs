@@ -9,7 +9,11 @@
 | <span id='res-maxjia-com'>MAX+（Max+ 电竞）</span> | www.maxjia.com（应用商店下载） | 国内电竞数据与社区 APP（原 Dotamax，清枫科技旗下；2026.11 补充收录） | 覆盖 CS2/DOTA2/LOL/王者荣耀等；战绩查询与天梯排名 | 战绩查询需绑定账号，注意授权范围 | ok |
 | <span id='res-prosettings-net'>prosettings.net</span> | prosettings.net | 职业选手设置/外设数据库 | 数据以选手直播/采访为准 | 第三方整理，可能滞后 | conflict |
 | <span id='res-reddit-com-r-globaloffensive'>Reddit r/GlobalOffensive</span> | www.reddit.com/r/GlobalOffensive | 最大英文 CS 社区 | 百万级订阅 | 社区观点与第三方整理内容仅供决策参考 | conflict |
-| <span id='res-tieba-baidu-com-csgo'>百度贴吧 CSGO 吧</span> | tieba.baidu.com（搜索 CSGO 吧） | 国内老牌玩家社区 | 老牌社区，用户基数大 | 社区观点需甄别 | ok |
+| <span id='res-tieba-baidu-com-csgo'>百度贴吧 CSGO 吧</span> | tieba.baidu.com/f?kw=csgo | 国内老牌玩家社区 | 老牌社区，用户基数大 | 社区观点需甄别 | ok |
 | <span id='res-twitch-tv'>Twitch</span> | www.twitch.tv | 全球直播平台（CS2 官方赛事转播） | Major 等官方英文转播 | 社区观点与第三方整理内容仅供决策参考 | conflict |
 | <span id='res-xiaoheihe-cn'>小黑盒</span> | www.xiaoheihe.cn | 国内一站式游戏社区 App（清枫北京科技，备案京ICP备15018522号） | 绑定 Steam/Epic/PSN/Xbox/Switch；v1.3.402（2026-11-21 更新）；累计服务数千万玩家 | 社区观点与第三方整理内容仅供决策参考 | conflict |
 | <span id='res-zhihu-com'>知乎 CS2 话题</span> | zhihu.com | 中文问答社区 CS2 相关话题 | 话题聚合页 | 社区观点与第三方整理内容仅供决策参考 | ok |
+
+## 复核记录
+
+- **百度贴吧 CSGO 吧**（2026-11-30）：原地址只指向全站首页，已改为 csgo 吧。百度移动版的同名吧可检索到导航帖。 [来源 1](https://tieba.baidu.com/mo/q/f?ie=utf-8&jump_tieba_native=1&kw=csgo)

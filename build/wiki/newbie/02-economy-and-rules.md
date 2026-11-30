@@ -1,6 +1,21 @@
 # 经济系统与回合规则
 
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>中</dd></div></dl>
+
 > 本页数值来自多个社区整理（联网检索，2026-11-30），**以 Valve 更新日志为准**。数值被改动时请更新本页并刷新 `as_of`。
+
+
+```mermaid
+flowchart TD
+    A[回合结束] --> B[查看个人与队伍资金]
+    B --> C{下一回合目标}
+    C -->|完整装备| D[Full buy]
+    C -->|保留资金| E[Eco 或半起]
+    C -->|打断对手经济| F[Anti-eco]
+    D --> G[同步护甲、道具和保枪计划]
+    E --> G
+    F --> G
+```
 
 ## 竞技模式多少分赢 { #section-1 }
 
@@ -59,6 +74,3 @@ CT 方每有人击杀 T，CT 全队另得 +50（社区口径）。
 - [Counter-Strike 官网](https://www.counter-strike.net) — Valve 官方游戏站点与更新公告
 - [SteamDB](https://steamdb.info) — 第三方 Steam 全平台数据库
 - [prosettings.net](https://prosettings.net) — 职业选手设置/外设数据库
-
----
-*核验日期：2026-11-30 · 置信度：medium · 易变性：medium*

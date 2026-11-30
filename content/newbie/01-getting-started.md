@@ -12,6 +12,20 @@ related_resources: [res-counter-strike-net, res-pvp-wanmei-com, res-5eplay-com-a
 
 # 新手入门：CS2 是什么、怎么开始玩
 
+
+```mermaid
+flowchart TD
+    A[第一次接触 CS2] --> B[完成基本设置]
+    B --> C[练习移动、瞄准和投掷]
+    C --> D{选择匹配入口}
+    D -->|官匹| E[Premier 或竞技]
+    D -->|完美| F[完美平台匹配]
+    D -->|进阶| G[FACEIT]
+    E --> H[复盘并逐步扩展地图池]
+    F --> H
+    G --> H
+```
+
 ## 一句话介绍
 《反恐精英2》（Counter-Strike 2，简称 CS2）是 Valve 开发的 5v5 第一人称战术射击游戏，2023 年 9 月作为 CS:GO 的免费升级版本上线。中国大陆由完美世界代理国服。
 
@@ -22,11 +36,13 @@ related_resources: [res-counter-strike-net, res-pvp-wanmei-com, res-5eplay-com-a
 - **每回合只有一条命**：死亡后本回合不能复活，因此「存活」和「信息」很重要。
 - **每回合买装备**：金钱来自上一回合结果，见 [经济与规则](02-economy-and-rules.md)。
 
-## 怎么开始（国内玩家）
+## 国服新手怎么开始：官匹和完美从哪里排队
+
+国服玩家常说的「官匹」从 CS2 游戏内排队。想打完美平台的天梯，则从完美世界竞技平台进入匹配。
 1. **安装游戏**：通过 Steam 下载（Steam 商店页 AppID 730）。
 2. **选择对战入口**（三选一或多选）：
    - **官方匹配 / Premier**：游戏内直接排队，使用 Valve 官方服务器。
-   - **完美世界竞技平台**（`pvp.wanmei.com`）：国服官方对战平台，128 tick、PAC 反作弊；平台目前已全免费运营（原付费会员已关闭）。
+   - **完美世界竞技平台**（`pvp.wanmei.com`）：从平台客户端进入天梯匹配，使用平台的 PAC 反作弊。关于 PAC 提示与官匹 VAC 的区别，见[机制与反作弊指南](../gameplay/06-core-mechanics-and-anticheat.md)。
    - **第三方平台**：5E（`5eplay.com`）、B5（`b5csgo.plus`），都需绑定 Steam 账号。
 3. **先熟悉再排位**：建议先用创意工坊练习图热身（见下）。
 

@@ -1,9 +1,14 @@
 as_of: "2026-11-30"
 sources:
+  - https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/game/csgo/pak01_dir/scripts/weapons.vdata
   - https://cs2.gs/weapons/
   - https://steamcommunity.com/games/CSGO/announcements/detail/4177730135016140041
   - https://docs.pureskill.gg/datascience/adx/cs2/csds/enums/
-note: "数值综合多方社区资料与 2025–2026 更新摘要（2026-11-30 核验）；2026-03-18 曾重做弹匣换弹机制（丢弃余弹）并调整备弹上限，具体备弹以游戏内实际为准。"
+note: >-
+  枪械数值取自 CS2 游戏文件 weapons.vdata 的固定版本镜像（资料 1）。价格为游戏内购买价，弹匣为单次装满的容量。
+  霰弹伤害按「单颗基础伤害 × 每发弹丸数」列示。穿甲率按 m_flArmorRatio × 50 换算为百分数，保留一位小数。
+  射速按 60 ÷ 主射击模式的 m_flCycleTime 取整，单位为发/分钟；R8 有蓄力与速射两种操作，表中以「—」标示。
+  2026-03-18 换弹机制更新后，备弹量以游戏内实际为准。
 
 weapons:
   # ---- 步枪与狙击 (rifles & snipers) ----
@@ -121,7 +126,7 @@ weapons:
     damage: 115
     armor_pen: "97.5%"
     rpm: 41
-    mag: 10
+    mag: 5
     notes: "顶级栓动重狙；腰部以上命中无视护甲一击必杀，但价格高昂且击杀奖励仅 $100。"
 
   - id: wpn-g3sg1
@@ -148,7 +153,7 @@ weapons:
     armor_pen: "82.5%"
     rpm: 240
     mag: 20
-    notes: "CT 方半自动连狙；射速与换弹较 G3SG1 略顺手，适合守点压制但造价高昂。"
+    notes: "CT 方半自动连狙；与 G3SG1 同为 20 发弹匣、240 RPM，价格 $5,000。"
 
   # ---- 手枪 (pistols) ----
   - id: wpn-glock18
@@ -158,7 +163,7 @@ weapons:
     side: T
     price: 200
     kill_reward: 300
-    damage: 28
+    damage: 30
     armor_pen: "47.0%"
     rpm: 400
     mag: 20
@@ -173,7 +178,7 @@ weapons:
     kill_reward: 300
     damage: 35
     armor_pen: "50.5%"
-    rpm: 352
+    rpm: 353
     mag: 12
     notes: "CT 方默认免费手枪（重买 $200）；消音且首枪精度极高，手枪局打无头甲可一枪爆头，备弹较少。"
 
@@ -186,7 +191,7 @@ weapons:
     kill_reward: 300
     damage: 35
     armor_pen: "50.5%"
-    rpm: 352
+    rpm: 353
     mag: 13
     notes: "CT 方默认免费手枪替选（重买 $200）；无消音但比 USP-S 多 1 发弹匣与更多备弹，适合混烟泼水。"
 
@@ -210,7 +215,7 @@ weapons:
     side: 通用
     price: 300
     kill_reward: 300
-    damage: 35
+    damage: 38
     armor_pen: "64.0%"
     rpm: 400
     mag: 13
@@ -383,7 +388,7 @@ weapons:
     kill_reward: 900
     damage: "32×8"
     armor_pen: "75.0%"
-    rpm: 85
+    rpm: 71
     mag: 7
     notes: "T 方贴脸霰弹枪；极近距离爆发极高但射程极短，击杀奖励 $900。"
 
@@ -392,7 +397,7 @@ weapons:
     zh_name: 新星（Nova）
     category: shotgun
     side: 通用
-    price: 1200
+    price: 1050
     kill_reward: 900
     damage: "26×9"
     armor_pen: "50.0%"
@@ -420,8 +425,8 @@ weapons:
     side: 通用
     price: 2000
     kill_reward: 600
-    damage: "20×7"
-    armor_pen: "50.0%"
+    damage: "20×6"
+    armor_pen: "80.0%"
     rpm: 171
     mag: 7
     notes: "全自动霰弹枪；防窄道强突极强，击杀奖励为 $600（与冲锋枪相同，低于单喷的 $900）。"

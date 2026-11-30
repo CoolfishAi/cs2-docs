@@ -19,6 +19,8 @@ from mkdocs.config import load_config
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMAS = {
+    "lineups": {"lineups": "id map name side utility start aim throw effect mistake sources"},
+    "commands": {"commands": "id name category purpose example scope sources"},
     "facts": {"facts": "id topic statement sources as_of refresh"},
     "maps": {"maps": "id name zh_name pool rotation_note summary callouts"},
     "resources": {"resources": "id name url taxonomy sources as_of review category_src risk tagline "
@@ -147,13 +149,15 @@ def test_structured_sources_have_required_records_and_fields():
             for row in doc["add"]:
                 required(row, SCHEMAS["resources"]["resources"], path)
             continue
-        if path.stem in ("maps", "weapons", "updates"):
+        if path.stem in ("maps", "weapons", "updates", "lineups", "commands"):
             required(doc, "as_of note", path)
             iso_date(doc["as_of"], path)
         if path.stem in ("maps", "weapons"):
             strings(doc.get("sources") or doc.get("review_sources"), path)
         if path.stem == "maps":
             required(doc, "active_duty_season", path)
+        if path.stem == "lineups":
+            required(doc, "jumpthrow", path)
         if path.stem == "resources":
             assert isinstance(doc["taxonomy"], dict) and doc["taxonomy"], path
         for collection, fields in SCHEMAS[path.stem].items():
@@ -176,6 +180,13 @@ def test_structured_sources_have_required_records_and_fields():
                         strings(row.get(key), f"{where}.{key}", allow_empty=True)
                 if collection == "facts":
                     iso_date(row["as_of"], where)
+                if collection == "questions":
+                    kind = row.get("kind", "single")
+                    assert kind in {"single", "multi", "boundary"}, where
+                    if kind == "boundary":
+                        strings(row.get("evidence_pages"), where)
+                    else:
+                        assert "evidence_pages" not in row, where
                 if collection == "maps":
                     assert isinstance(row["callouts"], list), where
                     for callout in row["callouts"]:
@@ -237,6 +248,7 @@ def test_risky_resources_have_neutral_copy_and_warnings(resources):
 class Page(HTMLParser):
     def __init__(self, html):
         super().__init__()
+        self.html = html
         self.ids = Counter()
         self.hrefs = []
         self.rows = {}
@@ -303,9 +315,83 @@ def test_fresh_corpus_links_resolve_to_pages_and_rendered_anchors(fresh_build):
             assert row["type"] == "article" and row["id"].endswith("#0"), (row["id"], path)
 
 
+def test_article_review_badges_and_weapon_controls_stay_out_of_corpus(fresh_build):
+    from html import escape
+
+    corpus, pages = fresh_build
+    levels = {"official": "官方", "high": "高", "medium": "中", "low": "低"}
+    for path in (ROOT / "content").glob("*/*.md"):
+        fm = yaml.safe_load(path.read_text(encoding="utf-8-sig").split("---", 2)[1])
+        html = pages[path.relative_to(ROOT / "content").as_posix()].html
+        assert re.search(r'</h1>\s*<dl class="article-metadata"', html), path
+        assert f'<time datetime="{fm["as_of"]}">{fm["as_of"]}</time>' in html, path
+        assert f'<dt>置信度</dt><dd>{levels[fm["confidence"]]}</dd>' in html, path
+        assert f'<dt>易变性</dt><dd>{levels[fm["volatility"]]}</dd>' in html, path
+        if fm.get("disclaimer"):
+            assert re.search(r'</dl>\s*<aside class="article-disclaimer"', html), path
+            assert escape(fm["disclaimer"]) in html, path
+        else:
+            assert "article-disclaimer" not in html, path
+    for row in corpus:
+        for marker in ("article-metadata", "article-disclaimer", "data-compare-", "weapon-comparison"):
+            assert marker not in row["text"], row["id"]
+
+
+def test_weapon_comparison_reads_the_complete_static_game_table(fresh_build):
+    _, pages = fresh_build
+    page = pages["reference/weapons.md"]
+    source = read_yaml(ROOT / "data/weapons.yaml")
+    assert page.ids["weapon-comparison"] == 1
+    assert page.html.count("data-compare-weapon") == len(source["weapons"])
+    for weapon in source["weapons"]:
+        cells = [cell.strip() for cell in page.rows[weapon["id"]] if cell.strip()]
+        assert cells[4:10] == [
+            f'${weapon["price"]:,}', f'${weapon["kill_reward"]}', str(weapon["damage"]),
+            weapon["armor_pen"], f'{weapon["rpm"]} RPM' if weapon["rpm"] else "—", f'{weapon["mag"]} 发',
+        ], weapon["id"]
+
+
 def site_target(url):
     parts = urlsplit(url if "://" in url or url.startswith("//") else "//" + url)
     return (parts.hostname or "").lower().removeprefix("www."), unquote(parts.path).lower().rstrip("/")
+
+
+def test_patch_notes_snapshot_reaches_wiki_and_corpus(fresh_build):
+    corpus, pages = fresh_build
+    snapshot = json.loads((ROOT / "data/patch_notes.json").read_text(encoding="utf-8"))
+    chunks = {r["id"]: r for r in corpus if r["type"] == "patch"}
+    notes = snapshot["notes"]
+    assert snapshot["appid"] == 730 and notes
+    assert snapshot["as_of"] == max(n["date"] for n in notes)
+    assert set(chunks) == {"patch-" + n["gid"] for n in notes}
+    page = pages["reference/patch-notes.md"]
+    for note in notes:
+        chunk = chunks["patch-" + note["gid"]]
+        assert chunk["meta"]["as_of"] == note["date"]
+        assert chunk["meta"]["sources"] == [note["url"]]
+        assert note["url"] in page.hrefs and note["content_excerpt"] in chunk["text"]
+
+
+@pytest.mark.parametrize(("dataset", "chunk_type"), [("lineups", "lineup"), ("commands", "command")])
+def test_practice_references_publish_every_record_with_evidence(fresh_build, dataset, chunk_type):
+    corpus, pages = fresh_build
+    source = read_yaml(ROOT / f"data/{dataset}.yaml")
+    chunks = {r["id"]: r for r in corpus if r["type"] == chunk_type}
+    assert set(chunks) == {r["id"] for r in source[dataset]}
+    page = pages[f"reference/{dataset}.md"]
+    maps = {r["name"] for r in read_yaml(ROOT / "data/maps.yaml")["maps"]}
+    for record in source[dataset]:
+        doc = chunks[record["id"]]
+        assert doc["meta"]["sources"] == record["sources"]
+        assert doc["meta"]["as_of"] == str(source["as_of"])
+        for url in record["sources"]:
+            assert urlsplit(url).scheme == "https" and urlsplit(url).hostname
+            assert url in page.hrefs
+        if chunk_type == "lineup":
+            assert record["map"] in maps and record["side"] in {"CT", "T"}
+            assert all(record[k] in doc["text"] for k in ("start", "aim", "throw", "effect", "mistake"))
+        else:
+            assert record["example"] in doc["text"] and record["scope"] in doc["text"]
 
 
 def test_published_risky_entries_keep_warnings_without_outbound_links(fresh_build, resources):

@@ -1,6 +1,19 @@
 # 饰品基础：磨损、模板、稀有度与合成
 
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
+<aside class="article-disclaimer" aria-label="风险提示"><strong>风险提示</strong> 饰品价格波动剧烈，本页不构成投资建议。</aside>
+
 > ⚠️ 饰品价格波动剧烈、依赖 Valve 规则变化，具有类资产属性但不受金融监管保护。本页仅作知识参考，不构成投资建议。
+
+
+```mermaid
+flowchart TD
+    A[看到一件饰品] --> B[确认涂装与武器]
+    B --> C[查看磨损值与档位]
+    C --> D[核对模板、贴纸和稀有属性]
+    D --> E[对比多个平台成交价]
+    E --> F[完成来源、交易和账号安全检查]
+```
 
 ## 饰品是什么 { #section-1 }
 饰品（皮肤）是 CS2 的虚拟外观物品，包括武器皮肤、刀具、手套、印花（贴纸）、音乐盒、挂件等。获取途径：游戏内掉落、开箱、市场购买、合成。**饰品只改外观，不改枪械数值。**
@@ -40,6 +53,8 @@
 三者共同决定一件个体的合理价格。
 
 ## 怎么查价格 { #section-7 }
+查询「龙狙」（AWP | Dragon Lore）今天的成交价时，先区分普通与纪念品品质、磨损和市场，再核对成交时间与币种。本知识库没有实时成交数据，无法给出今天的准确价格。最低挂牌价只表示卖家的要价。[Steam 社区市场的龙狙条目](https://steamcommunity.com/market/listings/730/AWP%20%7C%20Dragon%20Lore%20%28Well-Worn%29)
+
 - Steam 社区市场价是全生态的参考「锚」。
 - 聚合行情：CSMarketCap、Pricempire、steamDT。
 - 历史价格：SteamDB。
@@ -55,8 +70,3 @@
 - [CSMarketCap](https://csmarketcap.com) — CS2 饰品总市值与市场指数跟踪站
 - [SteamDB](https://steamdb.info) — 第三方 Steam 全平台数据库
 - [网易BUFF](https://buff.163.com) — 网易旗下的国内主流 CS2 饰品交易所
-
----
-*核验日期：2026-11-30 · 置信度：medium · 易变性：high*
-
-> 饰品价格波动剧烈，本页不构成投资建议。

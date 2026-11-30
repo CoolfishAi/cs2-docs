@@ -12,6 +12,16 @@ related_resources: [res-hltv-org, res-liquipedia-net-counterstrike, res-bo3-gg, 
 
 # 如何观赛、查赛程与数据
 
+
+```mermaid
+flowchart TD
+    A[找到比赛] --> B[核对赛程与时区]
+    B --> C[查看对阵和地图]
+    C --> D[看回合数据与选手表现]
+    D --> E[回看关键回合]
+    E --> F[用官方公告或赛事页确认结果]
+```
+
 ## 看比赛去哪
 | 渠道 | 说明 |
 |---|---|
@@ -57,7 +67,7 @@ Major 期间请以官方公布的转播渠道为准，二路与切片作补充�
 1. 先看**地图禁选（BP）**，能看出队伍的强图与弱图。
 2. 注意**经济局**（eco / force）的胜负，常是转折点。
 3. 学习道具：暂停时看解说拆解烟雷。
-4. 想复盘自己：Demo 工具见资源库（CS Demo Manager、awpy、demoparser2）。
+4. 想复盘自己：先保存一场比赛的录像，选定回合，再对照玩家视角记录一次可改进的决定。[Demo 复盘指南](../gameplay/05-tactics-and-demo-review.md)
 
 ## 常见问题
 **Q：Rating 2.1 是什么？** HLTV 的评分体系，综合击杀、伤害、存活、补枪等。

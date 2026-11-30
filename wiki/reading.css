@@ -1,0 +1,94 @@
+.md-typeset .article-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: 0 0 .8rem;
+  font-size: .72rem;
+}
+
+.article-metadata > div {
+  display: inline-flex;
+  align-items: baseline;
+  padding: .12rem .45rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .2rem;
+}
+
+.md-typeset .article-metadata dt,
+.md-typeset .article-metadata dd {
+  margin: 0;
+}
+
+.md-typeset .article-metadata dd {
+  margin-inline-start: .35rem;
+  font-weight: 600;
+}
+
+.md-typeset .article-disclaimer {
+  margin: .8rem 0 1rem;
+  padding: .5rem .75rem;
+  border-inline-start: .18rem solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .mermaid {
+  max-width: 100%;
+  margin: 1rem 0 1.4rem;
+  padding: .75rem;
+  overflow-x: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .35rem;
+  background: var(--md-code-bg-color);
+  text-align: center;
+}
+
+.md-typeset .mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+#weapon-comparison fieldset {
+  min-width: 0;
+  padding: .5rem .8rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .2rem;
+}
+
+#weapon-comparison legend {
+  padding: 0 .25rem;
+  font-weight: 700;
+}
+
+.weapon-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-bottom: .8rem;
+}
+
+.weapon-choices label {
+  display: grid;
+  gap: .2rem;
+  font-size: .75rem;
+}
+
+.weapon-choices select {
+  appearance: auto;
+  padding: .3rem;
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: .15rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+}
+
+#weapon-comparison table {
+  width: 100%;
+  margin: 0 0 .3rem;
+}
+
+#weapon-comparison th,
+#weapon-comparison td {
+  min-width: 0;
+  padding: .35rem .45rem;
+}

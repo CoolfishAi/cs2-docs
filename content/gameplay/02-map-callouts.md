@@ -14,6 +14,16 @@ related_resources: [res-counterstrike-fandom-com, res-liquipedia-net-counterstri
 
 > 本页收录 Premier 第 5 赛季（约 2026-07 起）Active Duty 7 张现役竞技图的核心报点。图池与细节随更新轮换，请以官方公告为准。
 
+
+```mermaid
+flowchart LR
+    A[确认地图] --> B[先记出生点与主通道]
+    B --> C[按区域建立地标]
+    C --> D[用小地图核对方位]
+    D --> E[报点包含位置、人数、方向]
+    E --> F[队友复述后执行下一步]
+```
+
 ## 报点基本原则
 1. **先报点位与人数，再补血量和道具**：例如「A1 两个，一残血」「香蕉道有火」。
 2. **死了立刻报，不讲废话**：避免抱怨枪法或延迟报点误导队友转点。
@@ -112,8 +122,8 @@ related_resources: [res-counterstrike-fandom-com, res-liquipedia-net-counterstri
 | B大 / 街道 | B Main / Street | T 侧街区直通 B 包点正面的入口 |
 | 宫殿 / 神殿 | Palace | 警家进入 B 包点的长廊通道 |
 
-## 7. Cache（死城之谜）
-特点：2026-04 重制回归匹配、2026-07（Premier S5）替换 Overpass 进入现役池。
+## 7. Cache（死城之谜）的回归时间与报点
+Cache 地图分两次回归。2026 年 4 月，重制版回到普通匹配。7 月 8 日，Premier 第 5 赛季才将 Cache 加入现役竞技图池，替换 Overpass。[地图轮换记录](../reference/maps.md#map-cache)
 
 | 中文报点 | 英文 | 位置与说明 |
 |---|---|---|

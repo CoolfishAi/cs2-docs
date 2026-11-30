@@ -11,9 +11,10 @@
 | <span id='res-steamcommunity-com-yprac'>Yprac 训练图系列</span> | steamcommunity.com（搜索 Yprac） | 预瞄/热身/道具系列训练地图 | 创意工坊热门训练图作者系列；免费订阅；包含预瞄（Prefire）、道具练习（Nade Practice）等地图 | 工坊内容，订阅前看评价 | ok |
 | <span id='res-youtube-com-3kliksphilip'>3kliksphilip</span> | www.youtube.com/@3kliksphilip | 硬核机制测试频道 | YouTube 频道 | 海外平台，访问方式以当地法规为准 | ok |
 | <span id='res-youtube-com-nadeking'>NadeKing</span> | www.youtube.com/@NadeKing | 道具投掷教学频道 | YouTube 频道 | 海外平台，访问方式以当地法规为准 | ok |
-| <span id='res-youtube-com-voocs2'>voo CS2</span> | www.youtube.com/@vooCS2 | 面向进阶的打法教学频道 | YouTube 频道 | 海外平台，访问方式以当地法规为准 | ok |
+| <span id='res-youtube-com-voocs2'>voocsgo（voo CS2 教学）</span> | www.youtube.com/channel/UC2vjGuOTH-KcRCLSm5F3oUA | 面向进阶的打法教学频道 | YouTube 频道 | 海外平台，访问方式以当地法规为准 | ok |
 
 ## 复核记录
 
 - **Aimlabs**（2026-11-30）：原表的 .io 地址已更新为开发者官网；发行商的 Steam 页面列明免费基础版和 CS2 训练场景。 [来源 1](https://aimlabs.com/) · [来源 2](https://store.steampowered.com/app/714010/Aimlabs/)
 - **Refrag**（2026-11-30）：开发者官网分别列出 Core 与 Prime 权益。二维录像查看器属于 Prime 权益。 [来源 1](https://refrag.gg/) · [来源 2](https://wiki.refrag.gg/en/home)
+- **voocsgo（voo CS2 教学）**（2026-11-30）：原条目使用的 @vooCS2 返回 404，作者频道页标明账号为 @vooCSGO，现采用 YouTube 频道 ID。 [来源 1](https://www.youtube.com/channel/UC2vjGuOTH-KcRCLSm5F3oUA)

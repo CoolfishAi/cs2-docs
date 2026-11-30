@@ -1,6 +1,20 @@
 # Steam 规则与账号安全：令牌、冷却、交易保护
 
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
+<aside class="article-disclaimer" aria-label="风险提示"><strong>风险提示</strong> 以 Steam 官方（help.steampowered.com）最新公告为准。</aside>
+
 > 规则经常变。下列内容来自 Steam 官方客服说明与多源整理（联网检索，2026-11-30）。遇到冲突，以 [Steam 客服](https://help.steampowered.com) 页面为准。
+
+
+```mermaid
+flowchart TD
+    A[准备交易] --> B[确认交易对象与链接]
+    B --> C{是否出现异常提示?}
+    C -->|黄盾或新设备限制| D[暂停并查看 Steam 官方说明]
+    C -->|无异常| E[核对报价、物品和收货账号]
+    D --> F[等待限制结束或联系官方客服]
+    E --> G[确认后再接受报价]
+```
 
 ## Steam 社区市场 { #section-1 }
 - Valve 官方的场内交易渠道，也是全生态价格的参照基准。
@@ -11,8 +25,8 @@
 - 通过交易获得的 CS2 物品，**7 天内**处于「交易保护」状态，库存中显示黄色盾牌。
 - 保护期内：**可以在游戏里装备和使用**；**不能**再次交易、上架社区市场、修改（贴/撕印花）、放入储存箱。
 - 7 天期满后恢复正常（以到期时间精确到小时为准）。
-- **一键撤回**：如果账号被盗或遭遇诈骗，可在交易历史页撤回过去 7 天内含受保护物品的交易，物品回到原主手里；**发起撤回的账号会被施加 30 天的交易与市场冷却**，用于防止滥用。
-- 对第三方平台的影响：提现或到账可能需要等待保护期（例如 CSFloat 款项约 8 天后可提）。
+- **一键撤回**：如果账号被盗或遭遇诈骗，可在交易历史页一次撤回过去 7 天内的全部受保护交易，物品回到原主手里。只有发起撤回的账号进入 30 天的交易与市场冷却。[Steam 客服的交易保护说明](https://help.steampowered.com/en/faqs/view/365F-4BEE-2AE2-7BDD)
+- 以 CSFloat 为例，交付饰品后约 8 天记入平台余额。申请提现后，银行或借记卡的到账时间按渠道另计。[CSFloat 官方 FAQ](https://csfloat.com/faq)
 
 ## 令牌与新设备限制（Steam 官方客服口径，2026-11-30 核验） { #section-3 }
 | 情形 | 限制 |
@@ -53,8 +67,3 @@
 ## 相关资源
 - [Steam 客服与交易规则](https://help.steampowered.com) — Steam 官方客服中心（交易/市场/退款规则）
 - [SteamDB](https://steamdb.info) — 第三方 Steam 全平台数据库
-
----
-*核验日期：2026-11-30 · 置信度：medium · 易变性：high*
-
-> 以 Steam 官方（help.steampowered.com）最新公告为准。

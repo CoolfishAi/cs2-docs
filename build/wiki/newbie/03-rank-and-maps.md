@@ -1,5 +1,17 @@
 # 段位（Premier）、地图与设置
 
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
+
+
+```mermaid
+flowchart LR
+    A[Premier / CS Rating] --> B[理解分段与胜分]
+    B --> C[查看 Active Duty 地图池]
+    C --> D[选择一张地图学习]
+    D --> E[记报点、练道具、看数据]
+    E --> F[再扩展下一张地图]
+```
+
 ## Premier 与 CS Rating { #section-1 }
 Premier（优先模式）使用 **CS Rating** 数值而不是传统段位。分数按颜色分档（社区口径）：
 
@@ -49,6 +61,3 @@ Premier（优先模式）使用 **CS Rating** 数值而不是传统段位。分�
 - [Leetify](https://leetify.com) — 个人对局数据平台（四维评分）
 - [prosettings.net](https://prosettings.net) — 职业选手设置/外设数据库
 - [csstats.gg](https://csstats.gg) — 大规模战绩统计站
-
----
-*核验日期：2026-11-30 · 置信度：medium · 易变性：high*

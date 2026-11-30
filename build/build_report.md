@@ -1,3 +1,3 @@
 # 构建报告
 
-语料块：{'article': 86, 'glossary': 53, 'fact': 14, 'resource': 126, 'weapon': 44, 'map': 7, 'update': 14, 'vrs': 120}，共 464
+语料块：{'article': 144, 'glossary': 63, 'fact': 14, 'resource': 126, 'weapon': 44, 'map': 7, 'update': 17, 'patch': 20, 'vrs': 120, 'lineup': 56, 'command': 24, 'collection': 15}，共 650

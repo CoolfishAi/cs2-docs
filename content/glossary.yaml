@@ -8,7 +8,7 @@ terms:
   - {term: Save, en: Save, zh: 保枪, def: 判断本回合必输时躲起来保留装备，下一回合可更好地购买。, scenario: newbie}
   - {term: 连败补偿, en: Loss bonus, zh: 连败阶梯, def: 连败时收入从 1400 起每次 +500，上限 3400；赢一局只让层级下降一档。, scenario: newbie}
   - {term: Callout, en: Callout, zh: 点位报点, def: 地图上各位置的统一名称，用于向队友报告敌人位置。, scenario: newbie}
-  - {term: Tick, en: Tick rate, zh: 服务器刷新率, def: 服务器每秒更新次数。官方匹配与多数第三方平台宣传 128 tick。, scenario: newbie}
+  - {term: Tick, en: Tick / Tick rate, zh: 服务器更新与刷新率, def: Tick 是一次服务器模拟更新，tick rate 表示每秒更新次数。CS2 的 Sub-tick 还记录输入在两次更新之间发生的时刻，不能把 tick 和 tick rate 当成同一个概念。, scenario: newbie}
   - {term: CS Rating, en: CS Rating, zh: Premier 分数, def: Premier 模式使用的数值段位，按颜色分档（灰、浅蓝、蓝、紫、粉、红、金），数值分界来自社区整理。, scenario: newbie}
   - {term: Premier, en: Premier, zh: 优先模式, def: 使用 CS Rating 分数制和地图禁选的匹配模式。, scenario: newbie}
   - {term: 准星码, en: Crosshair code, zh: 准星代码, def: 一串代码，可在游戏内一键导入他人准星设置。, scenario: newbie}
@@ -22,7 +22,7 @@ terms:
   - {term: 检视链接, en: Inspect link, zh: 检视链接, def: steam://run/730 开头的链接，第三方工具通过它读取 float、模板号和印花。, scenario: trading}
   - {term: StatTrak, en: StatTrak, zh: 暗金, def: 带击杀计数器的饰品版本，价格通常高于普通版。, scenario: trading}
   - {term: 印花, en: Sticker, zh: 印花/贴纸, def: 可贴在武器上的装饰，部分印花组合带来高额溢价。, scenario: trading}
-  - {term: 黄盾, en: Trade Protection, zh: 交易保护, def: 通过交易获得的 CS2 物品 7 天内不能再交易、上架、修改，但可在游戏内使用；7 天内可撤回交易，发起撤回方被施加 30 天冷却。, scenario: trading}
+  - {term: 黄盾, en: Trade Protection, zh: 交易保护, def: 通过交易获得的 CS2 物品 7 天内不能再交易、上架或修改，但可在游戏内使用。一键撤回会撤销过去 7 天内的全部受保护交易，只有发起撤回方进入 30 天交易与市场冷却。, scenario: trading}
   - {term: 红锁, en: Red lock, zh: 饰品被回收, def: 饰品被 Valve 标记回收，常与黑钱来源饰品有关。, scenario: trading}
   - {term: 以旧换新, en: Trade-up contract, zh: 合成/炼金, def: 把多件饰品合成为更高一级饰品；2025-10-22 起 5 件红色饰品可合成一把刀或一副手套。, scenario: trading}
   - {term: 担保交易, en: Escrow trade, zh: 平台担保交易, def: 买卖双方通过平台完成资金与物品交割的交易方式，是防骗的基本原则。, scenario: trading}
@@ -38,7 +38,7 @@ terms:
   - {term: ADR, en: Average Damage per Round, zh: 回合平均伤害, def: 选手平均每回合造成的伤害值。, scenario: esports}
   - {term: Opening duel, en: Opening duel, zh: 首杀对枪, def: 回合开始后第一次击杀对决，反映前期信息与人数优势。, scenario: esports}
   - {term: Trade, en: Trade kill, zh: 补枪, def: 队友被杀后迅速击杀敌人，换回人数。, scenario: esports}
-  - {term: Sub-tick, en: Sub-tick architecture, zh: 亚刻机制, def: CS2 核心网络同步架构，在固定 tick 之间记录射击与移动的精确时间戳，减少受服务器刷新间隔的延迟。, scenario: history}
+  - {term: Sub-tick, en: Sub-tick architecture, zh: 亚刻机制, def: CS2 的服务器可区分移动开始、开火或投掷在两个 tick 之间发生的时刻。Tick rate 描述服务器每秒更新次数。, scenario: history}
   - {term: 体积烟, en: Volumetric smoke, zh: 动态体积烟雾, def: CS2 的 3D 体积烟雾弹，能填满空间并与光照、子弹、高爆手雷互动，被手雷炸击会短暂破开视野。, scenario: gameplay}
   - {term: Aimpunch, en: Aimpunch, zh: 受击晃镜, def: 未穿防弹衣时身体中弹导致准星剧烈上跳的现象，购买半甲（$650）即可有效防止。, scenario: gameplay}
   - {term: 头甲/半甲, en: Kevlar + Helmet / Kevlar, zh: 全甲/半甲, def: "半甲 $650 保护身体与手臂并防 aimpunch；全甲 $1,000（满甲补头盔 $350）防手枪与冲锋枪一枪头，但防不住 AK-47、沙鹰与狙击枪。", scenario: gameplay}
@@ -53,3 +53,13 @@ terms:
   - {term: 甜甜圈, en: Donut, zh: 甜甜圈, def: Ancient（远古遗迹）连通中路与 A 包点的圆形转点通道，常用于中路夹 A 或快速协防。, scenario: gameplay}
   - {term: 反闪/补闪, en: Counter-flash / Pop-flash, zh: 反清闪/瞬爆闪, def: 对手推进时提前扔出的阻止推进闪光，或落地前几乎不给反应时间即爆开的闪光弹。, scenario: newbie}
   - {term: 一枪头, en: One-tap headshot, zh: 穿头甲一枪毙命, def: 面对佩戴头盔的敌人只需命中头部一枪即可击杀，常见于 AK-47、沙鹰以及近距离 Tec-9/Five-SeveN。, scenario: gameplay}
+  - {term: 涂装编号, en: Finish Catalog / Paint Index, zh: 涂装目录编号, def: 标识具体涂装，例如爪子刀多普勒 P4 的编号为 421。同款涂装内的花纹分布另看模板号。, scenario: trading}
+  - {term: 多普勒相位, en: Doppler Phase, zh: 多普勒相位, def: 由涂装编号标识的多普勒变体。P1 至 P4 各有配色，Ruby 红宝石、Sapphire 蓝宝石和 Black Pearl 黑珍珠是另列的变体。, scenario: trading}
+  - {term: 绿宝石, en: Gamma Doppler Emerald, zh: 伽马多普勒绿宝石, def: 伽马多普勒中整体呈浓绿色的独立涂装。爪子刀绿宝石的涂装编号为 568，伽马 P2 为 570。, scenario: trading}
+  - {term: 渐变度, en: Fade Percentage, zh: 渐变色带展开程度, def: 社区按武器型号和模板号给渐变之色计算的百分比。它描述色带分布，和磨损值 float 分开读取。, scenario: trading}
+  - {term: 蓝顶, en: Blue Top / Case Hardened Blue Gem, zh: 表面淬火蓝顶, def: AK-47 表面淬火的机匣顶盖集中呈蓝色的社区称呼。模板号 661 是一例，其他枪型和刀型有各自的模板图鉴。, scenario: trading}
+  - {term: 冰火, en: Fire & Ice, zh: 大理石渐变冰火, def: 大理石渐变的特定配色模板。以爪子刀为例，展示面刀刃红蓝相接且无明显黄色。刀尖露黄的近似款可标为 Fake Fire & Ice。, scenario: trading}
+  - {term: 展示面, en: Playside, zh: 常规持握时的可见面, def: 游戏内以常规姿势持握武器时面向玩家的一侧。识别刀具的淬火蓝区或冰火模板时应注明展示面并单独查看反面。, scenario: trading}
+  - {term: 四连, en: 4x Sticker Craft, zh: 同款印花四连, def: 同一把武器贴了四张同款印花的社区叫法。每张的位置、角度、刮损程度均需分别核对。, scenario: trading}
+  - {term: 刮印花, en: Scrape Sticker, zh: 刮贴纸, def: 用滑杆增加所选印花的刮损。已确认的刮损不可逆，完全移除会销毁该印花，枪械自身的磨损值保持原值。, scenario: trading}
+  - {term: 纪念包, en: Souvenir Package, zh: 赛事纪念包, def: 部分 Major 的赛事容器，与届次和对应地图收藏品相关。武器自身是否为纪念品要核对 Souvenir 品质。, scenario: trading}

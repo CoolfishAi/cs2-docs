@@ -50,7 +50,7 @@ resources:
   use_alt:
     条目集docx: 生涯统计与武器数据查询
     清单xlsx: 战绩查询、武器统计
-  key_params: 约 4.12 亿局对局、4500 万+ 玩家、570 万+ VAC 封禁追踪（站点实时统计，2026-11 核验）；旧域名 csgostats.gg 同属该服务
+  key_params: 首页自报累计处理约 4.121 亿局、记录约 4510 万玩家、跟踪约 570 万次 VAC 封禁（2026-11-30 快照）
   key_params_alt:
     条目集docx: 收录 2.5 亿+ 对局（2026.11 口径）
     清单xlsx: 4.12 亿+ 局、4510 万+ 玩家、570 万+ VAC 封禁追踪（2026-11 核验）；旧域名 csgostats.gg 同属该服务
@@ -63,11 +63,11 @@ resources:
   risk_alt:
     条目集docx: 公开数据统计，仅供参考
     清单xlsx: 第三方工具需 Steam 登录授权，注意授权范围
-  as_of: 2026-11-30 联网核验
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 核验在线
-  link_status: 已核验·在线（2026-11）
+  link_status: 批量访问受限，公开首页可检索
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -76,7 +76,9 @@ resources:
     条目集docx: 数据向玩家
     清单xlsx: 战绩党
   review: verified
-  verified_note: 冲突修正：2.5 亿为旧口径，站点现为约 4.12 亿局。
+  verified_note: 独立检索可读取首页列出的三项累计统计，均采用站点自身口径。
+  review_sources:
+  - https://csstats.gg/
 - id: res-faceit-com-faceit
   name: FACEIT 数据面板
   aliases: []
@@ -316,11 +318,11 @@ resources:
   tagline_alt:
     条目集docx: 国服官方级第三方对战平台
     清单xlsx: 国服官方对战平台
-  use: 128tick 服务器对局、PAC 反作弊环境
+  use: 平台天梯匹配、约战与 PAC 反作弊环境
   use_alt:
     条目集docx: 天梯匹配、训练与官方赛事通道
     清单xlsx: 128tick 服务器对局、PAC 反作弊环境
-  key_params: 128 tick 官方服务器；PAC 反作弊；WE Rating 评分体系；平台已全免费运营，大会员/通行证/商城等付费通道已关闭；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化
+  key_params: 官网介绍平台自有的 128 tick 服务器、PAC 反作弊与 WE Rating。原大会员、通行证及商城道具付费通道已关闭。2025-10-29 的帮助文档说明，收到指定提示的玩家需按指引启用 CPU 虚拟化。
   key_params_alt:
     条目集docx: 128 tick 服务器；PAC 反作弊；WE Rating 评价体系；会员约 19 元/月（2026.11 口径）
     清单xlsx: 128tick+PAC 反作弊+WE Rating 评分；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化；2023-09 起关闭大会员等付费渠道（2026-11 第三方整理口径）
@@ -333,7 +335,7 @@ resources:
   risk_alt:
     条目集docx: 付费会员服务按需订阅；账号绑定注意安全
     清单xlsx: 事实基准，以官方最新公告为准
-  as_of: 2026-11-30 联网核验
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验（tick 与会员价为 2026.11 口径）
     清单xlsx: 2026-11 复核（官网口径经第三方核实）
@@ -346,7 +348,10 @@ resources:
     条目集docx: 国内对战玩家
     清单xlsx: 国服玩家
   review: verified
-  verified_note: 冲突修正：全景报告 5.1 的'大会员约19元/月、通行证98/128元'已过时；以官方'全免费运营、付费通道关闭'为准。wmpvp.com 为同一平台域名。
+  verified_note: 平台首页的服务器介绍只适用于其自有服务。虚拟化指引针对收到弹窗的玩家。旧材料中的会员定价仅作历史记录。
+  review_sources:
+  - https://pvp.wanmei.com/?game=cs
+  - https://pvp.wanmei.com/csgo/question/detail?id=29&page=1
 - id: res-scope-gg
   name: Scope.gg
   aliases: []
@@ -445,7 +450,7 @@ resources:
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 2026-11-30 两次访问首页受限，可检索站内页面，CS2 分区入口待查
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -638,7 +643,7 @@ resources:
 - id: res-tieba-baidu-com-csgo
   name: 百度贴吧 CSGO 吧
   aliases: []
-  url: tieba.baidu.com（搜索 CSGO 吧）
+  url: tieba.baidu.com/f?kw=csgo
   taxonomy: community
   tags: []
   category_src:
@@ -651,10 +656,13 @@ resources:
   features: 话题讨论、求助与闲聊
   language: 中文
   risk: 社区观点需甄别
-  as_of: 2026.11 核验
-  link_status: 可访问（2026.11 抽检）
+  as_of: '2026-11-30'
+  link_status: 批量访问受限，可检索对应吧的移动页面
   audience: 国内玩家
   review: ok
+  verified_note: 原地址只指向全站首页，已改为 csgo 吧。百度移动版的同名吧可检索到导航帖。
+  review_sources:
+  - https://tieba.baidu.com/mo/q/f?ie=utf-8&jump_tieba_native=1&kw=csgo
 - id: res-twitch-tv
   name: Twitch
   aliases: []
@@ -815,7 +823,7 @@ resources:
 - id: res-faceit-com-faceit-api
   name: FACEIT API
   aliases: []
-  url: www.faceit.com（开发者平台）
+  url: docs.faceit.com/docs/data-api/
   taxonomy: dev
   tags: []
   category_src:
@@ -828,10 +836,13 @@ resources:
   features: 对局/选手/锦标赛数据
   language: 英文
   risk: 商用需授权；遵守频控与平台条款
-  as_of: 2026.11 核验
-  link_status: 可访问（2026.11 抽检）
+  as_of: '2026-11-30'
+  link_status: 已核验·官方开发者文档
   audience: 开发者、数据团队
   review: ok
+  verified_note: 已将通用平台首页更新为开发者的 Data API 文档，页面列有 API Key 要求。
+  review_sources:
+  - https://docs.faceit.com/docs/data-api/
 - id: res-partner-steamgames-com-doc
   name: Steamworks 文档
   aliases: []
@@ -1198,7 +1209,7 @@ resources:
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 2026-11-30 直接读取受限，可检索 CS 赛事目录
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -1391,7 +1402,7 @@ resources:
   language: 英文
   risk: 社区内容需与游戏实际版本对照
   as_of: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 2026-11-30 直接读取受限，可检索社区维基页面
   audience: 新手玩家
   review: ok
 - id: res-developer-valvesoftware-com
@@ -1569,9 +1580,10 @@ resources:
   audience: 想学道具的玩家
   review: ok
 - id: res-youtube-com-voocs2
-  name: voo CS2
-  aliases: []
-  url: www.youtube.com/@vooCS2
+  name: voocsgo（voo CS2 教学）
+  aliases:
+  - voo CS2
+  url: www.youtube.com/channel/UC2vjGuOTH-KcRCLSm5F3oUA
   taxonomy: learn
   tags: []
   category_src:
@@ -1584,10 +1596,13 @@ resources:
   features: 段位提升、录像分析
   language: 英文
   risk: 海外平台，访问方式以当地法规为准
-  as_of: 2026.11 核验
-  link_status: 可访问（2026.11 检索核验）
+  as_of: '2026-11-30'
+  link_status: 已核验·创作者频道固定地址
   audience: 进阶玩家
   review: ok
+  verified_note: 原条目使用的 @vooCS2 返回 404，作者频道页标明账号为 @vooCSGO，现采用 YouTube 频道 ID。
+  review_sources:
+  - https://www.youtube.com/channel/UC2vjGuOTH-KcRCLSm5F3oUA
 - id: res-bitskins-com
   name: BitSkins
   aliases: []
@@ -1732,7 +1747,7 @@ resources:
   use_alt:
     条目集docx: 饰品快速换购、余额交易与升级
     清单xlsx: 饰品置换、升级、购买
-  key_params: 置换价已含手续费口径，具体以官网为准
+  key_params: Trade 模式的置换报价包含佣金。Market 模式出售单价低于 1000 美元收 5%（最低 0.01 美元），达到 1000 美元收 3%。
   key_params_alt:
     条目集docx: 佣金以官网公示为准；Trade Bot 自动撮合
     清单xlsx: 置换价已含手续费口径，具体以官网为准
@@ -1748,7 +1763,7 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
@@ -1760,7 +1775,11 @@ resources:
   audience_alt:
     条目集docx: 换饰需求用户、海外交易用户
     清单xlsx: 快速换装的玩家
-  review: conflict
+  review: verified
+  verified_note: 官网说明置换报价的构成，服务条款第 9.2 节明确列出市场出售费的金额分界。
+  review_sources:
+  - https://cs.money/
+  - https://cs.money/tos/
 - id: res-csfloat-com
   name: CSFloat
   aliases: []
@@ -1780,7 +1799,7 @@ resources:
   use_alt:
     条目集docx: 饰品买卖与磨损/相位精细化筛选
     清单xlsx: 挂牌出售、磨损查询、印花组合
-  key_params: 卖家费率 2%；提现费 0.5%–2.5%（随累计成交额递减，新卖家 2.5%）；用售出款项在站内买皮肤则无提现费；款项约 8 天后可提（受 Steam 交易保护影响）
+  key_params: 出售费 2%，提现费按累计销售额计收，范围为 0.5%–2.5%。饰品交付后约 8 天记入平台余额，提现到账时间另按渠道计算。
   key_params_alt:
     条目集docx: 佣金以官网公示为准；提供市集与检验服务
     清单xlsx: 卖家费率 2% + 提现 0.5%-2.5%（据官方 FAQ，2026-10 第三方整理）；款项约 8 天后可提
@@ -1793,7 +1812,7 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
-  as_of: 2026-11-30 联网核验
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-10 第三方复核
@@ -1806,7 +1825,10 @@ resources:
     条目集docx: 磨损党、收藏向用户
     清单xlsx: 磨损党、印花收藏者
   review: verified
-  verified_note: CSFloat 官方 FAQ 口径。
+  verified_note: 出售页给出出售与提现两项费率，FAQ 将平台入账与银行或借记卡到账分别说明。
+  review_sources:
+  - https://csfloat.com/sell
+  - https://csfloat.com/faq
 - id: res-dmarket-com
   name: DMarket
   aliases: []
@@ -1869,7 +1891,7 @@ resources:
   sources:
   - 条目集docx
   - 清单xlsx
-  tagline: 香港主体运营的国际 CS2 饰品市场，主推低价与 API 生态
+  tagline: 提供 CS2 饰品市场与开发者 API 的第三方平台
   tagline_alt:
     条目集docx: 新兴 CS2 饰品 P2P 挂牌市场（2023 年上线，香港主体运营；2026.11 补充收录）
     清单xlsx: 香港主体运营的国际 CS2 饰品市场，主推低价与 API 生态
@@ -1877,7 +1899,7 @@ resources:
   use_alt:
     条目集docx: 饰品买卖、批量采购与 API 对接
     清单xlsx: 饰品买卖、批发采购、开发者 API
-  key_params: 卖家佣金标准 3%（促销期常降至 1%）；买家 0% 手续费；充值费 1%–8.5% 随支付方式；提现约 0.5%，以加密货币为主；库存与 C5GAME 深度打通
+  key_params: 平台条款第 5.3 条约定，服务费按交易情形收取，费率在官网首页或应用内公示。
   key_params_alt:
     条目集docx: 买家 0 佣金；卖家佣金约 1%–3%（第三方评测口径，以官网公示为准）；提现以加密货币渠道为主；在售 50 万+ 件口径
     清单xlsx: 自称在售饰品 350 万+、低于 Steam 市场价 40%+；运营主体为香港 Infinite Frontier 等公司
@@ -1893,11 +1915,11 @@ resources:
   risk_alt:
     条目集docx: 新平台运营时间较短，注意账户与资金安全；提现渠道与 KYC 要求以平台公示为准
     清单xlsx: 境外/跨境平台，注意支付渠道与资金安全，遵守当地法规
-  as_of: 2026-11-30 联网核验（第三方评测口径，以官网为准）
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验（2026.11 补充收录）
     清单xlsx: Google Play 2026-08 更新；2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 批量访问受限，官网及服务条款可检索
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -1906,7 +1928,10 @@ resources:
     条目集docx: 海外交易用户、支付方式多样化买家
     清单xlsx: 国际买家、接口开发者
   review: verified
-  verified_note: 冲突修正：删除'在售 50 万+/350 万+'两个互相矛盾的自称数字，改以费率为准（多家第三方评测一致：3%/1%促销）。
+  verified_note: 中文首页所列出售费率从 3% 降至 1% 的活动仅限五月。当前条目采用条款规定的公示渠道，撤去旧材料的库存估算及缺少现行公示的统一费率。
+  review_sources:
+  - https://www.haloskins.com/zh-CN
+  - https://www.haloskins.com/es/protocol/Terms_Of_Use
 - id: res-igxe-cn
   name: IGXE
   aliases: []
@@ -1974,8 +1999,9 @@ resources:
   review: ok
 - id: res-r8game-com
   name: R8game
-  aliases: []
-  url: www.r8game.com
+  aliases:
+  - RUSH交易平台
+  url: r8game.com
   taxonomy: market
   tags: []
   category_src:
@@ -1983,7 +2009,7 @@ resources:
   sources:
   - 条目集docx
   - 清单xlsx
-  tagline: 主打零手续费卖点的饰品交易所
+  tagline: 提供 CS2 饰品买卖的第三方平台
   tagline_alt:
     条目集docx: 国内零费率饰品交易平台
     清单xlsx: 主打零手续费卖点的饰品交易所
@@ -1991,11 +2017,11 @@ resources:
   use_alt:
     条目集docx: 饰品买卖与撮合交易
     清单xlsx: 饰品买卖
-  key_params: 宣传卖家 0 费率，以官网实时公示为准
+  key_params: R8GAME 官网说明活动期间免交易和提现手续费，细则见 App「帮助中心 → 活动补贴」。首页未列活动起止日期，当前订单是否适用及活动外常规费率待核。
   key_params_alt:
     条目集docx: 平台零费率（以官网公示为准）
     清单xlsx: 宣传卖家 0 费率，以官网实时公示为准
-  features: 低费率、国内直连
+  features: 公开首页设有饰品市场和出售入口
   features_alt:
     条目集docx: 0 佣金撮合、社区化运营
     清单xlsx: 低费率、国内直连
@@ -2004,19 +2030,24 @@ resources:
   risk_alt:
     条目集docx: 第三方平台，注意账户与资金安全；费率与规则以平台公示为准
     清单xlsx: 第三方平台交易需绑定 Steam 账号并授权交易链接，注意账号与资金安全
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 已核验·官网首页与服务协议可读
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
-  audience: 追求零费率的卖家
+  audience: CS2 饰品买家与卖家
   audience_alt:
     条目集docx: 国内买家/卖家
     清单xlsx: 追求零费率的卖家
-  review: conflict
+  review: needs_review
+  verified_note: 2026-11-30 已用浏览器打开开发者在 App Store 所列的官网。2024-04-21 版服务协议第 8.2、8.3 条说明部分服务收费，标准变更会在相应服务页面公告。本次仅核验公开页面，未实测成交或提现到账。
+  review_sources:
+  - https://r8game.com/
+  - https://r8game.com/article?name=fwxy
+  - https://apps.apple.com/cn/app/id6499511013
 - id: res-skinbaron-de
   name: SkinBaron
   aliases: []
@@ -2226,7 +2257,7 @@ resources:
   use_alt:
     条目集docx: 饰品买卖、寄售、租赁与求购撮合
     清单xlsx: 饰品出售、饰品租赁（长租/短租）
-  key_params: 官网收费页写明 CS:GO 交易服务费 0%，提现服务费 1%（最低 2 元、按元向上取整）。页面未标生效日期或列出 CS2 当前出售费率。
+  key_params: 当前 CS2 出售费率待核。官网收费表的 0% 仅列在 CS:GO 项下。该表另列提现费 1%（最低 2 元、按元向上取整），未注明生效日期。2024-09-23 版出售协议第 3.6.3.6 条另列求购账户规则：从其他平台充值进入的可提现金额免提现费，最低提现金额 10 元；从钱包余额转入的资金只能转回钱包。
   key_params_alt:
     条目集docx: 卖家 0 费率；提现手续费 1%（单笔 10 元至 2 万元）
     清单xlsx: 卖家 0 费率；提现约 1%；租赁供需撮合
@@ -2252,10 +2283,12 @@ resources:
     条目集docx: 国内买家/卖家、低费率与租赁需求用户
     清单xlsx: 出租与出售双需求用户
   review: needs_review
-  verified_note: 市场与租赁入口可确认。保留待核，尚缺明确适用于当前 CS2 出售业务的官方费率，已撤下第三方综合费率及无据的提现限额。
+  verified_note: 普通出售须核对平台当期卖家收费公示。2024-09-23 版出售协议第 3.6.2.4 条的 2% 是买家支付的赠送服务费，单笔最高 500 元。该条及求购账户提现条款均未给出 CS2 普通出售的卖家费率。
   review_sources:
   - https://www.youpin898.com/
   - https://h5.youpin898.com/pc/chargeStandard.html
+  - https://h5.youpin898.com/pc/userProtocol.html
+  - https://protocol.youpin898.com/youpin/youpin-sysconfig/uu898_20250311170749_29.html
 - id: res-5eplay-com-arena-5eplay-com
   name: 5E 对战平台
   aliases: []
@@ -2398,16 +2431,21 @@ resources:
   - 对战与竞技平台
   sources:
   - 清单xlsx
-  tagline: 北美老牌订阅制 CS 联赛与天梯（现由 FACEIT 运营）
-  use: 联赛赛季（Open→Advance）、天梯匹配
-  key_params: 客户端反作弊；订阅制（价格以官网为准）
-  features: 结构化联赛体系、团队数据统计
+  tagline: 现于 FACEIT 举办的 ESEA 战队联赛
+  use: 查询联赛赛区、分级与赛程
+  key_params: ESEA 将联赛迁至 FACEIT，原站按官方说明保留为历史档案。
+  features: 战队联赛分级及赛季说明
   language: 英文
   risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
-  as_of: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  as_of: '2026-11-30'
+  link_status: 旧站跳转后受限，官方支持页已核验迁移
   audience: 北美战队、联赛选手
   review: ok
+  verified_note: 批量检查从原域名跳至 play.esea.net 后收到 403，独立检索读到旧站迁移提示，并核对 FACEIT 的档案说明与联赛指南。
+  review_sources:
+  - https://play.esea.net/
+  - https://support.faceit.com/hc/en-us/articles/9717865214620-What-happens-to-the-ESEA-site-and-my-profile
+  - https://support.faceit.com/hc/en-us/articles/9718325954972-The-complete-guide-to-the-ESEA-League
 - id: res-esportal-com
   name: Esportal
   aliases: []
@@ -2418,16 +2456,20 @@ resources:
   - 对战与竞技平台
   sources:
   - 清单xlsx
-  tagline: 北欧系 5v5 天梯平台（界面简洁）
-  use: ELO 天梯、约战训练赛
-  key_params: 自研客户端反作弊+VAC；免费天梯
-  features: 地图禁选环节、北欧社区氛围好
+  tagline: 原域名现转向 Fragnet Arena 的北欧 CS 对战平台历史条目
+  use: 辨认旧域名及其当前去向
+  key_params: 原域名以 HTTP 301 转至 Fragnet Arena，目标页列有 CS2 和 Dota 2 赛事。
+  features: 历史域名记录
   language: 英文
   risk: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
-  as_of: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  as_of: '2026-11-30'
+  link_status: 历史域名·跳转至 Fragnet Arena
   audience: 欧服休闲竞技玩家
   review: ok
+  verified_note: 本次核对原域名的重定向和目标页面。原条目的免费天梯、反作弊与账号权益在新地址是否延续仍待一手资料说明。
+  review_sources:
+  - https://esportal.com/
+  - https://arena.fragnet.net/
 - id: res-faceit-com
   name: FACEIT
   aliases: []
@@ -2440,7 +2482,7 @@ resources:
   sources:
   - 条目集docx
   - 清单xlsx
-  tagline: 全球最大第三方 CS 竞技平台（2012 年创立，ESL FACEIT Group 旗下）
+  tagline: 提供 CS2 天梯匹配与联赛的第三方平台
   tagline_alt:
     条目集docx: 海外主流第三方对战平台与赛事生态
     清单xlsx: 全球最大第三方 CS 竞技平台（2012 年创立，ESL FACEIT Group 旗下）
@@ -2448,7 +2490,7 @@ resources:
   use_alt:
     条目集docx: 高水平匹配、锦标赛与 FPL 生态
     清单xlsx: 天梯匹配、Hub 约战、联赛（含 FPL 职业预选）
-  key_params: 约 3400 万注册用户；Elo 1-10 级+Challenger；内核级 FACEIT AC；128-tick 服务器；Plus 约 $6.99/月、Premium 约 $10.99/月（2026-08 第三方整理）
+  key_params: 免费匹配使用 FACEIT Anti-Cheat。CS2 的 Elo 对应 1–10 级，10 级中排名前 1000 的玩家可获得 Challenger。
   key_params_alt:
     条目集docx: 服务器 128 tick；FACEIT AC 反作弊；免费 + Premium 订阅
     清单xlsx: 约 3400 万注册用户；Elo 1-10 级+Challenger；内核级 FACEIT AC；128-tick 服务器；Plus 约 $6.99/月、Premium 约 $10.99/月（2026-08 第三方整理）
@@ -2464,11 +2506,11 @@ resources:
   risk_alt:
     条目集docx: 海外平台，注意账号安全与付费订阅管理
     清单xlsx: 第三方对战平台需绑定 Steam 账号并安装高权限反作弊客户端，务必从官网下载、防范仿冒站；国内访问国际平台需注意延迟与网络合规
-  as_of: 2026-11 核验在线
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 核验在线
-  link_status: 已核验·在线（2026-11）
+  link_status: 批量访问受限，官网与支持中心可检索
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -2476,7 +2518,11 @@ resources:
   audience_alt:
     条目集docx: 进阶/高水平玩家、海外用户
     清单xlsx: 冲分玩家、半职业战队
-  review: conflict
+  review: verified
+  verified_note: 按平台首页和 CS2 等级说明核对匹配及段位。旧材料的会员价格、用户数和服务器刷新率缺少同期官方依据，已移出当前参数。
+  review_sources:
+  - https://www.faceit.com/en
+  - https://support.faceit.com/hc/en-us/articles/10525200579740-FACEIT-CS2-Elo-and-skill-levels
 - id: res-gamersclub-com-br
   name: GamersClub
   aliases: []
@@ -3019,7 +3065,7 @@ resources:
   use_alt:
     条目集docx: 游戏价格历史、包体/Depot 变动、市场数据查询
     清单xlsx: 价格历史、更新追踪、物品明细
-  key_params: 覆盖全 Steam；非官方
+  key_params: 独立维护的 Steam 数据库，提供 CS2 更新历史、构建号和文件变更。
   key_params_alt:
     条目集docx: 覆盖全 Steam 商店；CS2 更新与 Depot 变更记录
     清单xlsx: 覆盖全 Steam；非官方
@@ -3032,11 +3078,11 @@ resources:
   risk_alt:
     条目集docx: 非官方站点，数据以 Valve 官方为准
     清单xlsx: 第三方数据非官方，以 Steam 公示为准
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 已核验·在线（2026-11）
+  link_status: 批量访问受限，官网及更新记录可检索
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -3044,7 +3090,11 @@ resources:
   audience_alt:
     条目集docx: 数据向玩家、研究者
     清单xlsx: 开发者、数据控
-  review: conflict
+  review: verified
+  verified_note: 首页说明数据库与 Valve 的关系，CS2 更新条目列有构建号与变更清单。
+  review_sources:
+  - https://steamdb.info/
+  - https://steamdb.info/patchnotes/26598758/
 - id: res-steamdt-com
   name: steamDT
   aliases: []
@@ -3283,7 +3333,7 @@ resources:
   language: 英文为主
   risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。存在成瘾与资金损失风险，依赖第三方机器人提取饰品亦有账号风险。
   as_of: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
-  link_status: 可访问（2026.11 抽检）
+  link_status: 2026-11-30 直接访问受限，仅核对到同域工具页
   audience: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
   review: ok
 - id: res-csgoroll-com
@@ -3616,7 +3666,7 @@ resources:
   as_of_alt:
     条目集docx: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
     清单xlsx: 2026-11 核验在线
-  link_status: 已核验·在线（2026-11）
+  link_status: 2026-11-30 首页访问受限，独立状态页可读取
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）

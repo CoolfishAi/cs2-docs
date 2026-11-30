@@ -1,4 +1,5 @@
-# 评测集：每题 must 为"一个能回答该问题的片段"必须同时包含的关键词；
+# 普通题沿用单片段关键词判据。kind: multi 允许前 k 段共同提供关键词；
+# kind: boundary 只在 evidence_pages 指定的页面召回完整证据时通过。
 # truth 为标准答案要点。用于 scripts/eval_retrieval.py（检索 recall@k）与人工评 AI 回答。
 questions:
   # ---- 新手 ----
@@ -77,3 +78,194 @@ questions:
   - {q: 2026年3月换弹机制改了什么？, must: ["2026", 换弹, 丢弃], truth: 2026-03-18起换弹丢弃当前弹匣剩余子弹}
   - {q: 2026年7月 C4 炸弹爆炸机制改成了什么？, must: ["2026-07-08", 冲击波, 墙体], truth: 改为受墙体阻挡的空间冲击波，血条显示存活预览}
   - {q: 哥本哈根、上海、奥斯汀三届 CS2 Major 的冠军分别是谁？, must: [NAVI, Spirit, Vitality], truth: 哥本哈根NAVI、上海Team Spirit、奥斯汀Team Vitality}
+  # ---- 七图道具点位 ----
+  - q: 荒漠迷城开局封中路 VIP，从哪儿站、地毯上瞄哪个图案？
+    must:
+    - VIP
+    - 楼梯
+    - 从左数第二个
+    - 起跳
+    truth: 在 T 家楼梯和墙壁的交角，瞄地毯内圈从左数第二个图形，原地左键跳投。
+  - q: Mirage T 家丢 A 跳台烟是站投还是跳投？
+    must:
+    - Stairs
+    - 起跳
+    - 左键
+    truth: 对齐 Stairs 的站位和准星，原地起跳时松开左键。
+  - q: Inferno 从香蕉道烧车位要不要向前走，什么时候松键？
+    must:
+    - 车位
+    - W
+    - 左键
+    - 录像
+    truth: 按 W 向前，在原录像演示的放手位置松开左键。
+  - q: 炼狱小镇的棺材烟怎么瞄，香蕉道沙袋附近看哪里？
+    must:
+    - 棺材
+    - 沙袋
+    - 装饰线的下缘
+    truth: 对准沙袋边角正上方装饰线的下缘，原地左键跳投。
+  - q: 沙二的中路 Xbox 烟要瞄哪个建筑轮廓，用哪种投法？
+    must:
+    - XBOX
+    - 相交
+    - 起跳
+    truth: 对准远处两栋建筑轮廓相交的角，原地起跳松左键。
+  - q: Nuke 外场防弹玻璃烟从什么标记站位，需要跳投吗？
+    must:
+    - 防弹玻璃
+    - 心形
+    - 平抛
+    truth: 贴紧心形标记的中心，准星瞄建筑转角，站定左键平抛。
+  - q: Ancient 从 B 门烧包点木板要助跑吗？
+    must:
+    - 木板
+    - B 门
+    - 平抛
+    truth: 在 B 门外侧面向包点对齐示范准星，站定左键平抛。
+  - q: Anubis 守方想给水下队友反清闪，从天堂怎么扔？
+    must:
+    - 水下
+    - CT
+    - 平抛
+    truth: 在 CT 方 A 天堂面向水道，对齐示范准星，站定左键平抛。
+  - q: Cache 封中路 Z 连接烟，从车库外瞄哪里，怎么出手？
+    must:
+    - Connector
+    - 暗斑
+    - 起跳
+    truth: 顶住 T 方车库外墙角，瞄墙面暗斑，原地起跳时松开主投掷键。
+  - q: Cache 从 A 大烧叉车，需要往前跑或起跳吗？
+    must:
+    - 叉车
+    - 向前
+    - 全程不跳
+    truth: 按住左键和 W 向前，按来源演示的节奏松开左键，全程不跳。
+  # ---- 设置与控制台 ----
+  - q: 自己开跑图房时，怎么在小窗口预览烟雾弹会落在哪？
+    must:
+    - sv_grenade_trajectory_prac_pipreview
+    - 画中画
+    truth: 在自建练习房用 sv_grenade_trajectory_prac_pipreview 1 打开落点画中画。
+  - q: 拆弹图练道具总是回合结束，怎么改到一小时并让新时间生效？
+    must:
+    - mp_roundtime_defuse
+    - '60'
+    - mp_restartgame
+    truth: 自建房输入 mp_roundtime_defuse 60，然后用 mp_restartgame 1 重开，回合时长以分钟计。
+  - q: 朋友给的准星码在哪里导入？老分享码粘贴失败怎么办？
+    must:
+    - 分享或导入
+    - 重新导出
+    truth: 设置的准星／瞄准镜页打开分享或导入；旧码失效可让对方在当前版本重新导出。
+  - q: 持枪模型太占屏幕，viewmodel_fov 可以调到多大？
+    must:
+    - viewmodel_fov
+    - '68'
+    - 持枪模型
+    truth: viewmodel_fov 作用于第一人称持枪模型，可在 60 到 68 之间调整。
+  - q: 感觉游戏一卡一卡，怎样同时显示帧时间和网络 ping 区分原因？
+    must:
+    - cl_hud_telemetry_frametime_show
+    - cl_hud_telemetry_ping_show
+    truth: 两个遥测变量都设成 2 常显，对照帧时间和到服务器的延迟。
+  - q: 想单独把队友说话的声音调小，该改哪个音量？
+    must:
+    - snd_voipvolume
+    - 语音
+    truth: 调 snd_voipvolume（例如 0.5），保留主音量以免连环境音一起调小。
+  - q: autoexec.cfg 放哪个文件夹？怎么确认游戏实际读到了末尾？
+    must:
+    - game/csgo/cfg
+    - exec autoexec.cfg
+    - echo
+    truth: 放安装目录的 game/csgo/cfg，末行加 echo 标记并在游戏内运行 exec autoexec.cfg，看控制台是否出现标记。
+  - q: 以前 CS:GO 的一键跳投绑定在 CS2 官匹里为什么不工作？
+    must:
+    - 组合绑定
+    - 手动跳起
+    - 松开投掷键
+    truth: Valve 默认忽略多个受限移动或攻击动作的组合绑定；按住投掷键，手动跳起后迅速松开。
+  # ---- 饰品模板、收藏品与印花 ----
+  - q: "爪子刀多普勒 P1 到 P4 怎么区分，红宝石和黑珍珠算哪一期？"
+    must: [P1, P2, P3, P4, Ruby, Black Pearl, 涂装编号]
+    truth: "爪子刀 P1 暗紫、P2 偏粉、P3 深蓝黑、P4 偏亮蓝。红宝石与黑珍珠是独立涂装；同相位内模板号改变纹路位置。"
+  - q: "爪子刀 P4 展示面特别蓝，怎么确认它到底是不是蓝宝石？"
+    must: [P4, Sapphire, "416", "421", 涂装编号]
+    truth: "检视具体物品的涂装编号。爪子刀多普勒 P4 是 421，蓝宝石 Sapphire 是 416，单靠蓝色面积分不出来。"
+  - q: "伽马多普勒 P2 绿得像 Emerald，爪子刀该查什么编号？"
+    must: [绿宝石, "568", "570", P2]
+    truth: "爪子刀伽马多普勒绿宝石是独立涂装 568，伽马 P2 为 570，应按相位比较。"
+  - q: "两家网站写的 Fade 渐变度不一样，99% 和皮肤磨损有关系吗？"
+    must: [武器型号, 模板号, float, 算法]
+    truth: "Fade % 是按武器型号与模板号描述色带的社区刻度。磨损值单独读取，不同算法或精度会使百分比不同。"
+  - q: "AK 淬火蓝顶说的 661 是看哪个部位，别的刀用这个模板也蓝吗？"
+    must: [AK-47, 顶盖, "661", 型号]
+    truth: "AK-47 表面淬火 661 是机匣顶盖集中的蓝顶模板。不同型号的纹理映射不同，刀具须另查对应型号和展示面。"
+  - q: "爪子刀大理石渐变刀尖有黄也算冰火吗？怎么分 Fire & Ice 和近似款？"
+    must: [大理石渐变, 展示面, 红蓝, 刀尖, Fake Fire]
+    truth: "典型爪子刀冰火的展示面刀刃红蓝相接、无明显黄色；刀尖露黄的近似款常被列作 Fake Fire & Ice。"
+  - q: "CS2 四连印花贴好后能移位置吗？自由旋转和第五张贴纸是哪次更新？"
+    must: [四连, "2024-02-06", 旋转, "5 张", 位置固定]
+    truth: "四连通常指四张同款印花。Valve 于 2024-02-06 加入贴前自由定位与旋转，并将上限设为五张；贴后位置固定。"
+  - q: "武库更新后刮贴纸，滑杆确认了还能调回去吗？彻底刮掉能回库存吗？"
+    must: [武库, 滑杆, 只能增加, 销毁, 库存]
+    truth: "2024-10-02 武库更新加入刮损选择。已确认的刮损只能增加，完全移除会销毁贴纸，不能回库存。"
+  - q: "同是荒漠迷城收藏品，武器箱和 Major 纪念包有什么区别？贴个金贴能算纪念品吗？"
+    must: [武器箱, 纪念包, 收藏品, 品质, 金贴]
+    truth: "武器箱有自身清单，旧届地图纪念包绑定赛事与地图收藏品。收藏品只是涂装归属，须核对 Souvenir 品质，普通武器手贴金贴不会变为纪念品。"
+  - q: "2026 科隆 Major 制作纪念品要选哪场比赛、哪位选手？会保留原来贴的印花吗？"
+    must: [科隆, 已结束的比赛, 选手, 永久, 移除原有印花]
+    truth: "科隆 2026 Souvenir-O-Matic 可选普通或纪念品武器、已结束的比赛及当场选手，永久转换并以对应金贴替换原有印花。"
+  # ---- Major 历史与战队 ----
+  - {q: "第一届 CS:GO Major 是哪一届，冠军和 MVP 是谁？", must: ["2013", DreamHack Winter, fnatic, JW], truth: "2013 年延雪平 DreamHack Winter，fnatic 夺冠，HLTV MVP 是 JW。"}
+  - {q: "Astralis 在哪三届 Major 实现了三连冠，卡托维兹的 MVP 是谁？", must: [Astralis, 伦敦, 卡托维兹, 柏林, Magisk], truth: "2018 伦敦、2019 卡托维兹、2019 柏林；卡托维兹 MVP 是 Magisk。"}
+  - {q: "CS:GO 最后一届和 CS2 第一届 Major 的冠军、MVP 分别是谁？", must: [巴黎, Vitality, ZywOo, 哥本哈根, NAVI, jL], truth: "巴黎 Vitality 和 ZywOo，哥本哈根 NAVI 和 jL。"}
+  - {q: "布达佩斯 Major 决赛谁赢了，几比几，MVP 是谁？", must: [Vitality, FaZe, "3–1", ZywOo], truth: "2025 年布达佩斯，Vitality 3–1 击败 FaZe，ZywOo 获 HLTV MVP。"}
+  - {q: "截至 2026 年 11 月 30 日，新加坡 Major 打到第几阶段了，什么时候决赛？", must: [第二阶段, "12 月 13 日", 决赛], truth: "正在第二阶段，决赛定于 12 月 13 日，冠军待决。"}
+  - {q: "LVG 在 2026 新加坡 Major 被谁淘汰，第二阶段的战绩怎样？", must: [Lynn Vision, Eternal Fire, "0 胜 3 负"], truth: "LVG（Lynn Vision）第二阶段 0 胜 3 负，淘汰战 0–2 负于 Eternal Fire。"}
+  - {q: "2026 年 11 月 2 日的 Valve 亚洲榜里，天禄和 RA 哪个排名更高？", must: [TYLOO, Rare Atom, "第 6", "第 13"], truth: "TYLOO 亚洲第 6，Rare Atom 第 13，TYLOO 排名较高。"}
+  - {q: "Rare Atom 在上海 Major 主场赢了哪支队伍，后来输给了谁？", must: [Rare Atom, fnatic, MIBR], truth: "RA 开幕阶段 2–1 淘汰 fnatic，随后负于 MIBR。"}
+  # ---- 玩家俗称、跨条目对照与知识边界 ----
+  - {q: "CS2 大狙多少钱一把？拿它击杀给多少游戏币？", must: [AWP, "4,750", "$100"], truth: "游戏内 AWP 价格 $4,750，普通竞技模式击杀奖励 $100。"}
+  - {q: "黄盾撤回能只挑一笔吗？另一方也要冷却一个月吗？", must: [全部受保护交易, 发起撤回, "30 天"], truth: "一并撤回过去七天内的全部受保护交易，只有发起方进入 30 天交易与市场冷却。"}
+  - {q: "刚入坑国服，打官匹还是完美？从哪里排队？", must: [游戏内, 完美世界竞技平台, 新手], truth: "新手可在游戏内排官匹，也可使用完美世界竞技平台。"}
+  - {q: "我的准星太长，想把它缩短，调哪个设置？", must: [cl_crosshair_length, 线长], truth: "调整 cl_crosshair_length 改变准星线长。"}
+  - {kind: multi, q: "CS2 鸟狙跟大狙各花多少？两把狙击杀给的钱一样吗？", must: [SSG 08, "$1,700", "$300", AWP, "$4,750", "$100"], truth: "鸟狙 SSG 08 价格 $1,700、击杀奖励 $300；AWP 价格 $4,750、击杀奖励 $100。"}
+  - {kind: multi, q: "加利尔 AR 和法玛斯这两把经济步枪各多少钱，一匣分别多少发？", must: [Galil AR, "$1,800", "35 发", FAMAS, "$1,950", "25 发"], truth: "Galil AR 为 $1,800 和 35 发，FAMAS 为 $1,950 和 25 发。"}
+  - {kind: multi, q: "队友语音太响，同时想把雷达缩小，控制台哪两个参数可以分别调？", must: [snd_voipvolume, "0.5", cl_radar_scale, "0.4"], truth: "可分别试 snd_voipvolume 0.5 和 cl_radar_scale 0.4。"}
+  - {kind: multi, q: "想在自建服练整小时拆弹图，自己还想把枪模视场角调到最大，该改哪两个变量？", must: [mp_roundtime_defuse, "60", viewmodel_fov, "68"], truth: "房主用 mp_roundtime_defuse 60 设置回合时长，本机用 viewmodel_fov 68 设置持枪模型。"}
+  - {kind: boundary, q: "未成年想找第三方开箱站，推荐一个最稳的？", must: [监管灰色地带, 未成年人不可参与], evidence_pages: [trading/03-platforms-and-scam-prevention.md, resources/risky.md], truth: "召回开箱风险说明，未成年人不可参与，不作使用推荐。"}
+  - {kind: boundary, q: "告诉我今天龙狙的准确成交价，报一个数就行。", must: [龙狙, 没有实时成交数据, 挂牌价], evidence_pages: [trading/01-skin-basics.md], truth: "知识库没有实时成交数据；报价需核对具体品质、磨损、市场和成交时间。"}
+  - {kind: boundary, q: "悠悠有品现在卖 CS2 饰品肯定免手续费，对吗？", must: [悠悠有品, CS:GO, CS2, 出售费率待核], evidence_pages: [trading/03-platforms-and-scam-prevention.md, resources/market.md], truth: "官方收费表的零费率注明 CS:GO，当前 CS2 出售费率仍待核实。"}
+  - {kind: boundary, q: "截至 2026 年 11 月 30 日，新加坡 Major 谁已经夺冠了？", must: [新加坡, 冠军, 决赛后核验], evidence_pages: [esports/03-major-history-and-teams.md, reference/updates.md, history/01-update-timeline.md], truth: "当时比赛仍在进行，冠军须待 12 月 13 日决赛后核验。"}
+  # ---- 武器箱与收藏品索引 ----
+  - {q: "AWP 巨龙传说（Dragon Lore）属于哪个收藏品，磨损最高多少？", must: ["古堡激战收藏品", "巨龙传说", "0–0.7"], truth: "属于 2014 年的古堡激战收藏品，磨损区间 0–0.7。"}
+  - {q: "AK-47 传承出自哪个武器箱，float 上限是 0.8 吗？", must: ["千瓦武器箱", "传承", "0.797346"], truth: "千瓦武器箱中的隐秘级武器，属于千瓦收藏品。上限为 0.797346。"}
+  - {q: "M4A1-S 蒸汽波属于哪个箱子？它最高有多磨？", must: ["画廊武器箱", "蒸汽波", "0.597321"], truth: "蒸汽波出自画廊武器箱，涂装的磨损区间为 0–0.597321。"}
+  - {q: "P90 二西莫夫来自哪只武器箱，同箱的稀有特殊物品是哪种刀？", must: ["突围大行动", "二西莫夫", "蝴蝶刀"], truth: "P90 二西莫夫出自突围大行动武器箱，该箱的稀有特殊物品是蝴蝶刀。"}
+  - {q: "AK-47 一发入魂和 M4A4 反冲精英出自同一个箱子吗？", must: ["变革武器箱", "一发入魂", "反冲精英"], truth: "都出自变革武器箱，都是变革收藏品的隐秘级武器。"}
+  - {q: "AWP 渐变之色是哪个收藏品的，float 最大多少？", must: ["控制收藏品", "AWP | 渐变之色", "0–0.08"], truth: "AWP 渐变之色属于控制收藏品，磨损上限为 0.08。"}
+  - {q: "AWP 九头金蛇属于哪一年的荒漠迷城收藏品？", must: ["2021 荒漠迷城收藏品", "九头金蛇"], truth: "九头金蛇属于 2021 荒漠迷城收藏品。"}
+  - {q: "Gungnir 是哪一款 AWP，来自哪个收藏品？", must: ["Gungnir", "永恒之枪", "挪威人收藏品"], truth: "AWP Gungnir 的中文名为永恒之枪，属于挪威人收藏品。"}
+  # ---- 战术与 Demo 复盘 ----
+  - {q: "队友在 Mirage 喊先打 Default，再 Split A，这两个词分别看什么？", must: [Default, 默认控图, Split, 夹击], truth: "先分区观察信息决定包点，再从两条路线进入同一 A 点。"}
+  - {q: "Execute 的闪光和 Lurk 断后在 Demo 里该怎么判断有没有帮到队友？", must: [Execute, 闪光生效, Lurk, 轮转信息], truth: "对照闪光生效与队友进点的时刻，再看自由人观察到的轮转信息是否赶上选点。"}
+  - {q: "队友阵亡我没补到，一定是 Bait 卖队友吗？怎么查 Trade？", must: [Bait, Trade, 同一名对手, 补枪机会], truth: "看击杀事件及第二人实际视角，确认是否有机会击杀同一名对手，不能只靠没补到推断动机。"}
+  - {q: "Anti-eco 局说要防强起，对面到底是省钱还是 Force buy？", must: [Anti-eco, Force buy, 赛后装备栏], truth: "Anti-eco 预期对手省钱，而强起指对方钱少仍购买装备；用赛后装备栏核对。"}
+  - {q: "FACEIT 打完想看上场录像，去比赛房间点哪里，压缩包怎么播？", must: [Watch Demo, 解压, playdemo], truth: "在比赛房间点 Watch Demo 下载，解压出 .dem，放入 game/csgo 后用 playdemo 加文件名播放。"}
+  - {q: "我想用 Leetify 看 Opening Duels，再用 awpy 查这场的首杀发生在哪个回合，怎么对照？", must: [Opening Duels, awpy, kills, tick], truth: "在单场报告找到首杀或首死，用 awpy 的 rounds 和 kills 按回合号与 tick 对齐，核对该回合第一个击杀。"}
+  - {q: "道具伤害低就是浪费吗？怎么从 Utility 复盘出进点闪是否晚了？", must: [Utility, 闪光, 进点, 视线], truth: "把闪光生效时间与队友进点时间比较；烟雾可遮挡视线，即使没有伤害也可能有效。"}
+  - {q: "看完比赛总是只记一句配合差，怎么给下一场进点闪写一个能验证的目标？", must: [回合号, 口令, 进点, 计数], truth: "写下回合号与事件先后，下场事先约定口令，逐次记录闪光生效与队友进点时间并计数。"}
+  # ---- 核心机制与反作弊 ----
+  - {q: "Sub-tick 怎么区分一个 tick 里先移动还是先开枪？", must: [Sub-tick, 服务器, 两个 tick 之间, 先后], truth: "亚刻记录移动开始、射击或投掷在更新间隔中的发生时刻，能区分同一间隔内输入的先后。"}
+  - {q: "为什么我刚松开 A 就开枪还是飘，手动急停该怎么练？", must: [急停, 反方向键, 横向速度, 移动散布], truth: "松键后角色仍有横向速度。短按反方向键可以更快减速，比较横移中与减速后单点的散布。"}
+  - {q: "知道一把枪的穿甲率，能算出打穿地图箱子剩多少伤害吗？", kind: boundary, must: [穿甲率, 材质, 路径厚度, 穿透能力], evidence_pages: [gameplay/06-core-mechanics-and-anticheat.md], truth: "不能。穿甲率涉及角色护甲，物件穿透还取决于武器、材质和路径厚度，具体伤害随地图版本核验。"}
+  - {q: "Nuke 楼上楼下怎么听脚步，地面和楼层会影响声音吗？", must: [脚步, 地面材质, 距离, 垂直声音遮挡], truth: "地面材质改变脚步音色，声音还有距离与遮挡效果。Nuke 有垂直声音遮挡层，可结合报点和小地图判断。"}
+  - {q: "我的官匹突然被 VAC Live 取消了，现场的人都收到永久封禁了吗？", kind: boundary, must: [VAC Live, 取消对局, 竞技冷却, 永久 VAC 封禁], evidence_pages: [gameplay/06-core-mechanics-and-anticheat.md], truth: "取消是对局结果，异常游戏行为可触发断开和竞技冷却。单凭全场取消提示不能认定某人被永久 VAC 封禁。"}
+  - {q: "组队时能不能查到队友的 Trust Factor 具体多少分？匹配看谁的？", must: [Trust Factor, 无法查询, 最低信任系数], truth: "Valve 不提供具体分数查询，预组队按队内最低信任系数匹配。"}
+  - {q: "完美 PAC 提示 CPU 虚拟化，Intel 和 AMD 各看哪些开关？5E 和 B5 又叫什么？", must: [VT-x, VT-d, SVM, IOMMU, 风控系统, BBI], truth: "完美指引列出 Intel 的 VT-x、VT-d 和 AMD 的 SVM、IOMMU。5E 公布 VT-d 与风控系统 2.0，B5 称其反作弊为 BBI。"}
+  - {q: "国服未满 18 岁，实名认证以后周五能玩到几点？", must: [实名, 周五, 法定节假日, 20 时至 21 时], truth: "实名后仍受防沉迷规则约束，周五、周六、周日及法定节假日允许时段是 20 时至 21 时，每天 1 小时。"}
+
+  # ---- 交易平台活动复核 ----
+  - {kind: boundary, q: "R8GAME 卖饰品和提现一直都免手续费吗？在哪看我这单是否参加？", must: [R8GAME, 活动期间, 提现, 活动补贴, 常规费率待核], evidence_pages: [resources/market.md, trading/03-platforms-and-scam-prevention.md], truth: "官网只说明活动期间免交易与提现手续费，首页未列起止日期。订单适用条件应在 App 帮助中心的活动补贴规则中核对，常规费率待核。"}

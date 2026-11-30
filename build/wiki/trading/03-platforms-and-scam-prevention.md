@@ -1,27 +1,43 @@
 # 交易平台选择与防骗指南
 
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
+<aside class="article-disclaimer" aria-label="风险提示"><strong>风险提示</strong> 费率以各平台官网实时公示为准；不构成投资或使用推荐。</aside>
+
 > 费率会随活动变动，下表为 2026-11-30 核验口径，**使用前请到官网确认**。未能核实的标「待核」。
+
+
+```mermaid
+flowchart TD
+    A[选择交易平台] --> B[核对卖家费率]
+    B --> C[核对提现费与活动条件]
+    C --> D[确认官方域名和账号安全]
+    D --> E{出现私聊、外链或解冻费?}
+    E -->|是| F[停止操作并保留证据]
+    E -->|否| G[在平台内完成交易]
+```
 
 ## 国内平台对比 { #section-1 }
 | 平台 | 出售手续费 | 提现 | 特点 |
 |---|---|---|---|
 | 网易 BUFF（`buff.163.com`） | 1.5%（由 2.5% 下调） | 约 1%，单笔上限 5 万元 | 用户最多、流通性最强；求购、还价、印花搜枪、租赁 |
-| 悠悠有品（`youpin898.com`） | 当前 CS2 出售费率待核，官网收费页仅注明 CS:GO 为 0% | 收费页列 1%，最低 2 元，按元向上取整 | 提供买卖与租赁。[官网收费页](https://h5.youpin898.com/pc/chargeStandard.html) |
+| 悠悠有品（`youpin898.com`） | 当前 CS2 出售费率待核，官网收费表的 0% 仅列在 CS:GO 项下 | 无生效日期的收费表列 1%，最低 2 元，按元向上取整。求购账户另有条款，见表下说明 | 提供买卖与租赁。[官网收费表](https://h5.youpin898.com/pc/chargeStandard.html) |
 | C5GAME（`c5game.com`） | 基础 1%，出售会员 VIP 五折、SVIP 免交易费 | 余额提现 1%，最低 1 元，按元向上取整 | 提前将订单资金转为余额另有规则。[交易规则](https://www.c5game.com/wiki/541578202.html) · [提现规则](https://www.c5game.com/help/542383255) |
 | IGXE（`igxe.cn`） | 0.6% | 约 0.8% | 老牌；2025 年并入麦壹盾体系 |
-| R8game（`r8game.com`） | 宣传 0 费率（以官网为准） | 待核 | 主打低成本 |
+| R8GAME（原 RUSH 交易平台） | 官网说明活动期间免交易手续费 | 同一活动期间免提现手续费 | 首页未列活动起止日期，常规费率待核。具体订单的适用条件见 App「帮助中心 → 活动补贴」。[官网活动说明](https://r8game.com/) · [服务协议第 8 节](https://r8game.com/article?name=fwxy) |
+
+**悠悠有品的求购账户可以提现吗？** 2024-09-23 版《出售业务服务协议》第 3.6.3.6 条区分两类资金。从其他平台充值进入求购账户的金额可提至本人账户，免提现费，最低提现金额 10 元。从钱包余额转入的金额只能转回钱包。该版本第 3.6.2.4 条另列买家赠送饰品的服务费（2%，单笔最高 500 元）。核对当期普通出售的卖家手续费时，应查看对应业务在平台网站或 App 的收费公示。[出售业务服务协议](https://protocol.youpin898.com/youpin/youpin-sysconfig/uu898_20250311170749_29.html) · [用户协议「资费政策」](https://h5.youpin898.com/pc/userProtocol.html)
 
 ### 怎么选
 - **追求流通速度、功能全**：BUFF。
 - **想租赁（出租闲置/低成本体验）**：悠悠有品。
-- **在意成本、愿比价**：对比 IGXE、C5GAME、R8game。
+- **比较卖出后实际能拿到多少钱**：分别核对订单出售手续费和余额提现费，再确认活动是否适用于该笔交易。
 
 ## 海外平台（了解为主） { #section-2 }
 | 平台 | 卖家费率 | 备注 |
 |---|---|---|
 | Skinport | 8%（≥€1000 为 6%；私下交易 2%）；买家 0% | 德国 P2P 商城；提现不收平台费 |
 | CSFloat | 2%；提现 0.5%–2.5%（随累计成交递减） | 以 float 数据库见长 |
-| HaloSkins | 标准 3%（促销常 1%）；买家 0% | 与 C5GAME 库存打通；提现以加密货币为主 |
+| HaloSkins | 服务费按交易情形收取，费率见官网首页或 App 当期公示 | 官网曾列五月出售费率活动。核对当前订单时请查看适用于该笔交易的费率。[服务条款第 5.3 节](https://www.haloskins.com/es/protocol/Terms_Of_Use) |
 | DMarket | CS2 出售通常为 2%–10%，按流动性浮动，部分饰品有优惠 | 置换费另计，为 2.5%。[官方费率表](https://support.dmarket.com/hc/en-us/articles/25141430592401-DMarket-Fees) |
 
 对国内用户，海外平台存在**支付渠道、跨境合规、售后响应**三重门槛。
@@ -61,13 +77,8 @@
 - [悠悠有品](https://www.youpin898.com) — 提供 CS2 饰品买卖与租赁的国内平台
 - [C5GAME](https://www.c5game.com) — 老牌国产饰品交易所，生态齐全
 - [IGXE](https://www.igxe.cn) — 老牌交易所，2025 年并入麦壹盾体系
-- [R8game](https://www.r8game.com) — 主打零手续费卖点的饰品交易所
+- [R8game](https://r8game.com) — 提供 CS2 饰品买卖的第三方平台
 - [Skinport](https://skinport.com) — 德国 Peer-to-Peer 饰品市场（2019 年创立）
 - [CSFloat](https://csfloat.com) — 以磨损值（Float）数据库见长的 P2P 市场（前身 Swap.gg）
-- [HaloSkins](https://haloskins.com) — 香港主体运营的国际 CS2 饰品市场，主推低价与 API 生态
+- [HaloSkins](https://haloskins.com) — 提供 CS2 饰品市场与开发者 API 的第三方平台
 - [DMarket](https://www.dmarket.com) — 跨游戏（CS2/Dota2/Rust 等）饰品市场
-
----
-*核验日期：2026-11-30 · 置信度：medium · 易变性：high*
-
-> 费率以各平台官网实时公示为准；不构成投资或使用推荐。

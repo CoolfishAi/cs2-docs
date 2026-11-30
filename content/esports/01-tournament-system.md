@@ -12,6 +12,18 @@ related_resources: [res-counter-strike-net, res-liquipedia-net-counterstrike, re
 
 # 赛事体系：Major、VRS 与主要赛事方
 
+
+```mermaid
+flowchart LR
+    A[赛事入口] --> B{想了解什么?}
+    B -->|赛制与晋级| C[Major 赛制]
+    B -->|队伍实力| D[VRS 排名]
+    B -->|观赛日程| E[赛事方与官方公告]
+    C --> F[阶段 → 对阵 → 晋级]
+    D --> G[排名快照与地区榜]
+    E --> H[核对时间、赛果与来源]
+```
+
 ## Major 是什么
 Major 是 **Valve 官方认证**的最高级 CS 赛事，由 Valve 授权第三方赛事公司承办，奖金与声望都在金字塔顶端。
 
@@ -19,11 +31,11 @@ Major 是 **Valve 官方认证**的最高级 CS 赛事，由 Valve 授权第三�
 | 届次 | 承办 / 地点 | 时间 | 备注 |
 |---|---|---|---|
 | 上海 Major | 完美世界，上海 | 2024-11 至 2024-12 | 奖金池 125 万美元；CS 赛事首次落地中国内地 |
-| 布达佩斯 Major | StarLadder，布达佩斯 | 2025 年末 | |
+| 布达佩斯 Major | StarLadder，布达佩斯 | 2025-12-14 总决赛 | Vitality 3–1 击败 FaZe 夺冠 |
 | IEM Cologne Major 2026 | ESL，科隆 | 2026-06（总决赛 06-21） | Falcons 3–0 FURIA 夺冠 |
 | PGL Major Singapore 2026 | PGL，新加坡 Kallang | 2026-11-24 至 2026-12-13 | 季后赛 12-10 至 12-13 在 Singapore Indoor Stadium；截至 2026-11-30 进行中 |
 
-> 旧版《全景梳理》3.1 漏了 2026 年 6 月的科隆 Major，已补。
+历届冠军、HLTV MVP 以及 CS2 各届决赛比分见 [Major 历史与战队档案](03-major-history-and-teams.md)。[Valve 布达佩斯冠军公告](https://steamcommunity.com/games/CSGO/announcements/detail/500593045099512826)
 
 ## Major 赛制（当前口径）
 - 共 **32 支队伍**，通过 **Valve 区域排名（VRS）** 直接受邀；原有的区域预选（MRQ/RMR）体系已被取代（Liquipedia 口径，需按当届规则复核）。

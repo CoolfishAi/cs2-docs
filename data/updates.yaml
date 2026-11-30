@@ -25,35 +25,35 @@ milestones:
     title: "军备竞赛更新（A Call to Arms）"
     category: 内容与饰品
     summary: "回归经典军备竞赛模式，推出 CS2 首个官方武器箱（千瓦武器箱 Kilowatt Case）及廓尔喀弯刀（Kukri Knife）。"
-    impact: "补齐休闲模式与 CS2 原生武器箱生态，新增 Zeus x27 皮肤支持。"
-    sources: [blog.counter-strike.net, esports.gg]
-    confidence: medium
+    impact: "新增 Zeus x27 皮肤支持。印花可自由调整粘贴位置与角度，每件武器最多可贴 5 张。"
+    sources: ["https://steamcommunity.com/games/CSGO/announcements/detail/4064004264605234736"]
+    confidence: high
 
   - id: upd-2024-03
     date: "2024-03"
     title: "PGL 哥本哈根 Major（CS2 首届 Major）"
     category: 赛事
     summary: "CS2 时代第一届 Valve 官方 Major 在丹麦哥本哈根举行。"
-    impact: "Natus Vincere（NAVI）夺得 CS2 首个 Major 冠军。"
-    sources: [hltv.org, liquipedia.net]
+    impact: "3 月 31 日 Natus Vincere（NAVI）以 2–1 击败 FaZe Clan，夺得 CS2 首个 Major 冠军，jL 获评 HLTV MVP。"
+    sources: ["https://navi.gg/en/publications/navi-pgl-major-copenhagen-champions", "https://www.hltv.org/news/38667/jl-claims-pgl-major-copenhagen-mvp-award"]
     confidence: high
 
   - id: upd-2024-10-02
     date: "2024-10-02"
     title: "武库更新（The Armory）"
     category: 内容与饰品
-    summary: "推出武库通行证与武库商店，首次引入武器挂件（Charms）、新收藏品以及印花自由位置/旋转调整。"
+    summary: "推出武库通行证与武库商店，引入武器挂件（Charms）及新收藏品。印花刮擦界面新增滑杆，可预览刮擦程度再确认。"
     impact: "建立任务积分兑换饰品的新循环，显著丰富饰品外观组合。"
-    sources: [blog.counter-strike.net, esports.gg]
-    confidence: medium
+    sources: ["https://steamcommunity.com/games/CSGO/announcements/detail/4674264042199559951"]
+    confidence: high
 
   - id: upd-2024-11
     date: "2024-11 至 2024-12"
     title: "完美世界上海 Major"
     category: 赛事
     summary: "完美世界在上海举办 Major，奖金池 125 万美元，为 CS Major 首次落地中国内地。"
-    impact: "Team Spirit 夺冠；中国市场与观赛热度创里程碑。"
-    sources: [pwesports.cn, esports.gg]
+    impact: "12 月 15 日 Team Spirit 以 2–1 击败 FaZe Clan 夺冠，donk 获评 HLTV MVP。"
+    sources: ["https://www.csgo.com.cn/article/details/20241216/225790.html", "https://www.hltv.org/news/40566/donk-becomes-youngest-and-highest-rated-major-mvp-in-shanghai"]
     confidence: high
 
   - id: upd-2025-01-28
@@ -67,12 +67,12 @@ milestones:
 
   - id: upd-2025-06
     date: "2025-06"
-    title: "2025 奥斯汀 Major（年末布达佩斯 Major）"
+    title: "BLAST.tv 奥斯汀 Major"
     category: 赛事
-    summary: "2025 年年中举行 BLAST.tv 奥斯汀 Major（Team Vitality 夺冠）；随后 2025 年末由 StarLadder 在布达佩斯承办另一届 Major。"
-    impact: "正式步入一年双 Major 与 VRS 排名直邀格局。"
-    sources: [esports.gg, hltv.org]
-    confidence: medium
+    summary: "2025 年 6 月 22 日，Team Vitality 在奥斯汀 Major 决赛以 2–1 击败 The MongolZ。"
+    impact: "Vitality 取得队史第二冠，ZywOo 继 2023 年巴黎后再获 HLTV Major MVP。"
+    sources: ["https://blast.tv/cs/news/blasttv-austin-major-final-recap", "https://www.hltv.org/players/mvp"]
+    confidence: high
 
   - id: upd-2025-07-16
     date: "2025-07-16"
@@ -92,6 +92,15 @@ milestones:
     sources: [reddit.com, dmarket.com]
     confidence: medium
 
+  - id: upd-2025-12-14
+    date: "2025-12-14"
+    title: "StarLadder 布达佩斯 Major"
+    category: 赛事
+    summary: "Team Vitality 在 Major 首场 Bo5 总决赛以 3–1 击败 FaZe Clan，继奥斯汀后连夺两冠。"
+    impact: "布达佩斯是 Vitality 队史第三个 Major 冠军，也是 ZywOo 第三次获评 HLTV Major MVP。"
+    sources: ["https://steamcommunity.com/games/CSGO/announcements/detail/500593045099512826", "https://www.hltv.org/news/43450/zywoo-earns-historic-third-major-mvp-at-starladder-budapest"]
+    confidence: high
+
   - id: upd-2026-01-21
     date: "2026-01-21"
     title: "Premier 第 4 赛季与 SMG 降价调整"
@@ -110,20 +119,38 @@ milestones:
     sources: [csguess.com]
     confidence: medium
 
+  - id: upd-2026-06-21
+    date: "2026-06-21"
+    title: "IEM Cologne 科隆 Major"
+    category: 赛事
+    summary: "Team Falcons 在科隆 Major 总决赛以 3–0 击败 FURIA，夺得队史首冠。"
+    impact: "双方俱乐部首次打进 Major 总决赛，m0NESY 获评 HLTV MVP。"
+    sources: ["https://eslfaceitgroup.com/press/intel-extreme-masters-cologne-2026-major-breaks-records-as-the-most-watched-counter-strike-tournament-of-all-time/", "https://www.hltv.org/news/44973/m0nesy-clinches-iem-cologne-major-2026-mvp"]
+    confidence: high
+
   - id: upd-2026-07-08
     date: "2026-07-08"
-    title: "Premier 第 5 赛季、C4 冲击波重做与科隆 Major"
+    title: "Premier 第 5 赛季与 C4 冲击波重做"
     category: 竞技与机制
-    summary: "4 月 Cache 重制回归普通匹配，6 月 IEM 科隆 Major（Falcons 3–0 FURIA 夺冠）；7 月 8 日 Premier S5 由 Cache 替换 Overpass，C4 爆炸重做为受墙体阻挡的空间冲击波并新增血条存活预览。"
+    summary: "4 月 Cache 重制回归普通匹配，7 月 8 日 Premier S5 由 Cache 替换 Overpass，C4 爆炸重做为受墙体阻挡的空间冲击波并新增血条存活预览。"
     impact: "26 年来首次根本性改动炸弹物理伤害传播方式，残局保枪站位判断彻底改变。"
     sources: [hltv.org, vstreet.gg, csguess.com]
     confidence: medium
 
   - id: upd-2026-11
     date: "2026-09-22 至 2026-11"
-    title: "Rush Hour 更新、古堡回归与新加坡 Major"
+    title: "Rush Hour 更新、古堡回归与 Major Hub 上线"
     category: 玩法与赛事
-    summary: "9 月 22 日推出 3v3 快节奏模式 Rush 并改版 Premier 选图；11 月上线 PGL 新加坡 Major Hub（11-24 至 12-13 进行中），Cobblestone 调整后回归匹配池。"
+    summary: "9 月 22 日推出 3v3 快节奏模式 Rush 并改版 Premier 选图；11 月上线 PGL 新加坡 Major Hub，Cobblestone 调整后回归匹配池。"
     impact: "扩展轻量化 3v3 竞技模式，传统老图古堡激战重新进入玩家视野。"
     sources: [counter-strike.net]
     confidence: medium
+
+  - id: upd-2026-11-24
+    date: "2026-11-24 至 2026-12-13"
+    title: "PGL 新加坡 Major"
+    category: 赛事
+    summary: "截至 2026-11-30 比赛进入第二阶段。Lynn Vision（LVG）在第一阶段 3 胜 2 负晋级，11 月 29 日以 0–2 负于 Eternal Fire，第二阶段 0 胜 3 负出局。"
+    impact: "12 月 10–13 日在新加坡室内体育馆举行季后赛。冠军、亚军及 HLTV MVP 待 12 月 13 日决赛后核验。"
+    sources: ["https://www.pglesports.com/cs2/pgl-major-singapore-2026/", "https://www.hltv.org/news/46095/eternal-fire-eliminate-lynn-vision-from-pgl-major-singapore"]
+    confidence: high

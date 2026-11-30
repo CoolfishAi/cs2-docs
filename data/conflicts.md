@@ -5,9 +5,11 @@
 ## 悠悠有品 (`res-youpin898-com`) · 字段 `key_params`
 - **条目集docx**：卖家 0 费率；提现手续费 1%（单笔 10 元至 2 万元）
 - **清单xlsx**：卖家 0 费率；提现约 1%；租赁供需撮合
-- **核查结果（2026-11-30，needs_review）**：官网收费页写明 CS:GO 交易服务费 0%，提现服务费 1%（最低 2 元、按元向上取整）。页面未标生效日期或列出 CS2 当前出售费率。
+- **核查结果（2026-11-30，needs_review）**：当前 CS2 出售费率待核。官网收费表的 0% 仅列在 CS:GO 项下。该表另列提现费 1%（最低 2 元、按元向上取整），未注明生效日期。2024-09-23 版出售协议第 3.6.3.6 条另列求购账户规则：从其他平台充值进入的可提现金额免提现费，最低提现金额 10 元；从钱包余额转入的资金只能转回钱包。
 - [一手来源 1](https://www.youpin898.com/)
 - [一手来源 2](https://h5.youpin898.com/pc/chargeStandard.html)
+- [一手来源 3](https://h5.youpin898.com/pc/userProtocol.html)
+- [一手来源 4](https://protocol.youpin898.com/youpin/youpin-sysconfig/uu898_20250311170749_29.html)
 
 ## C5GAME (`res-c5game-com`) · 字段 `key_params`
 - **条目集docx**：交易佣金 1%（SVIP 免费）；提现手续费 0.9%
@@ -23,6 +25,10 @@
 ## R8game (`res-r8game-com`) · 字段 `key_params`
 - **条目集docx**：平台零费率（以官网公示为准）
 - **清单xlsx**：宣传卖家 0 费率，以官网实时公示为准
+- **核查结果（2026-11-30，needs_review）**：R8GAME 官网说明活动期间免交易和提现手续费，细则见 App「帮助中心 → 活动补贴」。首页未列活动起止日期，当前订单是否适用及活动外常规费率待核。
+- [一手来源 1](https://r8game.com/)
+- [一手来源 2](https://r8game.com/article?name=fwxy)
+- [一手来源 3](https://apps.apple.com/cn/app/id6499511013)
 
 ## Skinport (`res-skinport-com`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准；支持多币种法币支付
@@ -31,6 +37,9 @@
 ## CS.Money (`res-cs-money`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准；Trade Bot 自动撮合
 - **清单xlsx**：置换价已含手续费口径，具体以官网为准
+- **核查结果（2026-11-30，verified）**：Trade 模式的置换报价包含佣金。Market 模式出售单价低于 1000 美元收 5%（最低 0.01 美元），达到 1000 美元收 3%。
+- [一手来源 1](https://cs.money/)
+- [一手来源 2](https://cs.money/tos/)
 
 ## DMarket (`res-dmarket-com`) · 字段 `key_params`
 - **条目集docx**：佣金约 1%–5%（官网口径）；支持 PayPal/Skrill/银行卡/加密货币
@@ -53,6 +62,9 @@
 ## CSFloat (`res-csfloat-com`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准；提供市集与检验服务
 - **清单xlsx**：卖家费率 2% + 提现 0.5%-2.5%（据官方 FAQ，2026-10 第三方整理）；款项约 8 天后可提
+- **核查结果（2026-11-30，verified）**：出售费 2%，提现费按累计销售额计收，范围为 0.5%–2.5%。饰品交付后约 8 天记入平台余额，提现到账时间另按渠道计算。
+- [一手来源 1](https://csfloat.com/sell)
+- [一手来源 2](https://csfloat.com/faq)
 
 ## Tradeit (`res-tradeit-gg`) · 字段 `key_params`
 - **条目集docx**：佣金以官网公示为准；Trade Bot 撮合
@@ -61,6 +73,9 @@
 ## HaloSkins (`res-haloskins-com`) · 字段 `key_params`
 - **条目集docx**：买家 0 佣金；卖家佣金约 1%–3%（第三方评测口径，以官网公示为准）；提现以加密货币渠道为主；在售 50 万+ 件口径
 - **清单xlsx**：自称在售饰品 350 万+、低于 Steam 市场价 40%+；运营主体为香港 Infinite Frontier 等公司
+- **核查结果（2026-11-30，verified）**：平台条款第 5.3 条约定，服务费按交易情形收取，费率在官网首页或应用内公示。
+- [一手来源 1](https://www.haloskins.com/zh-CN)
+- [一手来源 2](https://www.haloskins.com/es/protocol/Terms_Of_Use)
 
 ## CSMarketCap (`res-csmarketcap-com`) · 字段 `key_params`
 - **条目集docx**：全市场市值、销量与价格指数；总市值约 49.4 亿美元（2026.11 口径）
@@ -73,6 +88,9 @@
 ## SteamDB (`res-steamdb-info`) · 字段 `key_params`
 - **条目集docx**：覆盖全 Steam 商店；CS2 更新与 Depot 变更记录
 - **清单xlsx**：覆盖全 Steam；非官方
+- **核查结果（2026-11-30，verified）**：独立维护的 Steam 数据库，提供 CS2 更新历史、构建号和文件变更。
+- [一手来源 1](https://steamdb.info/)
+- [一手来源 2](https://steamdb.info/patchnotes/26598758/)
 
 ## steam.tools (`res-steam-tools`) · 字段 `key_params`
 - **条目集docx**：基于 Steam 市场公开数据
@@ -96,6 +114,9 @@
 ## 完美对战平台官网 (`res-pvp-wanmei-com`) · 字段 `key_params`
 - **条目集docx**：128 tick 服务器；PAC 反作弊；WE Rating 评价体系；会员约 19 元/月（2026.11 口径）
 - **清单xlsx**：128tick+PAC 反作弊+WE Rating 评分；2025-10 起针对 DMA 外挂要求 BIOS 开启 CPU 虚拟化；2023-09 起关闭大会员等付费渠道（2026-11 第三方整理口径）
+- **核查结果（2026-11-30，verified）**：官网介绍平台自有的 128 tick 服务器、PAC 反作弊与 WE Rating。原大会员、通行证及商城道具付费通道已关闭。2025-10-29 的帮助文档说明，收到指定提示的玩家需按指引启用 CPU 虚拟化。
+- [一手来源 1](https://pvp.wanmei.com/?game=cs)
+- [一手来源 2](https://pvp.wanmei.com/csgo/question/detail?id=29&page=1)
 
 ## Valve 开发者社区（VDC） (`res-developer-valvesoftware-com`) · 字段 `key_params`
 - **条目集docx**：官方 Wiki 形式维护
@@ -112,6 +133,9 @@
 ## FACEIT (`res-faceit-com`) · 字段 `key_params`
 - **条目集docx**：服务器 128 tick；FACEIT AC 反作弊；免费 + Premium 订阅
 - **清单xlsx**：约 3400 万注册用户；Elo 1-10 级+Challenger；内核级 FACEIT AC；128-tick 服务器；Plus 约 $6.99/月、Premium 约 $10.99/月（2026-08 第三方整理）
+- **核查结果（2026-11-30，verified）**：免费匹配使用 FACEIT Anti-Cheat。CS2 的 Elo 对应 1–10 级，10 级中排名前 1000 的玩家可获得 Challenger。
+- [一手来源 1](https://www.faceit.com/en)
+- [一手来源 2](https://support.faceit.com/hc/en-us/articles/10525200579740-FACEIT-CS2-Elo-and-skill-levels)
 
 ## HLTV (`res-hltv-org`) · 字段 `key_params`
 - **条目集docx**：月访问约 2600 万（2026.11 口径）；世界排名体系
@@ -136,6 +160,8 @@
 ## csstats.gg (`res-csstats-gg`) · 字段 `key_params`
 - **条目集docx**：收录 2.5 亿+ 对局（2026.11 口径）
 - **清单xlsx**：4.12 亿+ 局、4510 万+ 玩家、570 万+ VAC 封禁追踪（2026-11 核验）；旧域名 csgostats.gg 同属该服务
+- **核查结果（2026-11-30，verified）**：首页自报累计处理约 4.121 亿局、记录约 4510 万玩家、跟踪约 570 万次 VAC 封禁（2026-11-30 快照）
+- [一手来源 1](https://csstats.gg/)
 
 ## CS Demo Manager (`res-github-com-akiver-cs-demo-manager`) · 字段 `key_params`
 - **条目集docx**：Windows/macOS/Linux；开源项目

@@ -12,6 +12,16 @@ related_resources: [res-counter-strike-net, res-leetify-com, res-prosettings-net
 
 # 段位（Premier）、地图与设置
 
+
+```mermaid
+flowchart LR
+    A[Premier / CS Rating] --> B[理解分段与胜分]
+    B --> C[查看 Active Duty 地图池]
+    C --> D[选择一张地图学习]
+    D --> E[记报点、练道具、看数据]
+    E --> F[再扩展下一张地图]
+```
+
 ## Premier 与 CS Rating
 Premier（优先模式）使用 **CS Rating** 数值而不是传统段位。分数按颜色分档（社区口径）：
 
