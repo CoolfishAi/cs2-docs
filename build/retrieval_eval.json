@@ -1,0 +1,1717 @@
+{
+  "question_count": 70,
+  "document_count": 461,
+  "k": 3,
+  "coverable": 70,
+  "corpus_sha256": "7b24b454c72658dd03891ec4de4553c5caf4bc1209162b72a21f756021b23398",
+  "questions_sha256": "bb9799106950f07ce75cd7d009eee1b1d19dc7e9b24428daa9505318fc524757",
+  "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
+  "metrics": {
+    "tfidf": {
+      "hit_at_1": 49,
+      "hit_at_k": 64,
+      "hit_rate_at_k": 0.9142857142857143,
+      "mrr_at_k": 0.8
+    },
+    "bge": {
+      "hit_at_1": 56,
+      "hit_at_k": 66,
+      "hit_rate_at_k": 0.9428571428571428,
+      "mrr_at_k": 0.8666666666666666
+    }
+  },
+  "results": [
+    {
+      "q": "CS2 的竞技赛制是什么，多少分赢？",
+      "must": [
+        "mr12",
+        "13"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "kb-trade-001#1",
+          "kb-newbie-001#1",
+          "kb-newbie-001#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "res-cs-asia-championships-cac",
+          "term-Major",
+          "kb-newbie-001#4"
+        ]
+      }
+    },
+    {
+      "q": "手枪局每人起手多少钱？",
+      "must": [
+        "800",
+        "手枪局"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-手枪局",
+          "kb-newbie-002#2",
+          "kb-newbie-002#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-手枪局",
+          "kb-newbie-002#2",
+          "wpn-p250"
+        ]
+      }
+    },
+    {
+      "q": "连败补偿最高多少？",
+      "must": [
+        "3400",
+        "连败"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "kb-trade-003#7",
+          "kb-newbie-002#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "term-Rating",
+          "term-破损不堪"
+        ]
+      }
+    },
+    {
+      "q": "赢一局后连败补偿会清零吗？",
+      "must": [
+        "下降一档"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "kb-newbie-002#3",
+          "kb-newbie-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "term-Bo1",
+          "kb-newbie-002#3"
+        ]
+      }
+    },
+    {
+      "q": "用 AWP 击杀一个人奖励多少钱？",
+      "must": [
+        "awp",
+        "100"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-awp",
+          "kb-newbie-002#4",
+          "res-github-com-pnxenopoulos-awpy"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-awp",
+          "kb-newbie-002#4",
+          "wpn-negev"
+        ]
+      }
+    },
+    {
+      "q": "什么是 Eco 局？",
+      "must": [
+        "eco",
+        "存钱"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "wpn-p250",
+          "term-Eco",
+          "res-pro-eslgaming-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-Eco",
+          "kb-newbie-002#7",
+          "res-csfloat-com"
+        ]
+      }
+    },
+    {
+      "q": "炸弹爆炸获胜每人拿多少钱？",
+      "must": [
+        "3500"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#3",
+          "term-C4 冲击波",
+          "fact-c4-blast-rework"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "util-he",
+          "term-手枪局",
+          "util-incendiary"
+        ]
+      }
+    },
+    {
+      "q": "Premier 分数蓝色是多少分？",
+      "must": [
+        "10,000",
+        "蓝"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "term-Premier",
+          "term-CS Rating",
+          "kb-newbie-003#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-CS Rating",
+          "kb-newbie-003#1",
+          "term-Premier"
+        ]
+      }
+    },
+    {
+      "q": "国内玩家怎么开始玩 CS2？",
+      "must": [
+        "完美",
+        "steam"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-001#3",
+          "kb-newbie-001#1",
+          "kb-newbie-001#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-001#3",
+          "kb-newbie-001#1",
+          "kb-newbie-001#5"
+        ]
+      }
+    },
+    {
+      "q": "完美平台还收费吗？有大会员吗？",
+      "must": [
+        "免费",
+        "完美"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-wanmei-free",
+          "res-pvp-wanmei-com",
+          "kb-newbie-001#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-wanmei-free",
+          "res-pwesports-cn-app",
+          "res-pvp-wanmei-com"
+        ]
+      }
+    },
+    {
+      "q": "新手练枪用哪个创意工坊地图？",
+      "must": [
+        "aim_botz"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-steamcommunity-com-app-730-workshop-aim-botz",
+          "kb-newbie-001#5",
+          "res-steamcommunity-com-app-730-workshop"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-steamcommunity-com-app-730-workshop-aim-botz",
+          "res-steamcommunity-com-app-730-workshop",
+          "kb-newbie-001#5"
+        ]
+      }
+    },
+    {
+      "q": "怎么调准星？",
+      "must": [
+        "crashz"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-准星码",
+          "res-steamcommunity-com-crashz",
+          "kb-newbie-001#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-准星码",
+          "res-steamcommunity-com-crashz",
+          "kb-newbie-003#4"
+        ]
+      }
+    },
+    {
+      "q": "现在的竞技地图池有哪些？",
+      "must": [
+        "anubis",
+        "mirage"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "kb-gameplay-002#0",
+          "term-Active Duty",
+          "fact-map-rotation-history"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-map-pool",
+          "term-Active Duty",
+          "kb-gameplay-002#0"
+        ]
+      }
+    },
+    {
+      "q": "Cache 地图什么时候回来的？",
+      "must": [
+        "cache",
+        "overpass"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-esports-002#6",
+          "fact-map-pool",
+          "kb-gameplay-001#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-map-pool",
+          "fact-map-rotation-history",
+          "kb-gameplay-002#0"
+        ]
+      }
+    },
+    {
+      "q": "FACEIT 适合谁？",
+      "must": [
+        "faceit",
+        "进阶"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "res-faceit-com-faceit",
+          "res-faceit-com-faceit-api",
+          "res-faceit-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "res-faceit-com",
+          "res-faceit-com-faceit-api",
+          "res-faceit-com-faceit"
+        ]
+      }
+    },
+    {
+      "q": "磨损值 float 的五个档位范围？",
+      "must": [
+        "0.07",
+        "0.15",
+        "0.38",
+        "0.45"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-Float",
+          "kb-trade-001#3",
+          "term-略有磨损"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-Float",
+          "kb-trade-001#3",
+          "term-略有磨损"
+        ]
+      }
+    },
+    {
+      "q": "崭新出厂对应的 float 范围？",
+      "must": [
+        "崭新出厂",
+        "0.07"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-崭新出厂",
+          "term-Float",
+          "kb-trade-001#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-崭新出厂",
+          "term-Float",
+          "kb-trade-001#3"
+        ]
+      }
+    },
+    {
+      "q": "什么是模板号（paint seed）？",
+      "must": [
+        "模板号",
+        "图案"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-模板号",
+          "kb-trade-001#2",
+          "vrs-americas-12"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-模板号",
+          "kb-trade-001#8",
+          "term-StatTrak"
+        ]
+      }
+    },
+    {
+      "q": "2025年10月的合成更新是什么？",
+      "must": [
+        "5 件",
+        "刀"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#5",
+          "kb-history-001#0",
+          "kb-trade-001#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-以旧换新",
+          "kb-history-001#0",
+          "kb-trade-001#5"
+        ]
+      }
+    },
+    {
+      "q": "成交前的三查是哪三查？",
+      "must": [
+        "三查",
+        "印花"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#6",
+          "kb-trade-003#3",
+          "kb-trade-001#2"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#3",
+          "kb-trade-001#6",
+          "kb-trade-003#0"
+        ]
+      }
+    },
+    {
+      "q": "什么是检视链接？",
+      "must": [
+        "检视链接",
+        "steam://"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-检视链接",
+          "res-cs-trade",
+          "kb-trade-001#8"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-检视链接",
+          "res-cs-trade",
+          "res-youpin898-com-2d-3d"
+        ]
+      }
+    },
+    {
+      "q": "Steam 社区市场手续费多少，能提现吗？",
+      "must": [
+        "15%",
+        "不可提现"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "kb-trade-002#1",
+          "kb-trade-003#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "kb-trade-003#7",
+          "kb-trade-002#1"
+        ]
+      }
+    },
+    {
+      "q": "黄盾是什么？",
+      "must": [
+        "黄盾",
+        "7 天"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "kb-esports-002#6",
+          "kb-esports-001#1",
+          "kb-newbie-001#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "res-igxe-cn",
+          "kb-trade-002#2"
+        ]
+      }
+    },
+    {
+      "q": "撤回交易有什么代价？",
+      "must": [
+        "30 天",
+        "撤回"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "kb-trade-002#6",
+          "fact-steam-trade-protection"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "term-担保交易",
+          "term-搬砖"
+        ]
+      }
+    },
+    {
+      "q": "新设备登录后多久不能交易？",
+      "must": [
+        "7 天",
+        "新设备"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-002#3",
+          "fact-steam-guard-limits",
+          "kb-trade-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "fact-steam-trade-protection",
+          "term-黄盾",
+          "fact-steam-guard-limits"
+        ]
+      }
+    },
+    {
+      "q": "第一次开 Steam 令牌多久能交易？",
+      "must": [
+        "15 天",
+        "令牌"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "res-github-com-jessecar96-steamdesktopauthenticator",
+          "kb-trade-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "fact-steam-trade-protection",
+          "kb-trade-002#3"
+        ]
+      }
+    },
+    {
+      "q": "Steam 客服能不能帮我解除交易限制？",
+      "must": [
+        "客服",
+        "无法"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "res-help-steampowered-com",
+          "fact-steam-guard-limits",
+          "kb-trade-002#0"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "fact-steam-trade-protection",
+          "res-help-steampowered-com"
+        ]
+      }
+    },
+    {
+      "q": "BUFF 出售手续费多少？",
+      "must": [
+        "buff",
+        "1.5%"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#7",
+          "res-buff-163-com",
+          "fact-fees-2026-11"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#7",
+          "fact-fees-2026-11",
+          "fact-steam-market-fee"
+        ]
+      }
+    },
+    {
+      "q": "Skinport 卖家费率多少？",
+      "must": [
+        "skinport",
+        "8%"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-fees-2026-11",
+          "res-skinport-com",
+          "kb-trade-003#2"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-fees-2026-11",
+          "res-skinport-com",
+          "res-skinbaron-de"
+        ]
+      }
+    },
+    {
+      "q": "CSFloat 的提现费怎么算？",
+      "must": [
+        "csfloat",
+        "0.5%"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-csfloat-com",
+          "res-csfloat-com-csfloat-api",
+          "res-csfloat-com-csfloat-market-checker"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-csfloat-com",
+          "fact-steam-market-fee",
+          "kb-trade-003#7"
+        ]
+      }
+    },
+    {
+      "q": "想租赁饰品选哪个平台？",
+      "must": [
+        "租赁",
+        "悠悠"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "res-youpin898-com",
+          "kb-trade-003#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "res-youpin898-com",
+          "kb-trade-003#1"
+        ]
+      }
+    },
+    {
+      "q": "整账号出租有风险吗？",
+      "must": [
+        "整账号",
+        "封禁"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "kb-trade-002#5",
+          "kb-newbie-001#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "kb-trade-002#5",
+          "kb-trade-003#4"
+        ]
+      }
+    },
+    {
+      "q": "第三方开箱网站合规吗？",
+      "must": [
+        "开箱",
+        "灰色"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#6",
+          "res-cases-gg",
+          "res-skinsback-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#6",
+          "res-datdrop-com",
+          "res-cases-gg"
+        ]
+      }
+    },
+    {
+      "q": "怎么防钓鱼和假客服？",
+      "must": [
+        "钓鱼",
+        "域名"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#4",
+          "res-help-steampowered-com",
+          "kb-trade-002#0"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#4",
+          "kb-trade-003#5",
+          "kb-trade-003#3"
+        ]
+      }
+    },
+    {
+      "q": "Major 有几支队伍，怎么晋级？",
+      "must": [
+        "32",
+        "瑞士轮"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "kb-esports-001#7",
+          "term-瑞士轮",
+          "term-Major"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-esports-001#7",
+          "kb-esports-001#3",
+          "term-Major"
+        ]
+      }
+    },
+    {
+      "q": "Major 季后赛赛制？",
+      "must": [
+        "单败",
+        "bo5"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "fact-major-2026-singapore",
+          "term-Major",
+          "kb-esports-001#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#3",
+          "kb-esports-001#7",
+          "term-Major"
+        ]
+      }
+    },
+    {
+      "q": "VRS 是什么？",
+      "must": [
+        "vrs",
+        "邀请"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#4",
+          "kb-esports-001#1",
+          "kb-esports-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-VRS",
+          "kb-esports-001#4",
+          "fact-vrs"
+        ]
+      }
+    },
+    {
+      "q": "2026年6月的Major谁夺冠？",
+      "must": [
+        "cologne",
+        "falcons"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-major-2026-cologne",
+          "kb-esports-001#2",
+          "term-Major"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-major-2026-cologne",
+          "upd-2024-03",
+          "upd-2025-06"
+        ]
+      }
+    },
+    {
+      "q": "新加坡 Major 什么时候？",
+      "must": [
+        "新加坡",
+        "12-13"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "res-pgl-ro",
+          "upd-2026-11",
+          "fact-major-2026-singapore"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-major-2026-singapore",
+          "upd-2025-06",
+          "upd-2024-03"
+        ]
+      }
+    },
+    {
+      "q": "上海 Major 有什么特别？",
+      "must": [
+        "上海",
+        "125"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "upd-2024-11",
+          "kb-esports-001#7",
+          "kb-esports-001#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "upd-2024-11",
+          "term-Major",
+          "kb-esports-001#7"
+        ]
+      }
+    },
+    {
+      "q": "HLTV 和 Liquipedia 分别查什么？",
+      "must": [
+        "hltv",
+        "liquipedia"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-002#2",
+          "res-liquipedia-net-counterstrike",
+          "kb-esports-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "res-hltv-org",
+          "res-liquipedia-net-counterstrike",
+          "kb-esports-002#6"
+        ]
+      }
+    },
+    {
+      "q": "哪里看中文解说？",
+      "must": [
+        "b 站",
+        "中文"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-002#6",
+          "kb-esports-002#1",
+          "res-live-bilibili-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-002#6",
+          "kb-esports-002#1",
+          "kb-esports-002#3"
+        ]
+      }
+    },
+    {
+      "q": "KAST 是什么？",
+      "must": [
+        "kast"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-KAST",
+          "kb-esports-002#6",
+          "kb-esports-001#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-KAST",
+          "vrs-asia-18",
+          "res-dust2-us"
+        ]
+      }
+    },
+    {
+      "q": "Rating 2.1 是什么？",
+      "must": [
+        "rating",
+        "1.00"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-Rating",
+          "kb-esports-002#6",
+          "vrs-global-11"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-Rating",
+          "term-CS Rating",
+          "kb-esports-002#6"
+        ]
+      }
+    },
+    {
+      "q": "CAC 亚洲邀请赛是什么，奖金多少？",
+      "must": [
+        "cac",
+        "100 万"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#5",
+          "res-cs-asia-championships-cac",
+          "kb-esports-001#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "res-cs-asia-championships-cac",
+          "kb-esports-001#5",
+          "upd-2024-11"
+        ]
+      }
+    },
+    {
+      "q": "AK-47 多少钱，能一枪穿头吗？",
+      "must": [
+        "ak-47",
+        "2,700",
+        "一枪"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-ak47",
+          "term-一枪头",
+          "term-头甲/半甲"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-ak47",
+          "term-一枪头",
+          "wpn-m249"
+        ]
+      }
+    },
+    {
+      "q": "M4A4 和 M4A1-S 现在多少钱，有什么区别？",
+      "must": [
+        "m4a4",
+        "m4a1-s",
+        "2,900",
+        "20"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 3,
+        "top_ids": [
+          "wpn-m4a4",
+          "wpn-m4a1s",
+          "upd-2025-01-28"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-weapon-price-2026",
+          "wpn-m4a4",
+          "wpn-m4a1s"
+        ]
+      }
+    },
+    {
+      "q": "FAMAS 现在多少钱？",
+      "must": [
+        "famas",
+        "1,950"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#7",
+          "wpn-famas",
+          "vrs-europe-13"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-famas",
+          "fact-weapon-price-2026",
+          "term-StatTrak"
+        ]
+      }
+    },
+    {
+      "q": "MP7 和 MP5-SD 2026年降价后多少钱？",
+      "must": [
+        "mp7",
+        "mp5-sd",
+        "1,400"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "wpn-mp5sd",
+          "upd-2026-01-21",
+          "fact-weapon-price-2026"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-weapon-price-2026",
+          "upd-2026-01-21",
+          "upd-2025-01-28"
+        ]
+      }
+    },
+    {
+      "q": "P90 击杀一个人奖励多少钱？",
+      "must": [
+        "p90",
+        "300"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-p90",
+          "kb-newbie-002#4",
+          "wpn-mp9"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-p90",
+          "wpn-nova",
+          "kb-newbie-002#4"
+        ]
+      }
+    },
+    {
+      "q": "内格夫 Negev 现在多少钱？",
+      "must": [
+        "negev",
+        "1,700"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-negev",
+          "kb-trade-003#7",
+          "vrs-asia-27"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-negev",
+          "fact-weapon-price-2026",
+          "kb-trade-001#7"
+        ]
+      }
+    },
+    {
+      "q": "沙鹰（Desert Eagle）多少钱，穿甲高吗？",
+      "must": [
+        "desert eagle",
+        "700",
+        "93.2%"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-deagle",
+          "vrs-americas-28",
+          "kb-gameplay-001#2"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-deagle",
+          "term-头甲/半甲",
+          "gear-kevlar-helmet"
+        ]
+      }
+    },
+    {
+      "q": "XM1014 连喷击杀奖励是多少？",
+      "must": [
+        "xm1014",
+        "600"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-xm1014",
+          "kb-newbie-002#4",
+          "kb-gameplay-001#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "wpn-xm1014",
+          "wpn-mag7",
+          "kb-newbie-002#4"
+        ]
+      }
+    },
+    {
+      "q": "烟雾弹多少钱，持续多久，能被手雷炸散吗？",
+      "must": [
+        "烟雾弹",
+        "300",
+        "18"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "term-体积烟",
+          "util-smoke",
+          "util-he"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "util-smoke",
+          "term-体积烟",
+          "util-he"
+        ]
+      }
+    },
+    {
+      "q": "CT 的燃烧弹和 T 的燃烧瓶有什么区别？",
+      "must": [
+        "500",
+        "400",
+        "5.5"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "util-incendiary",
+          "util-molotov",
+          "util-smoke"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "top_ids": [
+          "util-molotov",
+          "util-incendiary",
+          "term-拆弹器"
+        ]
+      }
+    },
+    {
+      "q": "全甲和半甲分别多少钱？",
+      "must": [
+        "650",
+        "1,000"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-头甲/半甲",
+          "gear-kevlar-helmet",
+          "gear-kevlar"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-头甲/半甲",
+          "gear-kevlar-helmet",
+          "gear-kevlar"
+        ]
+      }
+    },
+    {
+      "q": "拆弹器多少钱，能缩短多少拆包时间？",
+      "must": [
+        "拆弹器",
+        "400",
+        "5 秒"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-拆弹器",
+          "gear-defuse-kit",
+          "kb-gameplay-001#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-拆弹器",
+          "gear-defuse-kit",
+          "wpn-negev"
+        ]
+      }
+    },
+    {
+      "q": "Mirage 的 VIP 在国际服叫什么？",
+      "must": [
+        "mirage",
+        "window"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#10",
+          "vrs-europe-23",
+          "term-ADR"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#10",
+          "res-skin-club",
+          "res-gamersclub-com-br"
+        ]
+      }
+    },
+    {
+      "q": "Mirage 的三明治（Sandwich）和跳台（Stairs）在哪？",
+      "must": [
+        "三明治",
+        "跳台"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-mirage",
+          "kb-gameplay-002#2",
+          "vrs-americas-21"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-mirage",
+          "kb-gameplay-002#2",
+          "map-anubis"
+        ]
+      }
+    },
+    {
+      "q": "Inferno 的香蕉道（Banana）通向哪个包点？",
+      "must": [
+        "香蕉道",
+        "b"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-香蕉道",
+          "map-inferno",
+          "kb-gameplay-002#3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-香蕉道",
+          "map-inferno",
+          "kb-gameplay-002#3"
+        ]
+      }
+    },
+    {
+      "q": "Inferno 的大坑（Pit）和图书馆（Library）在哪？",
+      "must": [
+        "pit",
+        "library"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-inferno",
+          "kb-gameplay-002#3",
+          "vrs-americas-3"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-inferno",
+          "kb-gameplay-002#3",
+          "map-ancient"
+        ]
+      }
+    },
+    {
+      "q": "Dust II 的 XBOX 和 A小（Catwalk）是什么关系？",
+      "must": [
+        "xbox",
+        "catwalk"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#4",
+          "map-dust2",
+          "kb-esports-001#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-dust2",
+          "term-Opening duel",
+          "res-dust2-us"
+        ]
+      }
+    },
+    {
+      "q": "Nuke 的铁门（Squeaky）和三楼（Heaven）分别是什么？",
+      "must": [
+        "squeaky",
+        "heaven"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-nuke",
+          "map-cache",
+          "kb-gameplay-002#5"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-nuke",
+          "kb-gameplay-002#5",
+          "map-inferno"
+        ]
+      }
+    },
+    {
+      "q": "Ancient 的甜甜圈（Donut）连接哪里？",
+      "must": [
+        "甜甜圈",
+        "donut",
+        "a"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-甜甜圈",
+          "kb-gameplay-002#6",
+          "map-ancient"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-甜甜圈",
+          "map-ancient",
+          "term-香蕉道"
+        ]
+      }
+    },
+    {
+      "q": "Anubis 的水下运河和黑屋怎么走？",
+      "must": [
+        "anubis",
+        "canal",
+        "dark"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#7",
+          "map-anubis",
+          "fact-map-rotation-history"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-anubis",
+          "kb-gameplay-002#7",
+          "map-cache"
+        ]
+      }
+    },
+    {
+      "q": "Cache 的叉车（Forklift）和棋盘格（Checkers）在哪？",
+      "must": [
+        "forklift",
+        "checkers"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#8",
+          "map-cache",
+          "res-csfloat-com-csfloat-market-checker"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "map-cache",
+          "kb-gameplay-002#8",
+          "kb-gameplay-002#3"
+        ]
+      }
+    },
+    {
+      "q": "CS2 什么时候正式上线替代 CS:GO 的？",
+      "must": [
+        "2023-09-27",
+        "cs:go"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "upd-2023-09-27",
+          "kb-history-001#1",
+          "kb-newbie-001#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "upd-2023-09-27",
+          "kb-history-001#7",
+          "kb-history-001#1"
+        ]
+      }
+    },
+    {
+      "q": "2026年3月换弹机制改了什么？",
+      "must": [
+        "2026",
+        "换弹",
+        "丢弃"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#5",
+          "upd-2026-03",
+          "fact-reload-rework-2026"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-reload-rework-2026",
+          "kb-gameplay-001#5",
+          "upd-2026-03"
+        ]
+      }
+    },
+    {
+      "q": "2026年7月 C4 炸弹爆炸机制改成了什么？",
+      "must": [
+        "2026-07-08",
+        "冲击波",
+        "墙体"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "term-C4 冲击波",
+          "fact-c4-blast-rework",
+          "upd-2026-07-08"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "top_ids": [
+          "fact-c4-blast-rework",
+          "term-C4 冲击波",
+          "term-拆弹器"
+        ]
+      }
+    },
+    {
+      "q": "哥本哈根、上海、奥斯汀三届 CS2 Major 的冠军分别是谁？",
+      "must": [
+        "navi",
+        "spirit",
+        "vitality"
+      ],
+      "coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "upd-2024-03",
+          "kb-history-001#5",
+          "upd-2025-06"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "top_ids": [
+          "upd-2024-03",
+          "kb-history-001#5",
+          "upd-2025-06"
+        ]
+      }
+    }
+  ],
+  "model": "Xenova/bge-small-zh-v1.5",
+  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781"
+}

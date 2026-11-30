@@ -1,0 +1,5 @@
+# Tested with CPython 3.12 and the CPU inference provider.
+numpy==2.2.6
+onnxruntime==1.23.2
+tokenizers==0.22.1
+PyYAML==6.0.3
