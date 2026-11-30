@@ -186,6 +186,9 @@
 ## NGA 玩家社区（CS2 版区） (`res-bbs-nga-cn`) · 字段 `key_params`
 - **条目集docx**：国内核心玩家聚集地
 - **清单xlsx**：中文社区深度讨论
+- **核查结果（2026-11-30，conflict）**：中文社区深度讨论
+- [一手来源 1](https://bbs.nga.cn/)
+- [一手来源 2](https://bbs.nga.cn/misc/event/20260501ark/index.html)
 
 ## 小黑盒 (`res-xiaoheihe-cn`) · 字段 `key_params`
 - **条目集docx**：战绩查询需绑定 Steam

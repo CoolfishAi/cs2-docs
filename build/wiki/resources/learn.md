@@ -16,5 +16,6 @@
 ## 复核记录
 
 - **Aimlabs**（2026-11-30）：原表的 .io 地址已更新为开发者官网；发行商的 Steam 页面列明免费基础版和 CS2 训练场景。 [来源 1](https://aimlabs.com/) · [来源 2](https://store.steampowered.com/app/714010/Aimlabs/)
+- **Counter-Strike Fandom Wiki**（2026-11-30）：Counter-Strike Fandom Wiki 页面受访问限制，搜索索引仍可见相关页面。本次不据此判定站点停运。 [来源 1](https://counterstrike.fandom.com/wiki/Counter-Strike_Wiki)
 - **Refrag**（2026-11-30）：开发者官网分别列出 Core 与 Prime 权益。二维录像查看器属于 Prime 权益。 [来源 1](https://refrag.gg/) · [来源 2](https://wiki.refrag.gg/en/home)
 - **voocsgo（voo CS2 教学）**（2026-11-30）：原条目使用的 @vooCS2 返回 404，作者频道页标明账号为 @vooCSGO，现采用 YouTube 频道 ID。 [来源 1](https://www.youtube.com/channel/UC2vjGuOTH-KcRCLSm5F3oUA)

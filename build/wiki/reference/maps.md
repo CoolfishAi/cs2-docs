@@ -1,6 +1,6 @@
 # CS2 现役竞技地图与核心点位
 
-> 当前口径：Premier Season 5（约 2026-07 起） · 第 5 赛季 Cache 替换 Overpass 的依据为 Valve 公告。中英报点和俗称来自社区与赛事用语。（核验日期：2026-11-30）
+> 当前口径：Premier Season 5（约 2026-07 起） · Valve 官方更新说明 Premier Season Five 已开始，并明确将 Cache 加入 Active Duty、移除 Overpass。中英报点和俗称来自社区与赛事用语。（核验日期：2026-11-30）
 
 [资料 1](https://steamcommunity.com/games/CSGO/announcements/detail/701021228894259246)
 

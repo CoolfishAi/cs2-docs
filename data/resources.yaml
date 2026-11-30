@@ -446,11 +446,11 @@ resources:
   risk_alt:
     条目集docx: 社区观点需甄别
     清单xlsx: 社区观点与第三方整理内容仅供决策参考
-  as_of: 2026-11 复核
+  as_of: '2026-11-30'
   as_of_alt:
     条目集docx: 2026.11 核验
     清单xlsx: 2026-11 复核
-  link_status: 2026-11-30 两次访问首页受限，可检索站内页面，CS2 分区入口待查
+  link_status: 2026-11-30 首页 HTTP 403，CS2 分区入口未能独立读取
   link_status_alt:
     条目集docx: 可访问（2026.11 抽检）
     清单xlsx: 已核验·在线（2026-11）
@@ -459,6 +459,10 @@ resources:
     条目集docx: 国内核心玩家
     清单xlsx: 中文核心玩家
   review: conflict
+  verified_note: 首页与站内活动页均受访问限制。本次没有足够证据确认 CS2 分区当前入口或停运状态，保留为受限资源。
+  review_sources:
+  - https://bbs.nga.cn/
+  - https://bbs.nga.cn/misc/event/20260501ark/index.html
 - id: res-bilibili-com
   name: B 站 CS2 内容区
   aliases:
@@ -1401,10 +1405,13 @@ resources:
   features: 条目全、上手快
   language: 英文
   risk: 社区内容需与游戏实际版本对照
-  as_of: 2026-11 复核
-  link_status: 2026-11-30 直接读取受限，可检索社区维基页面
+  as_of: '2026-11-30'
+  link_status: 2026-11-30 页面 HTTP 403，社区维基状态未独立确认
   audience: 新手玩家
   review: ok
+  verified_note: Counter-Strike Fandom Wiki 页面受访问限制，搜索索引仍可见相关页面。本次不据此判定站点停运。
+  review_sources:
+  - https://counterstrike.fandom.com/wiki/Counter-Strike_Wiki
 - id: res-developer-valvesoftware-com
   name: Valve 开发者社区（VDC）
   aliases:
@@ -3332,10 +3339,14 @@ resources:
   features: 开箱+对战+升级多模式
   language: 英文为主
   risk: 监管灰色地带、未成年人不可参与；非 Valve 官方玩法，饰品价值与退款无官方保障；不构成使用推荐。存在成瘾与资金损失风险，依赖第三方机器人提取饰品亦有账号风险。
-  as_of: 2026.11 核验（站点活动与规则随时变化，建议每季度复核）
-  link_status: 2026-11-30 直接访问受限，仅核对到同域工具页
+  as_of: '2026-11-30'
+  link_status: 2026-11-30 主站 HTTP 403 或 TLS 连接失败
   audience: 仅作饰品生态研究参考，不建议参与；如需了解请先确认当地法规与平台 18+ 要求
   review: ok
+  verified_note: csgoluck.com 本次请求出现 TLS 连接失败，www 子域返回 HTTP 403。检索到同域工具页，但不足以确认主站当前业务状态。
+  review_sources:
+  - https://csgoluck.com/
+  - https://www.csgoluck.com/
 - id: res-csgoroll-com
   name: CSGORoll
   aliases: []

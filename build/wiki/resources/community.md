@@ -16,4 +16,5 @@
 
 ## 复核记录
 
+- **NGA 玩家社区（CS2 版区）**（2026-11-30）：首页与站内活动页均受访问限制。本次没有足够证据确认 CS2 分区当前入口或停运状态，保留为受限资源。 [来源 1](https://bbs.nga.cn/) · [来源 2](https://bbs.nga.cn/misc/event/20260501ark/index.html)
 - **百度贴吧 CSGO 吧**（2026-11-30）：原地址只指向全站首页，已改为 csgo 吧。百度移动版的同名吧可检索到导航帖。 [来源 1](https://tieba.baidu.com/mo/q/f?ie=utf-8&jump_tieba_native=1&kw=csgo)

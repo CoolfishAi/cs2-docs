@@ -55,11 +55,11 @@ facts:
     note: 修正旧版《全景梳理》2.3 中「新设备登录 15 天」的说法。
   - id: fact-map-pool
     topic: 地图池
-    statement: 据 Fandom 与交易站资料，Premier 第 5 赛季（约 2026-07）起 Active Duty 池为 Ancient、Anubis、Cache、Dust II、Inferno、Mirage、Nuke；Overpass 被移出。
-    sources: [counterstrike.fandom.com, tradeit.gg]
+    statement: Valve 在 2026-07-08 的官方更新说明 Premier Season Five 已开始，将 Cache 加入 Active Duty 地图池并移除 Overpass。当前 7 张 Active Duty 地图为 Ancient、Anubis、Cache、Dust II、Inferno、Mirage、Nuke。
+    sources: [https://steamcommunity.com/games/CSGO/announcements/detail/701021228894259246]
     as_of: 2026-11-30
     refresh: 每个赛季
-    note: 第三方口径，需对照官方更新日志。
+    note: 已由 Valve 官方更新说明确认 Cache 替换 Overpass。
   - id: fact-vrs
     topic: 赛事/排名
     statement: VRS（Valve Regional Standings）由 Valve 在 GitHub 仓库 ValveSoftware/counter-strike_regional_standings 公开排名数据与模型，用于决定 Major 邀请，覆盖欧洲、美洲、亚洲。

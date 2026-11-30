@@ -50,9 +50,9 @@ csstats.gg 首页自报累计处理约 4.121 亿局、记录约 4510 万玩家�
 
 ## 地图池 { #fact-map-pool }
 
-据 Fandom 与交易站资料，Premier 第 5 赛季（约 2026-07）起 Active Duty 池为 Ancient、Anubis、Cache、Dust II、Inferno、Mirage、Nuke；Overpass 被移出。
+Valve 在 2026-07-08 的官方更新说明 Premier Season Five 已开始，将 Cache 加入 Active Duty 地图池并移除 Overpass。当前 7 张 Active Duty 地图为 Ancient、Anubis、Cache、Dust II、Inferno、Mirage、Nuke。
 
-核验于 2026-11-30 · 资料来源：counterstrike.fandom.com、tradeit.gg
+核验于 2026-11-30 · 资料来源：https://steamcommunity.com/games/CSGO/announcements/detail/701021228894259246
 
 ## 赛事/排名 { #fact-vrs }
 
