@@ -1,0 +1,55 @@
+# 术语表：每条自包含，可单独入 RAG。
+terms:
+  - {term: MR12, en: "Max Rounds 12", zh: 12回合制, def: 每半场 12 回合，先赢 13 回合获胜；12:12 进入加时。, scenario: newbie}
+  - {term: 手枪局, en: Pistol round, zh: 手枪局, def: 每半场第一回合（第 1、13 回合），每人起手 800 美元，主要买手枪和少量道具。, scenario: newbie}
+  - {term: Eco, en: Eco round, zh: 存钱局, def: 本回合少买或不买装备，为下一回合攒钱。, scenario: newbie}
+  - {term: Force buy, en: Force buy, zh: 强起, def: 资金不足以全起时仍购买装备拼一局。, scenario: newbie}
+  - {term: Full buy, en: Full buy, zh: 全起, def: 全员购买步枪或狙击枪加全套道具。, scenario: newbie}
+  - {term: Save, en: Save, zh: 保枪, def: 判断本回合必输时躲起来保留装备，下一回合可更好地购买。, scenario: newbie}
+  - {term: 连败补偿, en: Loss bonus, zh: 连败阶梯, def: 连败时收入从 1400 起每次 +500，上限 3400；赢一局只让层级下降一档。, scenario: newbie}
+  - {term: Callout, en: Callout, zh: 点位报点, def: 地图上各位置的统一名称，用于向队友报告敌人位置。, scenario: newbie}
+  - {term: Tick, en: Tick rate, zh: 服务器刷新率, def: 服务器每秒更新次数。官方匹配与多数第三方平台宣传 128 tick。, scenario: newbie}
+  - {term: CS Rating, en: CS Rating, zh: Premier 分数, def: Premier 模式使用的数值段位，按颜色分档（灰、浅蓝、蓝、紫、粉、红、金），数值分界来自社区整理。, scenario: newbie}
+  - {term: Premier, en: Premier, zh: 优先模式, def: 使用 CS Rating 分数制和地图禁选的匹配模式。, scenario: newbie}
+  - {term: 准星码, en: Crosshair code, zh: 准星代码, def: 一串代码，可在游戏内一键导入他人准星设置。, scenario: newbie}
+  - {term: Float, en: Float value, zh: 磨损值, def: 皮肤磨损数值，范围 0 到 1，数值越小外观越新；决定崭新出厂等五个档位。, scenario: trading}
+  - {term: 崭新出厂, en: Factory New (FN), zh: 崭新出厂, def: float 0.00 到 0.07 的磨损档位。, scenario: trading}
+  - {term: 略有磨损, en: Minimal Wear (MW), zh: 略有磨损, def: float 0.07 到 0.15 的磨损档位。, scenario: trading}
+  - {term: 久经沙场, en: Field-Tested (FT), zh: 久经沙场, def: float 0.15 到 0.38 的磨损档位，最常见。, scenario: trading}
+  - {term: 破损不堪, en: Well-Worn (WW), zh: 破损不堪, def: float 0.38 到 0.45 的磨损档位。, scenario: trading}
+  - {term: 战痕累累, en: Battle-Scarred (BS), zh: 战痕累累, def: float 0.45 到 1.00 的磨损档位。, scenario: trading}
+  - {term: 模板号, en: Paint seed, zh: 图案模板, def: 决定同一磨损档内图案具体分布的数字，对多普勒、渐变等皮肤的价格影响大。, scenario: trading}
+  - {term: 检视链接, en: Inspect link, zh: 检视链接, def: steam://run/730 开头的链接，第三方工具通过它读取 float、模板号和印花。, scenario: trading}
+  - {term: StatTrak, en: StatTrak, zh: 暗金, def: 带击杀计数器的饰品版本，价格通常高于普通版。, scenario: trading}
+  - {term: 印花, en: Sticker, zh: 印花/贴纸, def: 可贴在武器上的装饰，部分印花组合带来高额溢价。, scenario: trading}
+  - {term: 黄盾, en: Trade Protection, zh: 交易保护, def: 通过交易获得的 CS2 物品 7 天内不能再交易、上架、修改，但可在游戏内使用；7 天内可撤回交易，发起撤回方被施加 30 天冷却。, scenario: trading}
+  - {term: 红锁, en: Red lock, zh: 饰品被回收, def: 饰品被 Valve 标记回收，常与黑钱来源饰品有关。, scenario: trading}
+  - {term: 以旧换新, en: Trade-up contract, zh: 合成/炼金, def: 把多件饰品合成为更高一级饰品；2025-10-22 起 5 件红色饰品可合成一把刀或一副手套。, scenario: trading}
+  - {term: 担保交易, en: Escrow trade, zh: 平台担保交易, def: 买卖双方通过平台完成资金与物品交割的交易方式，是防骗的基本原则。, scenario: trading}
+  - {term: 搬砖, en: Arbitrage, zh: 跨平台差价, def: 在价格较低的平台买入、价格较高的平台卖出赚取差价；受手续费、冷却和提现限制影响。, scenario: trading}
+  - {term: Major, en: Major, zh: 锦标赛, def: Valve 官方认证的最高级 CS 赛事，32 队参赛，通过 VRS 受邀。, scenario: esports}
+  - {term: VRS, en: Valve Regional Standings, zh: Valve 区域排名, def: Valve 公布的区域排名，用于决定 Major 邀请，与 HLTV 世界排名不同。, scenario: esports}
+  - {term: 瑞士轮, en: Swiss system, zh: 瑞士轮, def: Major 小组阶段赛制：3 胜晋级、3 负淘汰，同战绩队伍互相对阵。, scenario: esports}
+  - {term: Bo1, en: Best of 1, zh: 一局决胜, def: 只打一张图，胜者晋级。, scenario: esports}
+  - {term: Bo3, en: Best of 3, zh: 三局两胜, def: 最多三张图，先赢两张者胜。, scenario: esports}
+  - {term: BP, en: Map veto / pick-ban, zh: 地图禁选, def: 比赛前双方轮流禁用与选择地图。, scenario: esports}
+  - {term: Rating, en: HLTV Rating 2.1, zh: HLTV 评分, def: 多维加权后的选手综合贡献值，约 1.00 为平均水平。, scenario: esports}
+  - {term: KAST, en: KAST, zh: 贡献回合率, def: 每回合是否做出击杀、助攻、存活或被补枪之一，统计占比。, scenario: esports}
+  - {term: ADR, en: Average Damage per Round, zh: 回合平均伤害, def: 选手平均每回合造成的伤害值。, scenario: esports}
+  - {term: Opening duel, en: Opening duel, zh: 首杀对枪, def: 回合开始后第一次击杀对决，反映前期信息与人数优势。, scenario: esports}
+  - {term: Trade, en: Trade kill, zh: 补枪, def: 队友被杀后迅速击杀敌人，换回人数。, scenario: esports}
+  - {term: Sub-tick, en: Sub-tick architecture, zh: 亚刻机制, def: CS2 核心网络同步架构，在固定 tick 之间记录射击与移动的精确时间戳，减少受服务器刷新间隔的延迟。, scenario: history}
+  - {term: 体积烟, en: Volumetric smoke, zh: 动态体积烟雾, def: CS2 的 3D 体积烟雾弹，能填满空间并与光照、子弹、高爆手雷互动，被手雷炸击会短暂破开视野。, scenario: gameplay}
+  - {term: Aimpunch, en: Aimpunch, zh: 受击晃镜, def: 未穿防弹衣时身体中弹导致准星剧烈上跳的现象，购买半甲（$650）即可有效防止。, scenario: gameplay}
+  - {term: 头甲/半甲, en: Kevlar + Helmet / Kevlar, zh: 全甲/半甲, def: "半甲 $650 保护身体与手臂并防 aimpunch；全甲 $1,000（满甲补头盔 $350）防手枪与冲锋枪一枪头，但防不住 AK-47、沙鹰与狙击枪。", scenario: gameplay}
+  - {term: 拆弹器, en: Defuse Kit, zh: 拆弹器/钳子, def: CT 专属装备（$400），将拆除 C4 炸弹的时间从 10 秒缩短至 5 秒。, scenario: gameplay}
+  - {term: 穿甲率, en: Armor penetration, zh: 护甲穿透率, def: 武器子弹穿透护甲保留伤害的比例，决定武器对全甲敌人的真实杀伤力（如 AK-47 为 77.5%，SG 553 为 100%）。, scenario: gameplay}
+  - {term: Active Duty, en: Active Duty map pool, zh: 现役竞技地图池, def: Premier 模式与 Major 等职业赛事采用的 7 张比赛地图池，随赛季更新轮换。, scenario: gameplay}
+  - {term: 武库, en: The Armory, zh: 武库系统, def: 2024-10 上线的武库通行证与积分商店系统，可兑换武器收藏品、挂件（Charms）等饰品。, scenario: history}
+  - {term: 回防模式, en: Retakes, zh: 官方回防模式, def: 模拟 T 方已下包后的残局攻防短平快模式，2025-10 正式回归 CS2 官方匹配。, scenario: history}
+  - {term: C4 冲击波, en: C4 spatial shockwave, zh: 炸弹空间冲击波, def: 2026-07-08 更新重做的 C4 爆炸物理机制，爆炸伤害受墙体几何阻挡传播，血条会实时提示是否能存活。, scenario: history}
+  - {term: Rush 模式, en: Rush 3v3, zh: 3v3 Rush 模式, def: 2026-09-22 Rush Hour 更新推出的 3v3 快节奏排队模式。, scenario: history}
+  - {term: 香蕉道, en: Banana, zh: 香蕉道, def: Inferno（炼狱小镇）通往 B 包点的正面窄长弯曲通道，开局道具争夺最激烈的区域。, scenario: gameplay}
+  - {term: 甜甜圈, en: Donut, zh: 甜甜圈, def: Ancient（远古遗迹）连通中路与 A 包点的圆形转点通道，常用于中路夹 A 或快速协防。, scenario: gameplay}
+  - {term: 反闪/补闪, en: Counter-flash / Pop-flash, zh: 反清闪/瞬爆闪, def: 对手推进时提前扔出的阻止推进闪光，或落地前几乎不给反应时间即爆开的闪光弹。, scenario: newbie}
+  - {term: 一枪头, en: One-tap headshot, zh: 穿头甲一枪毙命, def: 面对佩戴头盔的敌人只需命中头部一枪即可击杀，常见于 AK-47、沙鹰以及近距离 Tec-9/Five-SeveN。, scenario: gameplay}
