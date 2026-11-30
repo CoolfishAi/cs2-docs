@@ -2,6 +2,10 @@ site_name: CS2 知识库
 site_description: Counter-Strike 2 中文资料、赛事排名与资源索引
 docs_dir: build/wiki
 site_dir: site
+extra_css:
+  - assets/reading/reading.css
+extra_javascript:
+  - assets/reading/mermaid.js
 theme:
   name: material
   language: zh
@@ -16,6 +20,11 @@ plugins:
 markdown_extensions:
   - attr_list
   - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 hooks:
   - scripts/wiki_assets.py
 nav:
@@ -28,21 +37,31 @@ nav:
   - 游戏机制:
     - gameplay/01-weapons-and-gear.md
     - gameplay/02-map-callouts.md
+    - gameplay/03-utility-lineups.md
+    - gameplay/04-config-and-console.md
+    - gameplay/05-tactics-and-demo-review.md
+    - gameplay/06-core-mechanics-and-anticheat.md
   - 饰品交易:
     - trading/01-skin-basics.md
     - trading/02-steam-rules-and-account-safety.md
     - trading/03-platforms-and-scam-prevention.md
+    - trading/04-patterns-and-collections.md
+    - reference/collections.md
   - 电竞赛事:
     - esports/01-tournament-system.md
     - esports/02-how-to-follow.md
+    - esports/03-major-history-and-teams.md
     - reference/vrs.md
   - 参考资料:
     - glossary.md
     - reference/facts.md
     - reference/weapons.md
     - reference/maps.md
+    - reference/lineups.md
+    - reference/commands.md
     - history/01-update-timeline.md
     - reference/updates.md
+    - reference/patch-notes.md
   - 资源目录:
     - resources/official.md
     - resources/esports.md

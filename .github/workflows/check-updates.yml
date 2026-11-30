@@ -1,0 +1,32 @@
+name: Check official CS2 patch notes
+
+on:
+  schedule:
+    - cron: '43 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_fetch_patch_notes.py'
+      - run: python scripts/fetch_patch_notes.py
+      - name: Summarize changes since the checked-in snapshot
+        run: |
+          if git diff --quiet -- data/patch_notes.json; then
+            echo 'The saved patch notes are current.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'Steam returned updated patch notes. Download the snapshot for review.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cs2-patch-notes
+          path: data/patch_notes.json
+          if-no-files-found: error
