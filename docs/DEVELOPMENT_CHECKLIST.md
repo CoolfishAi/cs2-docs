@@ -1,6 +1,6 @@
 # CS2 知识库后续开发清单与提示词手册
 
-> 本文档面向后续迭代开发，汇总当前已完成基线、4 个阶段共 15 项待办任务、对应触发的 Workspace Skills，以及可直接复制使用的 AI 执行提示词（Prompt）。
+> 截至 2026-11-30，4 个阶段共 15 项任务均已完成本地验收。下文保留最初的项目基线、各项交付物、Workspace Skills 和可复用的执行提示词。
 
 ---
 
@@ -8,11 +8,11 @@
 
 | 层面 | 当前状态 | 关键文件 / 指标 |
 |---|---|---|
-| 资源索引层 | 126 条去重资源（12/13 待核已处置，仅悠悠有品 CS2 出售费率待官方确认） | `data/resources.yaml`、`data/overrides.yaml`、`scripts/merge_resources.py`、`scripts/check_links.py` |
+| 资源索引层 | 126 条去重资源（11/13 待核已处置，悠悠有品 CS2 出售费率与 R8GAME 活动外费率仍待官方确认） | `data/resources.yaml`、`data/overrides.yaml`、`scripts/merge_resources.py`、`scripts/check_links.py` |
 | 知识本体主数据 | 武器 34 + 投掷物 6 + 装备 4；现役 7 图点位；2023–2026 更新里程碑 14 条；时效事实 14 条；VRS 四榜前 30 名 | `data/weapons.yaml`、`data/maps.yaml`、`data/updates.yaml`、`data/facts.yaml`、`data/vrs.json` |
-| 场景文章与术语 | 5 个场景共 11 篇文章；53 条中英术语 | `content/{newbie,gameplay,trading,esports,history}/`、`content/glossary.yaml` |
-| Wiki 与语义检索 | MkDocs Material 静态站 + 浏览器端 BGE-small-zh-v1.5 量化 ONNX 语义检索；共 461 段带锚点语料 | `scripts/build.py`、`mkdocs.yml`、`wiki/`、`scripts/retrieval.py` |
-| 自动化与评测 | VRS 每日自动同步 + Pages 部署；70 题评测 BGE Hit@3 = 66/70（94.3%）、TF-IDF = 64/70（91.4%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
+| 场景文章与术语 | 5 个场景共 17 篇文章；63 条中英术语 | `content/{newbie,gameplay,trading,esports,history}/`、`content/glossary.yaml` |
+| Wiki 与语义检索 | MkDocs Material 静态站 + 浏览器端 BGE-small-zh-v1.5 量化 ONNX 语义检索；共 650 段带锚点语料 | `scripts/build.py`、`mkdocs.yml`、`wiki/`、`scripts/retrieval.py` |
+| 自动化与评测 | VRS 每日自动同步 + Pages 部署；143 题评测混合检索 Hit@3 = 140/143（97.9%）、BGE = 134/143（93.7%）、TF-IDF = 137/143（95.8%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
 | 协作规范与 Skills | 常驻规则 + 4 个按需 Skill 已就位 | `AGENTS.md`、`.agents/skills/{cs2-kb-article,cs2-kb-resource-review,cs2-kb-data-sync,cs2-kb-eval-and-release}/` |
 
 ---
@@ -23,7 +23,7 @@
 
 ### 阶段 A：知识本体补全（把"怎么玩"和"深度百科"补厚）
 
-- [ ] **A1（P0）现役 7 图高频道具投掷点位库（Utility Lineups）**
+- [x] **A1（P0）现役 7 图高频道具投掷点位库（Utility Lineups）**
   - **目标**：补齐玩家最常搜的"Mirage 跳台烟怎么扔""Inferno 香蕉道火怎么丢"类实战知识。建议分两批：Batch 1（Mirage / Inferno / Dust II）→ Batch 2（Nuke / Ancient / Anubis / Cache）。
   - **交付物**：`data/lineups.yaml`、`content/gameplay/03-utility-lineups.md`、`scripts/build.py`（生成 `reference/lineups.md` 与 `type: "lineup"` 语料块）、`mkdocs.yml`、`data/eval/questions.yaml`（+10 题）。
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-article`、`cs2-kb-eval-and-release`
@@ -38,7 +38,7 @@
     4. 在 data/eval/questions.yaml 追加 10 道道具投掷真实问法，执行四步验收（build.py、mkdocs build --strict、eval_retrieval.py 3 --backend both、pytest）并汇报指标变化。
     ```
 
-- [ ] **A2（P0）游戏设置优化、启动项与控制台指令库（Config & Console）**
+- [x] **A2（P0）游戏设置优化、启动项与控制台指令库（Config & Console）**
   - **目标**：解决新手和进阶玩家高频问的"准星码怎么用""跳投/一键清血迹/跑图练习指令是什么""启动项和画面设置怎么调"。
   - **交付物**：`data/commands.yaml`、`content/gameplay/04-config-and-console.md`、`scripts/build.py`（`reference/commands.md` + `type: "command"` 语料）、`mkdocs.yml`、`data/eval/questions.yaml`（+8 题）。
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-article`、`cs2-kb-eval-and-release`
@@ -53,7 +53,7 @@
     4. 追加 8 道评测题并跑完四步验收。
     ```
 
-- [ ] **A3（P1）饰品进阶百科：特殊模板、多普勒相位、收藏品与印花系统**
+- [x] **A3（P1）饰品进阶百科：特殊模板、多普勒相位、收藏品与印花系统**
   - **目标**：补齐普通玩家和饰品商人都常问的"多普勒 P1-P4/红宝石/蓝宝石区别""淬火蓝顶""渐变度百分比""四连印花磨损与刮贴纸规律"。
   - **交付物**：`data/finishes.yaml`（可选结构化规则表）、`content/trading/04-patterns-and-collections.md`、`content/glossary.yaml`（追加约 10 条饰品术语）、`mkdocs.yml`、`data/eval/questions.yaml`（+10 题）。
   - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-eval-and-release`
@@ -68,7 +68,7 @@
     4. 同步补充约 10 条饰品术语到 content/glossary.yaml（注意含英文逗号/冒号的 def 加双引号），在 mkdocs.yml 注册，追加 10 道评测题并完成四步验收。
     ```
 
-- [ ] **A4（P1）进阶战术概念与 Demo 复盘实操 SOP**
+- [x] **A4（P1）进阶战术概念与 Demo 复盘实操 SOP**
   - **目标**：把《全景梳理》第 7 章的工具串成可执行的复盘工作流（默认控图、爆弹协同、残局处理、如何用 CS Demo Manager / Leetify / awpy 诊断自己的短板）。
   - **交付物**：`content/gameplay/05-tactics-and-demo-review.md`、`mkdocs.yml`、`data/eval/questions.yaml`（+8 题）。
   - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-eval-and-release`
@@ -82,7 +82,7 @@
     3. 正确关联 data/resources.yaml 中已有的工具条目 ID，在 mkdocs.yml 注册，追加 8 道评测题并跑完四步验收。
     ```
 
-- [ ] **A5（P1）核心游戏机制深度与反作弊/国服合规专题**
+- [x] **A5（P1）核心游戏机制深度与反作弊/国服合规专题**
   - **目标**：系统化回答"Sub-tick 到底怎么判定""急停与移动射击精度原理""VAC / VAC Live / 信任系数（Trust Factor）是什么""完美 PAC DMA 虚拟化要求与国服实名防沉迷规则"。
   - **交付物**：`content/gameplay/06-core-mechanics-and-anticheat.md`、`mkdocs.yml`、`data/eval/questions.yaml`（+8 题）。
   - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-eval-and-release`
@@ -96,7 +96,7 @@
     3. 标注清晰置信度与核验日期，不把社区猜测当官方实锤；在 mkdocs.yml 注册，追加 8 道评测题并跑完四步验收。
     ```
 
-- [ ] **A6（P1）Major 完整历史库与头部/中国战队档案**
+- [x] **A6（P1）Major 完整历史库与头部/中国战队档案**
   - **目标**：补齐之前标注"待补充"的 2025 布达佩斯 Major 赛果与 2026 新加坡 Major 结赛信息（待 12-13 决赛后刷新），并结合 `data/vrs.json` 为全球头部战队与中国战队（TYLOO、LVG、RA 等）建档。
   - **交付物**：更新 `data/updates.yaml` & `content/history/01-update-timeline.md`、新建 `content/esports/03-major-history-and-teams.md`、`mkdocs.yml`、`data/eval/questions.yaml`（+8 题）。
   - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-data-sync`、`cs2-kb-eval-and-release`
@@ -128,7 +128,7 @@
     3. 运行 eval_retrieval.py 3 验证 hybrid 后端 Hit@3 > 现有 BGE 94.3% 且无其他题目退化，补齐单元测试并跑全量 pytest。
     ```
 
-- [ ] **B2（P1）评测体系升级：多块聚合评测 + 扩充至 120–150 题（含防幻觉与时效拒答题）**
+- [x] **B2（P1）评测体系升级：多块聚合评测 + 扩充至 120–150 题（含防幻觉与时效拒答题）**
   - **目标**：当前评测只检查"单个切片是否含全部关键词"，无法衡量多切片协同；同时缺少"不能回答的问题"（例如"推荐一个最稳的第三方开箱网""告诉我今天龙狙准确价格"）。
   - **交付物**：升级 `scripts/eval_retrieval.py`（增加 `multi_hit@k` 多切片联合覆盖指标）、`data/eval/questions.yaml`（扩充至 120+ 题，含合规拒答/时效 boundary 测试集）、`tests/test_eval_retrieval.py`。
   - **依赖 Skills**：`cs2-kb-eval-and-release`
@@ -142,7 +142,7 @@
     3. 跑完四步验收并更新 README.md 中的评测基线数据表。
     ```
 
-- [ ] **B3（P1）封装本地 CS2 知识库 MCP Server / 问答 API**
+- [x] **B3（P1）封装本地 CS2 知识库 MCP Server / 问答 API**
   - **目标**：让外部 AI Agent（如 Antigravity、Claude Desktop、团队客服机器人）可以直接把本仓库当作工具调用，而不必每次重读文件。
   - **交付物**：`scripts/mcp_server.py`（基于官方 Python `mcp` SDK，提供 `search_cs2_kb`、`get_weapon_stats`、`get_map_callouts`、`get_vrs_standings`、`get_resource_info` 等工具）、`requirements-mcp.txt`、`tests/test_mcp_server.py`、接入文档。
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-eval-and-release`
@@ -160,7 +160,7 @@
 
 ### 阶段 C：自动化同步与质量门禁（让知识库自己"保鲜"且不改坏）
 
-- [ ] **C1（P1）Valve 官方更新日志自动抓取与草稿生成脚本**
+- [x] **C1（P1）Valve 官方更新日志自动抓取与草稿生成脚本**
   - **目标**：消除人工紧盯 `blog.counter-strike.net` 的成本，通过 Steam News API 自动发现 CS2（AppID 730）新补丁并生成更新草稿。
   - **交付物**：`scripts/fetch_patch_notes.py`、`tests/test_fetch_patch_notes.py`、`.github/workflows/check-updates.yml`（定时拉取并可输出更新摘要文件或创建 PR）。
   - **依赖 Skills**：`cs2-kb-data-sync`
@@ -174,7 +174,7 @@
     3. 添加 .github/workflows/check-updates.yml 定时检查任务，并运行 pytest 与 build.py 验证通过。
     ```
 
-- [ ] **C2（P2）饰品静态元数据快照接入（武器箱 / 收藏品 / 皮肤列表）**
+- [x] **C2（P2）饰品静态元数据快照接入（武器箱 / 收藏品 / 皮肤列表）**
   - **目标**：补齐"某个皮肤出自哪个箱子/收藏品、最高最低磨损是多少（float cap）"这类机器可读事实库。
   - **交付物**：`scripts/sync_skins_meta.py`、`data/collections_index.json`（精选摘要，控制体积避免拖慢浏览器端加载）、`tests/test_sync_skins_meta.py`。
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-eval-and-release`
@@ -206,8 +206,8 @@
     3. 本地运行全部测试与构建验证通过。
     ```
 
-- [ ] **C4（P2）月度链接巡检与未决资源条目收敛**
-  - **目标**：定期清理 `data/link_report.csv` 中被拦截或待查站点，并追踪目前唯一未决的 `res-youpin898-com`（悠悠有品当前 CS2 出售费率官方公示）及历史 `conflict` 条目。
+- [x] **C4（P2）月度链接巡检与未决资源条目收敛**
+  - **目标**：定期清理 `data/link_report.csv` 中被拦截或待查站点，并追踪当前主要未决的 `res-youpin898-com`（悠悠有品当前 CS2 出售费率官方公示）、`res-r8game-com`（活动外费率）及历史 `conflict` 条目。
   - **交付物**：更新 `data/overrides.yaml`、`data/link_report.csv`、`.github/workflows/link-check.yml`（按月运行并产出巡检报告）。
   - **依赖 Skills**：`cs2-kb-resource-review`
   - **提示词**：
@@ -224,7 +224,7 @@
 
 ### 阶段 D：Wiki 阅读体验与历史文档治理
 
-- [ ] **D1（P2）Wiki 交互小工具与页面元数据徽章**
+- [x] **D1（P2）Wiki 交互小工具与页面元数据徽章**
   - **目标**：增强静态站实用性，例如在页面顶部自动展示「核验日期 / 置信度 / 易变性」徽章，在经济或武器页提供纯前端 JS 交互对比器或经济计算器。
   - **交付物**：更新 `scripts/wiki_assets.py` / `scripts/build.py`、`wiki/` 前端脚本样式。
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-eval-and-release`
@@ -253,7 +253,15 @@
 
 ---
 
-Sprint 1 已完成本地验收。464 段语料覆盖原 70 道题，混合检索 Hit@3 为 70/70，BGE 为 69/70，TF-IDF 为 66/70。见[逐题报告](../build/retrieval_eval.json)、[CI 门禁](../.github/workflows/ci.yml)和[归档说明](glm/README.md)。
+Sprint 1 完成本地验收时，464 段语料覆盖原 70 道题，混合检索 Hit@3 为 70/70，BGE 为 69/70，TF-IDF 为 66/70。见 [CI 门禁](../.github/workflows/ci.yml)和[归档说明](glm/README.md)。
+
+Sprint 2 已完成 A1 和 A2。七图各收录 8 个点位，其中 36 条依据 Valve 客户端地图标注，20 条依据社区作者的单点演示，游戏内实投待复核。另有 5 类、24 条控制台指令。558 段语料覆盖全部 88 道题，浏览器和命令行混合检索 Hit@3 均为 88/88，21 项测试通过。[点位数据](../data/lineups.yaml) · [指令数据](../data/commands.yaml) · [逐题报告](../build/retrieval_eval.json)
+
+Sprint 3 已完成 A3、A6、C1 和 C4。[饰品进阶](../content/trading/04-patterns-and-collections.md)与[Major 档案](../content/esports/03-major-history-and-teams.md)已入库，补丁快照收录最近 20 条 Valve 公告。[月度巡检](../data/link_reviews/2026-11.md)覆盖 126 条资源，悠悠有品 CS2 出售费率与 R8GAME 活动外费率继续待核。新加坡 Major 决赛定于 12 月 13 日，赛果留待赛后复核。本轮 613 段语料、106 道题，混合检索 Hit@3 为 106/106，29 项测试通过。
+
+Sprint 4 阶段验收时已有 126 道评测题与 628 段语料，支持单段、联合覆盖和指定来源的边界题评测。本地 MCP 提供五个工具，Wiki 新增武器对比和核验信息，饰品索引涵盖 4 个箱子与 7 个收藏品。当前数据已在收尾阶段扩展到 143 题与 650 段语料。[逐题报告](../build/retrieval_eval.json) · [MCP 客户端接入](MCP.md) · [收藏品主数据](../data/collections_index.json)
+
+收尾完成 A4 和 A5。[Demo 复盘指南](../content/gameplay/05-tactics-and-demo-review.md)中的 awpy 示例已用公开 Mirage 录像核对，第一回合的首杀出现在 tick 2136。[核心机制与反作弊专题](../content/gameplay/06-core-mechanics-and-anticheat.md)补齐 Valve 判定、平台要求和国服防沉迷规则。两个专题共新增 16 题，混合检索全部命中。全库 650 段、143 题，混合检索单段 Hit@3 为 140/143，按题型验收为 143/143，68 项测试通过。[逐题报告](../build/retrieval_eval.json)
 
 ## 三、推荐执行节奏（4 个 Sprint 排期建议）
 
@@ -263,3 +271,30 @@ Sprint 1 已完成本地验收。464 段语料覆盖原 70 道题，混合检索
 | **Sprint 2（玩家最高频内容）** | `A1`（分两批）+ `A2` | 补齐实战道具点位与控制台/设置指令两大日均检索最高频板块 |
 | **Sprint 3（生态深度 + 自动同步）** | `A3` + `A6` + `C1` + `C4` | 补齐饰品进阶、Major 完整档案；打通 Valve 补丁日志与链接月度巡检 |
 | **Sprint 4（AI 产品化输出）** | `B2` + `B3` + `C2` + `D1` | 扩充 120+ 题含边界拒答评测；封装本地 MCP Server 供外部 Agent 调用；优化 Wiki 交互 |
+
+## 四、当前剩余任务清单
+
+15 项开发任务已完成。下面的事项属于持续维护、事件触发更新或仍有证据缺口，不再作为未完成 Sprint 任务统计。
+
+### 需要继续核验的资料
+
+- **悠悠有品费率**：确认当前 CS2 普通出售卖家费率、提现费率的适用业务和生效时间。当前收费表将 0% 列在 CS:GO 项下，条目标记为 `needs_review`。
+- **R8GAME 费率**：确认活动起止日期、订单适用条件和活动外交易与提现费率。官网只确认活动期间的减免，条目标记为 `needs_review`。
+- **地图池官方依据**：将 Premier Season 5 的 Active Duty 名单从第三方交叉资料替换或补充为 Valve 官方公告，更新 `data/facts.yaml`、`data/maps.yaml` 和 `content/newbie/03-rank-and-maps.md`。
+- **受限资源入口**：复核 NGA 的 CS2 分区、Counter-Strike Wiki、CSGOLuck 主站和 Esportal 迁移后的服务状态。HTTP 403 或跳转本身不能作为停运结论。
+- **Lineups 实投回归**：地图更新后在当前客户端练习房逐条复现点位，记录失效条目并更新 `data/lineups.yaml`。现有点位部分依赖客户端标注和社区演示，仍需游戏内实投核对。
+
+### 需要按周期执行的维护
+
+- **每日**：运行 VRS 同步工作流，发现榜单提交变化后重建 Wiki 和语料。
+- **每日**：运行 Valve Steam News 补丁快照工作流，检查新增公告并将重要变更编入中文时间线。
+- **每月**：运行资源链接巡检，处理死链、域名跳转和长期受限条目，刷新 `data/link_reviews/`。
+- **每月或版本更新后**：复核高易变文章的 `as_of`、武器价格、地图池、交易费率、赛事赛程和平台规则。
+- **每次主数据变更后**：执行 `build.py`、`mkdocs build --strict`、双后端评测和 `pytest`。
+
+### 需要在事件发生后更新的内容
+
+- **PGL 新加坡 Major 决赛结束后**：补齐冠军、亚军、最终比分和 HLTV MVP，更新 Major 历史、时间线、事实数据、评测题和 VRS 相关说明。
+- **Valve 重大更新后**：检查武器、地图、经济、换弹、C4、交易保护和反作弊文章，更新对应结构化数据及来源日期。
+- **Steam 或第三方平台规则变化后**：重新核对交易保护、令牌限制、提现费率和平台活动说明，保留旧规则的历史上下文。
+- **点位来源或地图几何变化后**：重新验证相关投掷点位，标注失效原因并补充新的官方或作者来源。
