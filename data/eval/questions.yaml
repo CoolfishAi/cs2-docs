@@ -1,0 +1,79 @@
+# 评测集：每题 must 为"一个能回答该问题的片段"必须同时包含的关键词；
+# truth 为标准答案要点。用于 scripts/eval_retrieval.py（检索 recall@k）与人工评 AI 回答。
+questions:
+  # ---- 新手 ----
+  - {q: CS2 的竞技赛制是什么，多少分赢？, must: [MR12, "13"], truth: 每半场12回合，先赢13回合}
+  - {q: 手枪局每人起手多少钱？, must: ["800", 手枪局], truth: 800美元}
+  - {q: 连败补偿最高多少？, must: ["3400", 连败], truth: 1400起每次+500，上限3400}
+  - {q: 赢一局后连败补偿会清零吗？, must: [下降一档], truth: 不清零，只降一档}
+  - {q: 用 AWP 击杀一个人奖励多少钱？, must: [AWP, "100"], truth: 100}
+  - {q: 什么是 Eco 局？, must: [Eco, 存钱], truth: 少买或不买，为下一局攒钱}
+  - {q: 炸弹爆炸获胜每人拿多少钱？, must: ["3500"], truth: 3500}
+  - {q: Premier 分数蓝色是多少分？, must: ["10,000", 蓝], truth: 10000–14999}
+  - {q: 国内玩家怎么开始玩 CS2？, must: [完美, Steam], truth: Steam下载，选官匹/完美/5E/B5}
+  - {q: 完美平台还收费吗？有大会员吗？, must: [免费, 完美], truth: 已全免费运营，付费通道关闭}
+  - {q: 新手练枪用哪个创意工坊地图？, must: [aim_botz], truth: aim_botz}
+  - {q: 怎么调准星？, must: [crashz], truth: crashz 准星生成器或准星码}
+  - {q: 现在的竞技地图池有哪些？, must: [Anubis, Mirage], truth: 7张Active Duty，见文章}
+  - {q: Cache 地图什么时候回来的？, must: [Cache, Overpass], truth: Premier第5赛季约2026-07}
+  - {q: FACEIT 适合谁？, must: [FACEIT, 进阶], truth: 进阶与海外场景}
+  # ---- 饰品交易 ----
+  - {q: 磨损值 float 的五个档位范围？, must: ["0.07", "0.15", "0.38", "0.45"], truth: FN 0-0.07 MW -0.15 FT -0.38 WW -0.45 BS -1}
+  - {q: 崭新出厂对应的 float 范围？, must: [崭新出厂, "0.07"], truth: 0.00–0.07}
+  - {q: 什么是模板号（paint seed）？, must: [模板号, 图案], truth: 决定同磨损档内图案位置}
+  - {q: 2025年10月的合成更新是什么？, must: ["5 件", 刀], truth: 5件红色可合成刀或手套}
+  - {q: 成交前的三查是哪三查？, must: [三查, 印花], truth: float档位、模板号特殊属性、印花挂件}
+  - {q: 什么是检视链接？, must: [检视链接, "steam://"], truth: steam://run/730开头，读取float等}
+  - {q: Steam 社区市场手续费多少，能提现吗？, must: ["15%", 不可提现], truth: 约15%，不可提现}
+  - {q: 黄盾是什么？, must: [黄盾, "7 天"], truth: 交易保护7天不能再交易但可在游戏中使用}
+  - {q: 撤回交易有什么代价？, must: ["30 天", 撤回], truth: 发起撤回方30天交易与市场冷却}
+  - {q: 新设备登录后多久不能交易？, must: ["7 天", 新设备], truth: 7天，手机令牌满7天可免}
+  - {q: 第一次开 Steam 令牌多久能交易？, must: ["15 天", 令牌], truth: 15天}
+  - {q: Steam 客服能不能帮我解除交易限制？, must: [客服, 无法], truth: 不能}
+  - {q: BUFF 出售手续费多少？, must: [BUFF, "1.5%"], truth: 1.5%}
+  - {q: Skinport 卖家费率多少？, must: [Skinport, "8%"], truth: 8%，≥€1000 6%，私下2%}
+  - {q: CSFloat 的提现费怎么算？, must: [CSFloat, "0.5%"], truth: 0.5%–2.5%按累计成交递减}
+  - {q: 想租赁饰品选哪个平台？, must: [租赁, 悠悠], truth: 悠悠有品}
+  - {q: 整账号出租有风险吗？, must: [整账号, 封禁], truth: 违反Steam协议可能封号}
+  - {q: 第三方开箱网站合规吗？, must: [开箱, 灰色], truth: 监管灰色地带，未成年人不可参与，不推荐}
+  - {q: 怎么防钓鱼和假客服？, must: [钓鱼, 域名], truth: 只走官网，不点站外登录链接}
+  # ---- 赛事 ----
+  - {q: Major 有几支队伍，怎么晋级？, must: ["32", 瑞士轮], truth: 32队，3个瑞士轮阶段，3胜晋级3负淘汰}
+  - {q: Major 季后赛赛制？, must: [单败, Bo5], truth: 8队单败，Bo3，决赛Bo5}
+  - {q: VRS 是什么？, must: [VRS, 邀请], truth: Valve区域排名，决定Major邀请}
+  - {q: 2026年6月的Major谁夺冠？, must: [Cologne, Falcons], truth: Falcons 3-0 FURIA}
+  - {q: 新加坡 Major 什么时候？, must: [新加坡, "12-13"], truth: 2026-11-24至12-13}
+  - {q: 上海 Major 有什么特别？, must: [上海, 125], truth: 首次中国内地，奖金125万美元}
+  - {q: HLTV 和 Liquipedia 分别查什么？, must: [HLTV, Liquipedia], truth: HLTV新闻统计，Liquipedia赛制历史}
+  - {q: 哪里看中文解说？, must: [B 站, 中文], truth: B站直播、完美电竞APP}
+  - {q: KAST 是什么？, must: [KAST], truth: 每回合击杀助攻存活或被补枪占比}
+  - {q: Rating 2.1 是什么？, must: [Rating, "1.00"], truth: HLTV综合评分，约1.00为平均}
+  - {q: CAC 亚洲邀请赛是什么，奖金多少？, must: [CAC, "100 万"], truth: 完美世界主办，2025年10月，奖金100万美元}
+  # ---- 武器与装备 ----
+  - {q: AK-47 多少钱，能一枪穿头吗？, must: [AK-47, "2,700", 一枪], truth: $2700，全距离穿头盔一枪毙命}
+  - {q: M4A4 和 M4A1-S 现在多少钱，有什么区别？, must: [M4A4, M4A1-S, "2,900", "20"], truth: 都是$2900；M4A4 30发，M4A1-S消音无弹道但20发}
+  - {q: FAMAS 现在多少钱？, must: [FAMAS, "1,950"], truth: $1950}
+  - {q: MP7 和 MP5-SD 2026年降价后多少钱？, must: [MP7, MP5-SD, "1,400"], truth: $1400}
+  - {q: P90 击杀一个人奖励多少钱？, must: [P90, "300"], truth: $300（低于其他SMG的$600）}
+  - {q: 内格夫 Negev 现在多少钱？, must: [Negev, "1,700"], truth: $1700}
+  - {q: 沙鹰（Desert Eagle）多少钱，穿甲高吗？, must: [Desert Eagle, "700", "93.2%"], truth: $700，93.2%穿甲，中近距离穿头甲一枪头}
+  - {q: XM1014 连喷击杀奖励是多少？, must: [XM1014, "600"], truth: $600}
+  - {q: 烟雾弹多少钱，持续多久，能被手雷炸散吗？, must: [烟雾弹, "300", "18"], truth: $300，约18秒，可被HE手雷短暂炸散}
+  - {q: CT 的燃烧弹和 T 的燃烧瓶有什么区别？, must: ["500", "400", "5.5"], truth: CT $500约5.5秒瞬燃，T $400约7秒面积大}
+  - {q: 全甲和半甲分别多少钱？, must: ["650", "1,000"], truth: 半甲$650，全甲$1000（补头盔$350）}
+  - {q: 拆弹器多少钱，能缩短多少拆包时间？, must: [拆弹器, "400", "5 秒"], truth: $400，10秒缩短至5秒}
+  # ---- 地图点位 ----
+  - {q: Mirage 的 VIP 在国际服叫什么？, must: [Mirage, Window], truth: Window / Sniper's Nest}
+  - {q: Mirage 的三明治（Sandwich）和跳台（Stairs）在哪？, must: [三明治, 跳台], truth: 三明治在A1出口与跳台间凹槽，跳台连接丛林与A包点}
+  - {q: Inferno 的香蕉道（Banana）通向哪个包点？, must: [香蕉道, B], truth: 通向B包点}
+  - {q: Inferno 的大坑（Pit）和图书馆（Library）在哪？, must: [Pit, Library], truth: A包点附近守点与转点房间}
+  - {q: Dust II 的 XBOX 和 A小（Catwalk）是什么关系？, must: [XBOX, Catwalk], truth: 中路跳箱（Xbox）上方通向A小道}
+  - {q: Nuke 的铁门（Squeaky）和三楼（Heaven）分别是什么？, must: [Squeaky, Heaven], truth: Squeaky是进A点单门，Heaven是俯瞰A点的二层高台}
+  - {q: Ancient 的甜甜圈（Donut）连接哪里？, must: [甜甜圈, Donut, A], truth: 连通中路与A包点的圆形通道}
+  - {q: Anubis 的水下运河和黑屋怎么走？, must: [Anubis, Canal, Dark], truth: 水路Canal通向地下黑屋Dark进而进攻B包点}
+  - {q: Cache 的叉车（Forklift）和棋盘格（Checkers）在哪？, must: [Forklift, Checkers], truth: 叉车在A点，棋盘格/毒气室在B区与管道相连}
+  # ---- 版本更新史与 Major 冠军 ----
+  - {q: CS2 什么时候正式上线替代 CS:GO 的？, must: ["2023-09-27", "CS:GO"], truth: 2023年9月27日}
+  - {q: 2026年3月换弹机制改了什么？, must: ["2026", 换弹, 丢弃], truth: 2026-03-18起换弹丢弃当前弹匣剩余子弹}
+  - {q: 2026年7月 C4 炸弹爆炸机制改成了什么？, must: ["2026-07-08", 冲击波, 墙体], truth: 改为受墙体阻挡的空间冲击波，血条显示存活预览}
+  - {q: 哥本哈根、上海、奥斯汀三届 CS2 Major 的冠军分别是谁？, must: [NAVI, Spirit, Vitality], truth: 哥本哈根NAVI、上海Team Spirit、奥斯汀Team Vitality}
