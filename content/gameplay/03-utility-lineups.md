@@ -15,7 +15,7 @@ related_resources: [res-counter-strike-net, res-steamcommunity-com-yprac]
 
 # 在练习房复现地图道具点位
 
-想练哪颗道具，先在[七张地图的点位表](../reference/lineups.md)里按地图和目标位置查找。每条都有起点、准星、按键和出处。各图的中文报点与英文名称可在[地图报点表](../reference/maps.md)对照。
+想练哪颗道具，先在[七张地图的点位表](../reference/lineups.md)里按地图和目标位置查找。每条都有起点、准星、按键和出处。各图的中文报点与英文名称可在[地图报点表](../reference/maps.md)对照。当前版本的逐条复现结果记录在仓库文件 `data/lineup_regression_2026-11.md`，该清单在有客户端环境时逐项更新。
 
 
 ```mermaid

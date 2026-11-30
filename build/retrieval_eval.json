@@ -4,21 +4,21 @@
   "k": 3,
   "coverable": 141,
   "task_coverable": 143,
-  "corpus_sha256": "0f7d244ab90a1735952d707baa4ac913b7fa7d8b50e04c0e5f3e3166b93faaa4",
+  "corpus_sha256": "97793bc8fa5d8643296b45e2882d5dded95b30ab7ac0cadd339a691b98af530d",
   "questions_sha256": "069864ad9516f72b8d7b1ef5561320bcc4e6584b2cb93d9d52457e526b19796a",
   "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
   "metrics": {
     "tfidf": {
-      "hit_at_1": 109,
-      "hit_at_k": 137,
-      "hit_rate_at_k": 0.958041958041958,
-      "mrr_at_k": 0.8508158508158509,
-      "multi_hit_at_k": 139,
-      "multi_hit_rate_at_k": 0.972027972027972,
+      "hit_at_1": 110,
+      "hit_at_k": 138,
+      "hit_rate_at_k": 0.965034965034965,
+      "mrr_at_k": 0.8578088578088578,
+      "multi_hit_at_k": 140,
+      "multi_hit_rate_at_k": 0.9790209790209791,
       "by_kind": {
         "single": {
           "count": 132,
-          "hits": 129
+          "hits": 130
         },
         "multi": {
           "count": 4,
@@ -31,10 +31,10 @@
       }
     },
     "bge": {
-      "hit_at_1": 112,
+      "hit_at_1": 111,
       "hit_at_k": 134,
       "hit_rate_at_k": 0.9370629370629371,
-      "mrr_at_k": 0.8566433566433567,
+      "mrr_at_k": 0.8519813519813519,
       "multi_hit_at_k": 137,
       "multi_hit_rate_at_k": 0.958041958041958,
       "by_kind": {
@@ -420,23 +420,23 @@
       "coverable": true,
       "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": null,
-        "multi_hit_rank": null,
-        "task_hit_rank": null,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
           "term-Active Duty",
           "kb-gameplay-002#0",
-          "fact-map-rotation-history"
+          "fact-map-pool"
         ]
       },
       "bge": {
-        "first_hit_rank": 1,
-        "multi_hit_rank": 1,
-        "task_hit_rank": 1,
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
         "top_ids": [
-          "fact-map-pool",
           "term-Active Duty",
-          "kb-gameplay-002#0"
+          "kb-gameplay-002#0",
+          "fact-map-pool"
         ]
       }
     },
@@ -450,13 +450,13 @@
       "coverable": true,
       "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 3,
-        "multi_hit_rank": 3,
-        "task_hit_rank": 3,
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
+          "fact-map-pool",
           "kb-esports-002#6",
-          "patch-1847286114034398",
-          "kb-gameplay-002#8"
+          "patch-1847286114034398"
         ]
       },
       "bge": {
@@ -2523,7 +2523,7 @@
         "top_ids": [
           "cmd-mp-restartgame",
           "term-拆弹器",
-          "kb-gameplay-005#7"
+          "cmd-mp-warmup-end"
         ]
       },
       "bge": {
@@ -4364,7 +4364,7 @@
         "top_ids": [
           "kb-gameplay-006#5",
           "term-Active Duty",
-          "term-红锁"
+          "fact-map-pool"
         ]
       },
       "bge": {

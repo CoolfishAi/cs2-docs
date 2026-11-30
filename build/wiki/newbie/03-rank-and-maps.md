@@ -1,6 +1,6 @@
 # 段位（Premier）、地图与设置
 
-<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
+<dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>高</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
 
 
 ```mermaid
@@ -30,9 +30,9 @@ Premier（优先模式）使用 **CS Rating** 数值而不是传统段位。分�
 > 提示：颜色分界为社区整理，赛季规则可能调整，请以游戏内和官方公告为准。
 
 ## 地图池（Active Duty） { #section-2 }
-> 置信度中等：下面名单经两个第三方来源交叉（Fandom、交易站资料，联网检索 2026-11-30），尚未对照 Valve 官方更新日志；地图池轮换很快，**引用前请再看官方公告**。
+> 下面名单按 Valve 2026-07-08 官方更新说明核对。地图池轮换很快，赛季或版本变化后仍应重新查看官方公告。
 
-据检索，当前 Active Duty 池为 7 张：Ancient、Anubis、Cache、Dust II、Inferno、Mirage、Nuke。Cache 于 Premier 第 5 赛季（约 2026-07）加入，Overpass 被移出，转入预备/休闲池。
+Valve 的 Premier Season Five 更新说明将 Cache 加入 Active Duty 地图池并移除 Overpass。当前 7 张 Active Duty 地图为 Ancient、Anubis、Cache、Dust II、Inferno、Mirage、Nuke。[Valve 官方更新](https://steamcommunity.com/games/CSGO/announcements/detail/701021228894259246)
 
 地图池会按赛季或更新轮换，新手建议先把 **Mirage、Inferno、Dust II** 里的一张练熟（点位资料最多）。
 
