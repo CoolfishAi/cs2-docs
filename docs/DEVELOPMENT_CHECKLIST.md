@@ -63,7 +63,7 @@
     请执行任务 A3：编写饰品进阶百科 content/trading/04-patterns-and-collections.md。
     要求：
     1. 系统整理多普勒（Doppler Phase 1–4、Ruby/Sapphire/Black Pearl）与伽马多普勒（Emerald）、渐变之色（Fade %）、表面淬火（Case Hardened 蓝顶模板）、大理石渐变（Fire & Ice）的识别逻辑与定价影响。
-    2. 说明 CS2 武库更新后的印花自由摆放/旋转、刮印花规则、武器箱与纪念品收藏品区别（参考 data/resources.yaml 中的 CSFloat/BUFF/csgoskins.gg 等已收录工具）。
+    2. 说明 CS2 武库更新后的印花自由摆放/旋转、刮印花规则、武器箱与纪念品收藏品区别（参考 data/resources.yaml 中的 [CSFloat](https://csfloat.com)、[BUFF](https://buff.163.com)、[csgoskins.gg](https://csgoskins.gg) 等已收录工具）。
     3. 强制遵守 AGENTS.md 合规要求：附带波动与非投资建议免责声明，严禁推荐任何第三方开箱或博彩站点。
     4. 同步补充约 10 条饰品术语到 content/glossary.yaml（注意含英文逗号/冒号的 def 加双引号），在 mkdocs.yml 注册，追加 10 道评测题并完成四步验收。
     ```
@@ -161,7 +161,7 @@
 ### 阶段 C：自动化同步与质量门禁（让知识库自己"保鲜"且不改坏）
 
 - [x] **C1（P1）Valve 官方更新日志自动抓取与草稿生成脚本**
-  - **目标**：消除人工紧盯 `blog.counter-strike.net` 的成本，通过 Steam News API 自动发现 CS2（AppID 730）新补丁并生成更新草稿。
+  - **目标**：消除人工紧盯 [blog.counter-strike.net](https://blog.counter-strike.net) 的成本，通过 Steam News API 自动发现 CS2（AppID 730）新补丁并生成更新草稿。
   - **交付物**：`scripts/fetch_patch_notes.py`、`tests/test_fetch_patch_notes.py`、`.github/workflows/check-updates.yml`（定时拉取并可输出更新摘要文件或创建 PR）。
   - **依赖 Skills**：`cs2-kb-data-sync`
   - **提示词**：

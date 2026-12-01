@@ -96,6 +96,7 @@ python -m pytest
 ## 开发清单与协作规范
 
 - [开发清单与提示词手册](docs/DEVELOPMENT_CHECKLIST.md)记录了 4 个阶段共 15 项已完成任务、验收结果与可复用的提示词。
+- [发布状态摘要](docs/RELEASE_STATUS.md)集中记录当前快照、未决证据、客户端回归和发布前命令。
 - [项目协作规则](AGENTS.md)：单一数据源、环境命令、合规红线与验证要求。
 - 工作区 Skills（`.agents/skills/`）：
   - `cs2-kb-article`：场景文章、术语表与时效事实编写规范。

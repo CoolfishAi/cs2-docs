@@ -42,6 +42,13 @@
   text-align: center;
 }
 
+.md-typeset pre.mermaid code {
+  display: block;
+  overflow-x: auto;
+  text-align: left;
+  white-space: pre;
+}
+
 .md-typeset .mermaid svg {
   max-width: 100%;
   height: auto;

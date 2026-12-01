@@ -5,7 +5,9 @@
   const render = () => {
     if (!window.mermaid) return;
     window.mermaid.initialize({ startOnLoad: false, securityLevel: "strict", theme: "neutral" });
-    window.mermaid.run({ nodes: [...blocks] });
+    window.mermaid.run({ nodes: [...blocks] }).catch((error) => {
+      console.warn("Mermaid rendering failed", error);
+    });
   };
 
   if (window.mermaid) {
