@@ -1,11 +1,21 @@
 (() => {
-  const blocks = document.querySelectorAll("pre.mermaid");
+  const blocks = [...document.querySelectorAll("pre.mermaid-diagram")];
   if (!blocks.length) return;
+
+  // MkDocs SuperFences wraps the diagram source in a <code> element. Mermaid
+  // 11 expects the selected node's contents to be the diagram source itself.
+  // Passing the <pre> with its child <code> makes Mermaid parse the literal
+  // "<code>..." wrapper and report an UnknownDiagramError.
+  const nodes = blocks.map((block) => {
+    const code = block.querySelector("code");
+    if (code) block.textContent = code.textContent;
+    return block;
+  });
 
   const render = () => {
     if (!window.mermaid) return;
     window.mermaid.initialize({ startOnLoad: false, securityLevel: "strict", theme: "neutral" });
-    window.mermaid.run({ nodes: [...blocks] }).catch((error) => {
+    window.mermaid.run({ nodes }).catch((error) => {
       console.warn("Mermaid rendering failed", error);
     });
   };

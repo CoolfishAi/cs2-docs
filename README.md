@@ -31,9 +31,10 @@ py -3.12 -m venv .venv
 | [武器箱与收藏品索引](data/collections_index.json) | 精选 4 个武器箱和 7 个收藏品，含隐秘级涂装的归属与磨损区间，以及所选箱子的稀有特殊物品。使用 `python scripts/sync_skins_meta.py` 可从固定上游提交重建快照 |
 | [控制台指令](data/commands.yaml) | 指令示例、用途、适用范围和版本来源，对应 Wiki 指令参考页与 `command` 语料 |
 | `data/vrs.json` | Valve 全球、欧洲、美洲和亚洲各榜前 30 名的积分及阵容，含榜单日期和固定提交来源 |
-| `content/` | 17 篇场景文章及 63 条术语，含[战术与 Demo 复盘](content/gameplay/05-tactics-and-demo-review.md)、[游戏机制与反作弊](content/gameplay/06-core-mechanics-and-anticheat.md)、[饰品模板与收藏品](content/trading/04-patterns-and-collections.md)和[Major 历史与战队](content/esports/03-major-history-and-teams.md) |
+| [战队档案](data/teams.yaml) | 8 支全球与中国战队的 VRS 快照、别名、登记阵容和赛事履历，对应 Wiki 战队参考页与 `team` 语料 |
+| `content/` | 18 篇场景文章及 63 条术语，含[战术与 Demo 复盘](content/gameplay/05-tactics-and-demo-review.md)、[逐图战术](content/gameplay/07-map-tactics.md)、[游戏机制与反作弊](content/gameplay/06-core-mechanics-and-anticheat.md)、[饰品模板与收藏品](content/trading/04-patterns-and-collections.md)和[Major 历史与战队](content/esports/03-major-history-and-teams.md) |
 
-2026-11-30 对原有 13 条待核资源逐项复查，11 条已处置。悠悠有品当前 CS2 出售费率与 R8GAME 活动外费率仍待官方明确。BitSkins 和 WTFSkins 保留为历史记录，CSGO Trader 的两条记录合并并保留双方来源。资源页“复核记录”可查看逐项依据。状态 `verified` 对应记录中的核验范围，`needs_review` 表示仍有待查事项，`conflict` 表示来源存在未解决差异。
+2026-11-30 对原有 13 条待核资源逐项复查，11 条已处置。悠悠有品当前 CS2 出售费率与 R8GAME 活动外费率仍待官方明确。BitSkins 和 WTFSkins 保留为历史记录，CSGO Trader 的两条记录合并并保留双方来源。资源页“复核记录”可查看逐项依据。状态 `verified` 对应记录中的核验范围，`needs_review` 表示仍有待查事项，`conflict` 表示来源存在未解决差异。当前语料还包含 8 支战队档案和 18 篇场景文章。
 
 改动原始资源修正后可重新生成目录。以下命令使用上述虚拟环境中的 Python。
 
@@ -52,7 +53,7 @@ python scripts/build.py
 
 ## 补丁同步与资源巡检
 
-`python scripts/fetch_patch_notes.py` 从 Steam News 的 CS2 官方公告源读取带 `patchnotes` 标签的记录，按 GID 去重并保留最近 20 条。快照的 `as_of` 是最新一条补丁的 UTC 发布日期。运行构建后，可从 Wiki 的「Valve 官方补丁日志」或语义检索进入公告原文。[Steam News API](https://partner.steamgames.com/doc/webapi/ISteamNews)
+`python scripts/fetch_patch_notes.py` 从 Steam News 的 CS2 官方公告源读取带 `patchnotes` 标签的记录，按 GID 去重并保留最近 20 条。快照的 `as_of` 是最新一条补丁的 UTC 发布日期，并按公告文本标记地图、武器、经济、反作弊和交易等复核主题。运行构建后，可从 Wiki 的「Valve 官方补丁日志」或语义检索进入公告原文。[Steam News API](https://partner.steamgames.com/doc/webapi/ISteamNews)
 
 [补丁检查工作流](.github/workflows/check-updates.yml)每天北京时间 11:43 检查，也支持手动触发。运行摘要显示快照是否变化，`cs2-patch-notes` 附件提供完整 JSON。维护者可在本地重新抓取后核对差异，将重要变更编入中文里程碑。
 
@@ -64,7 +65,7 @@ python scripts/build.py
 
 MCP 客户端可通过 stdio 调用混合检索、武器、地图报点、VRS 和资源查询。在虚拟环境安装 `requirements-mcp.txt` 后，将 `mcp_config.json` 的 `mcpServers.cs2-kb.command` 设为该环境的 Python 绝对路径，`args` 设为仅包含 `scripts/mcp_server.py` 绝对路径的数组。首次检索需要准备模型，更新语料后重启客户端的服务进程。[可复制的配置与五个工具示例](docs/MCP.md)
 
-## 混合检索与 143 题评测
+## 混合检索与 152 题评测
 
 ```shell
 python scripts/search.py "队伍连输几局还能领多少钱？" -k 3
@@ -73,15 +74,15 @@ python scripts/eval_retrieval.py 3 --backend all
 
 命令行和浏览器默认使用倒数排名融合（RRF）。BGE 分支按 512 维归一化向量的余弦相似度排序；TF-IDF 分支按相邻字符匹配。两路等权，每路第 r 名贡献 `1/(10+r)`，无关键词匹配时沿用语义排序。命令行可用 `--backend bge` 或 `--backend tfidf` 单独检索。[模型说明](https://huggingface.co/BAAI/bge-small-zh-v1.5)
 
-[评测集](data/eval/questions.yaml)保留原 126 题，并为 Demo 复盘、核心机制与反作弊专题各增加 8 题，另有 1 题核查 R8GAME 手续费优惠的适用范围。2026-11-30 构建的 650 段语料中，141 题的全部关键词可在同一段找到，143 题均有满足题型要求的证据。
+[评测集](data/eval/questions.yaml)保留原题，并补充战队档案、逐图战术、eDPI、配置排错和饰品归属问题。当前构建包含 671 段语料，所有题目按题型要求检查证据覆盖。
 
 | 检索器 | 单段 Hit@1 | 单段 Hit@3 | 单段 MRR@3 | 前三段联合覆盖 | 边界题证据召回 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| BGE + TF-IDF（RRF） | 112/143 | 140/143 | 0.8753 | 143/143 | 7/7 |
-| 中文 BGE | 112/143 | 134/143 | 0.8566 | 137/143 | 7/7 |
-| 字符 bigram TF-IDF | 109/143 | 137/143 | 0.8531 | 139/143 | 7/7 |
+| BGE + TF-IDF（RRF） | 121/152 | 149/152 | 0.8816 | 152/152 | 7/7 |
+| 中文 BGE | 119/152 | 142/152 | 0.8542 | 145/152 | 7/7 |
+| 字符 bigram TF-IDF | 116/152 | 146/152 | 0.8542 | 148/152 | 7/7 |
 
-单段 Hit@3 要求前三条结果中有一段含全部关键词。联合覆盖允许不同片段分别提供答案要点。边界题还要求在指定资料页的单个片段中找到完整证据。按题型评分，混合检索命中普通题 132/132、跨条目题 4/4、边界题 7/7。在原 126 题上，混合检索、BGE、TF-IDF 的单段 Hit@3 分别为 123、121、120 题。[逐题报告](build/retrieval_eval.json)
+单段 Hit@3 要求前三条结果中有一段含全部关键词。联合覆盖允许不同片段分别提供答案要点。边界题还要求在指定资料页的单个片段中找到完整证据。按题型评分，混合检索命中普通题 141/141、跨条目题 4/4、边界题 7/7。[逐题报告](build/retrieval_eval.json)
 
 本地验收先在已安装 Wiki 依赖的 Python 3.12 虚拟环境中执行 `python -m pip install -r requirements-mcp.txt pytest python-docx openpyxl`，然后依次执行：
 

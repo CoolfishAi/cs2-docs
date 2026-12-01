@@ -10,9 +10,9 @@
 |---|---|---|
 | 资源索引层 | 126 条去重资源（11/13 待核已处置，悠悠有品 CS2 出售费率与 R8GAME 活动外费率仍待官方确认） | `data/resources.yaml`、`data/overrides.yaml`、`scripts/merge_resources.py`、`scripts/check_links.py` |
 | 知识本体主数据 | 武器 34 + 投掷物 6 + 装备 4；现役 7 图点位；2023–2026 更新里程碑 14 条；时效事实 14 条；VRS 四榜前 30 名 | `data/weapons.yaml`、`data/maps.yaml`、`data/updates.yaml`、`data/facts.yaml`、`data/vrs.json` |
-| 场景文章与术语 | 5 个场景共 17 篇文章；63 条中英术语 | `content/{newbie,gameplay,trading,esports,history}/`、`content/glossary.yaml` |
-| Wiki 与语义检索 | MkDocs Material 静态站 + 浏览器端 BGE-small-zh-v1.5 量化 ONNX 语义检索；共 650 段带锚点语料 | `scripts/build.py`、`mkdocs.yml`、`wiki/`、`scripts/retrieval.py` |
-| 自动化与评测 | VRS 每日自动同步 + Pages 部署；143 题评测混合检索 Hit@3 = 140/143（97.9%）、BGE = 134/143（93.7%）、TF-IDF = 137/143（95.8%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
+| 场景文章与术语 | 5 个场景共 18 篇文章；63 条中英术语 | `content/{newbie,gameplay,trading,esports,history}/`、`content/glossary.yaml` |
+| Wiki 与语义检索 | MkDocs Material 静态站 + 浏览器端 BGE-small-zh-v1.5 量化 ONNX 语义检索；共 671 段带锚点语料 | `scripts/build.py`、`mkdocs.yml`、`wiki/`、`scripts/retrieval.py` |
+| 自动化与评测 | VRS 每日自动同步 + Pages 部署；152 题评测混合检索 Hit@3 = 149/152（98.0%）、BGE = 142/152（93.4%）、TF-IDF = 146/152（96.1%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
 | 协作规范与 Skills | 常驻规则 + 4 个按需 Skill 已就位 | `AGENTS.md`、`.agents/skills/{cs2-kb-article,cs2-kb-resource-review,cs2-kb-data-sync,cs2-kb-eval-and-release}/` |
 
 ---

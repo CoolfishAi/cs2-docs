@@ -31,7 +31,8 @@
   background: var(--md-code-bg-color);
 }
 
-.md-typeset .mermaid {
+.md-typeset .mermaid,
+.md-typeset .mermaid-diagram {
   max-width: 100%;
   margin: 1rem 0 1.4rem;
   padding: .75rem;
@@ -42,14 +43,16 @@
   text-align: center;
 }
 
-.md-typeset pre.mermaid code {
+.md-typeset pre.mermaid code,
+.md-typeset pre.mermaid-diagram code {
   display: block;
   overflow-x: auto;
   text-align: left;
   white-space: pre;
 }
 
-.md-typeset .mermaid svg {
+.md-typeset .mermaid svg,
+.md-typeset .mermaid-diagram svg {
   max-width: 100%;
   height: auto;
 }
