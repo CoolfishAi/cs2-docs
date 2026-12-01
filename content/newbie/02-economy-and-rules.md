@@ -17,12 +17,12 @@ related_resources: [res-counter-strike-net, res-steamdb-info, res-prosettings-ne
 
 ```mermaid
 flowchart TD
-    A[回合结束] --> B[查看个人与队伍资金]
-    B --> C{下一回合目标}
-    C -->|完整装备| D[Full buy]
-    C -->|保留资金| E[Eco 或半起]
-    C -->|打断对手经济| F[Anti-eco]
-    D --> G[同步护甲、道具和保枪计划]
+    A["回合结束"] --> B["查看个人与队伍资金"]
+    B --> C{"下一回合目标"}
+    C -->|完整装备| D["Full buy"]
+    C -->|保留资金| E["Eco 或半起"]
+    C -->|打断对手经济| F["Anti-eco"]
+    D --> G["同步护甲、道具和保枪计划"]
     E --> G
     F --> G
 ```

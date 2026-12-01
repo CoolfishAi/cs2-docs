@@ -17,12 +17,12 @@ related_resources: [res-counter-strike-net, res-help-steampowered-com, res-pvp-w
 
 ```mermaid
 flowchart TD
-    A[遇到机制或平台提示] --> B{问题属于哪一层?}
-    B -->|服务器判定| C[Sub-tick、穿透与声音]
-    B -->|账号与对局| D[VAC、VAC Live、Trust Factor]
-    B -->|平台准入| E[PAC、5E、B5 要求]
-    B -->|国服合规| F[实名与防沉迷时段]
-    C --> G[以当前版本和官方资料核对]
+    A["遇到机制或平台提示"] --> B{"问题属于哪一层?"}
+    B -->|服务器判定| C["Sub-tick、穿透与声音"]
+    B -->|账号与对局| D["VAC、VAC Live、Trust Factor"]
+    B -->|平台准入| E["PAC、5E、B5 要求"]
+    B -->|国服合规| F["实名与防沉迷时段"]
+    C --> G["以当前版本和官方资料核对"]
     D --> G
     E --> G
     F --> G

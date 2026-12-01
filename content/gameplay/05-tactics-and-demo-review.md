@@ -17,11 +17,11 @@ related_resources: [res-github-com-akiver-cs-demo-manager, res-leetify-com, res-
 
 ```mermaid
 flowchart LR
-    A[下载 Demo] --> B[定位目标回合]
-    B --> C[记录首杀、补枪、道具与经济]
-    C --> D[对照成功回合与失败回合]
-    D --> E[写出一个可计数的训练目标]
-    E --> F[下一场复盘验证]
+    A["下载 Demo"] --> B["定位目标回合"]
+    B --> C["记录首杀、补枪、道具与经济"]
+    C --> D["对照成功回合与失败回合"]
+    D --> E["写出一个可计数的训练目标"]
+    E --> F["下一场复盘验证"]
 ```
 
 ## 看懂队友说的 Default、Split、Execute 和 Lurk

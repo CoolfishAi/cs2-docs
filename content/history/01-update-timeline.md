@@ -17,10 +17,10 @@ related_resources: [res-counter-strike-net, res-blog-counter-strike-net, res-ste
 
 ```mermaid
 flowchart LR
-    A[Valve 更新日志] --> B[按日期定位版本]
-    B --> C[确认机制、地图或经济改动]
-    C --> D[记录影响范围与核验日期]
-    D --> E[同步到时间线与评测题]
+    A["Valve 更新日志"] --> B["按日期定位版本"]
+    B --> C["确认机制、地图或经济改动"]
+    C --> D["记录影响范围与核验日期"]
+    D --> E["同步到时间线与评测题"]
 ```
 
 ## 2023：从 CS:GO 到 Source 2
@@ -55,8 +55,8 @@ flowchart LR
 布达佩斯是 Vitality 继奥斯汀后连续赢下的第二届 Major。逐届冠军、亚军、决赛比分及 HLTV MVP 见[历届 Major 与战队档案](../esports/03-major-history-and-teams.md)。[Valve 布达佩斯赛果](https://steamcommunity.com/games/CSGO/announcements/detail/500593045099512826) · [HLTV 布达佩斯 MVP](https://www.hltv.org/news/43450/zywoo-earns-historic-third-major-mvp-at-starladder-budapest) · [PGL 新加坡赛程](https://www.pglesports.com/cs2/pgl-major-singapore-2026/)
 
 ## 如何追踪官方更新日志
-1. **第一手来源**：官方更新日志固定发布于 `blog.counter-strike.net`（英文），暂无官方中文镜像，通常发布后几小时内 B 站、小黑盒与 NGA 会出现搬运翻译。
-2. **后台包体/未公布改动**：可通过 **SteamDB（`steamdb.info`）** 追踪客户端 Depot 变动与文本更新。
+1. **第一手来源**：官方更新日志固定发布于 [blog.counter-strike.net](https://blog.counter-strike.net)（英文），暂无官方中文镜像，通常发布后几小时内 B 站、小黑盒与 NGA 会出现搬运翻译。
+2. **后台包体/未公布改动**：可通过 **[SteamDB](https://steamdb.info)** 追踪客户端 Depot 变动与文本更新。
 
 ## 常见问题
 **Q：现在还能玩回 CS:GO 吗？** CS:GO 官方匹配服务器已随 CS2 上线退役，Steam 仅留有用于看老录像的旧版分支，国内部分第三方对战平台提供怀旧入口。

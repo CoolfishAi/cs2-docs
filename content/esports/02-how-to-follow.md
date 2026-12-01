@@ -15,11 +15,11 @@ related_resources: [res-hltv-org, res-liquipedia-net-counterstrike, res-bo3-gg, 
 
 ```mermaid
 flowchart TD
-    A[找到比赛] --> B[核对赛程与时区]
-    B --> C[查看对阵和地图]
-    C --> D[看回合数据与选手表现]
-    D --> E[回看关键回合]
-    E --> F[用官方公告或赛事页确认结果]
+    A["找到比赛"] --> B["核对赛程与时区"]
+    B --> C["查看对阵和地图"]
+    C --> D["看回合数据与选手表现"]
+    D --> E["回看关键回合"]
+    E --> F["用官方公告或赛事页确认结果"]
 ```
 
 ## 看比赛去哪
@@ -30,17 +30,17 @@ flowchart TD
 | B 站直播 | 国内中文转播主力（历届 Major 常见中文解说） |
 | 虎牙 / 斗鱼 | 赛事与主播频道 |
 | 完美电竞 APP | 国内赛事直播与赛程预约 |
-| 官方 Major 页面 | counter-strike.net 的 Major Hub，含 Pick'Em 入口 |
+| 官方 Major 页面 | [counter-strike.net](https://www.counter-strike.net) 的 Major Hub，含 Pick'Em 入口 |
 
 Major 期间请以官方公布的转播渠道为准，二路与切片作补充。
 
 ## 查赛程、赛果、排名
 | 想查什么 | 去哪里 |
 |---|---|
-| 新闻、实时比分、选手/战队统计 | HLTV（`hltv.org`） |
-| 赛事赛制、阵容变动、历史赛果、奖金 | Liquipedia（`liquipedia.net/counterstrike`） |
-| 地图池统计、比分 | bo3.gg |
-| 观赛人数统计 | Esports Charts（`escharts.com`） |
+| 新闻、实时比分、选手/战队统计 | HLTV（[hltv.org](https://hltv.org)） |
+| 赛事赛制、阵容变动、历史赛果、奖金 | Liquipedia（[liquipedia.net/counterstrike](https://liquipedia.net/counterstrike)） |
+| 地图池统计、比分 | [bo3.gg](https://bo3.gg) |
+| 观赛人数统计 | Esports Charts（[escharts.com](https://escharts.com)） |
 | 世界排名 | HLTV 世界排名（每周更新） |
 | Major 邀请依据 | [Valve 官方 VRS 排名快照](../reference/vrs.md)（另见[赛事体系](01-tournament-system.md)） |
 

@@ -8,7 +8,7 @@ confidence: medium
 volatility: high    # 规则持续调整，以 Steam 官方为准
 sources: [res-help-steampowered-com, res-counter-strike-net]
 related_resources: [res-help-steampowered-com, res-steamdb-info]
-disclaimer: 以 Steam 官方（help.steampowered.com）最新公告为准。
+disclaimer: 以 [Steam 官方](https://help.steampowered.com) 最新公告为准。
 ---
 
 # Steam 规则与账号安全：令牌、冷却、交易保护
@@ -18,12 +18,12 @@ disclaimer: 以 Steam 官方（help.steampowered.com）最新公告为准。
 
 ```mermaid
 flowchart TD
-    A[准备交易] --> B[确认交易对象与链接]
-    B --> C{是否出现异常提示?}
-    C -->|黄盾或新设备限制| D[暂停并查看 Steam 官方说明]
-    C -->|无异常| E[核对报价、物品和收货账号]
-    D --> F[等待限制结束或联系官方客服]
-    E --> G[确认后再接受报价]
+    A["准备交易"] --> B["确认交易对象与链接"]
+    B --> C{"是否出现异常提示?"}
+    C -->|黄盾或新设备限制| D["暂停并查看 Steam 官方说明"]
+    C -->|无异常| E["核对报价、物品和收货账号"]
+    D --> F["等待限制结束或联系官方客服"]
+    E --> G["确认后再接受报价"]
 ```
 
 ## Steam 社区市场
@@ -63,9 +63,9 @@ flowchart TD
 ## 账号安全清单
 1. **开启 Steam 手机令牌**，并保管好恢复码。
 2. **只走平台担保交易**，不要私下转账、不要先发货。
-3. **不点站外登录链接**；Steam 登录只在 `steamcommunity.com` / `store.steampowered.com`。
+3. **不点站外登录链接**；Steam 登录只在 [steamcommunity.com](https://steamcommunity.com) / [store.steampowered.com](https://store.steampowered.com)。
 4. **API Key 与交易链接不要泄露**：交易链接可被用来发恶意报价。
-5. 查对方历史：SteamRep（`steamrep.com`）。
+5. 查对方历史：SteamRep（[steamrep.com](https://steamrep.com)）。
 6. **不租出整账号**：整账号出租可能违反 Steam 用户协议并导致封禁。
 7. 浏览器扩展（CSGO Trader、SIH 等）注意权限，只从官方商店安装。
 

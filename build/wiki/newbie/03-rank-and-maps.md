@@ -5,11 +5,11 @@
 
 ```mermaid
 flowchart LR
-    A[Premier / CS Rating] --> B[理解分段与胜分]
-    B --> C[查看 Active Duty 地图池]
-    C --> D[选择一张地图学习]
-    D --> E[记报点、练道具、看数据]
-    E --> F[再扩展下一张地图]
+    A["Premier / CS Rating"] --> B["理解分段与胜分"]
+    B --> C["查看 Active Duty 地图池"]
+    C --> D["选择一张地图学习"]
+    D --> E["记报点、练道具、看数据"]
+    E --> F["再扩展下一张地图"]
 ```
 
 ## Premier 与 CS Rating { #section-1 }
@@ -46,10 +46,10 @@ Valve 的 Premier Season Five 更新说明将 Cache 加入 Active Duty 地图池
 - **准星**：可通过「准星码」一键导入；创意工坊的 crashz 可视化调整。
 - **灵敏度**：以「能不抬手臂完成 180° 转身」为起点，先稳定再调整。
 - **网络**：国内玩家优先选延迟低的平台与服务器。
-- **参考职业设置**：prosettings.net 汇总职业选手准星码、灵敏度与外设，仅供参考，不必照抄。
+- **参考职业设置**：[prosettings.net](https://prosettings.net) 汇总职业选手准星码、灵敏度与外设，仅供参考，不必照抄。
 
 ## 看自己的数据 { #section-5 }
-- 绑定 Steam 后可用 Leetify、csstats.gg 查看个人战绩。
+- 绑定 Steam 后可用 [Leetify](https://leetify.com)、[csstats.gg](https://csstats.gg) 查看个人战绩。
 - 关注「首杀/补枪/道具效果」比只看击杀数更有用，详见 [术语表](../glossary.md) 中的 KAST、ADR。
 
 ## 常见问题 { #section-6 }

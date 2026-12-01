@@ -6,18 +6,17 @@
 
 
 ```mermaid
-mindmap
-  root((Major 档案))
-    历届赛果
-      CS:GO
-      CS2
-    队伍档案
-      全球头部战队
-      中国战队
-    当前核验
-      VRS 排名
-      赛事阶段
-      官方赛果
+flowchart TD
+    A["Major 档案"] --> B["历届赛果"]
+    A --> C["队伍档案"]
+    A --> D["当前核验"]
+    B --> E["CS:GO"]
+    B --> F["CS2"]
+    C --> G["全球头部战队"]
+    C --> H["中国战队"]
+    D --> I["VRS 排名"]
+    D --> J["赛事阶段"]
+    D --> K["官方赛果"]
 ```
 
 ## CS:GO 历届 Major 冠军与 MVP（2013–2016） { #section-1 }

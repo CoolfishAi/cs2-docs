@@ -5,13 +5,13 @@
 
 ```mermaid
 flowchart TD
-    A[第一次接触 CS2] --> B[完成基本设置]
-    B --> C[练习移动、瞄准和投掷]
-    C --> D{选择匹配入口}
-    D -->|官匹| E[Premier 或竞技]
-    D -->|完美| F[完美平台匹配]
-    D -->|进阶| G[FACEIT]
-    E --> H[复盘并逐步扩展地图池]
+    A["第一次接触 CS2"] --> B["完成基本设置"]
+    B --> C["练习移动、瞄准和投掷"]
+    C --> D{"选择匹配入口"}
+    D -->|官匹| E["Premier 或竞技"]
+    D -->|完美| F["完美平台匹配"]
+    D -->|进阶| G["FACEIT"]
+    E --> H["复盘并逐步扩展地图池"]
     F --> H
     G --> H
 ```
@@ -32,8 +32,8 @@ flowchart TD
 1. **安装游戏**：通过 Steam 下载（Steam 商店页 AppID 730）。
 2. **选择对战入口**（三选一或多选）：
    - **官方匹配 / Premier**：游戏内直接排队，使用 Valve 官方服务器。
-   - **完美世界竞技平台**（`pvp.wanmei.com`）：从平台客户端进入天梯匹配，使用平台的 PAC 反作弊。关于 PAC 提示与官匹 VAC 的区别，见[机制与反作弊指南](../gameplay/06-core-mechanics-and-anticheat.md)。
-   - **第三方平台**：5E（`5eplay.com`）、B5（`b5csgo.plus`），都需绑定 Steam 账号。
+   - **完美世界竞技平台**（[pvp.wanmei.com](https://pvp.wanmei.com)）：从平台客户端进入天梯匹配，使用平台的 PAC 反作弊。关于 PAC 提示与官匹 VAC 的区别，见[机制与反作弊指南](../gameplay/06-core-mechanics-and-anticheat.md)。
+   - **第三方平台**：5E（[5eplay.com](https://5eplay.com)）、B5（[b5csgo.plus](https://b5csgo.plus)），都需绑定 Steam 账号。
 3. **先熟悉再排位**：建议先用创意工坊练习图热身（见下）。
 
 > 新手和休闲玩家可先从官方匹配或完美平台起步。使用第三方平台前，请先阅读 [Steam 规则与账号安全](../trading/02-steam-rules-and-account-safety.md)。

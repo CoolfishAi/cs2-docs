@@ -17,11 +17,11 @@ related_resources: [res-counterstrike-fandom-com, res-liquipedia-net-counterstri
 
 ```mermaid
 flowchart LR
-    A[确认地图] --> B[先记出生点与主通道]
-    B --> C[按区域建立地标]
-    C --> D[用小地图核对方位]
-    D --> E[报点包含位置、人数、方向]
-    E --> F[队友复述后执行下一步]
+    A["确认地图"] --> B["先记出生点与主通道"]
+    B --> C["按区域建立地标"]
+    C --> D["用小地图核对方位"]
+    D --> E["报点包含位置、人数、方向"]
+    E --> F["队友复述后执行下一步"]
 ```
 
 ## 报点基本原则

@@ -1,19 +1,19 @@
 # Steam 规则与账号安全：令牌、冷却、交易保护
 
 <dl class="article-metadata" aria-label="文章核验信息"><div><dt>核验日期</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div><div><dt>置信度</dt><dd>中</dd></div><div><dt>易变性</dt><dd>高</dd></div></dl>
-<aside class="article-disclaimer" aria-label="风险提示"><strong>风险提示</strong> 以 Steam 官方（help.steampowered.com）最新公告为准。</aside>
+<aside class="article-disclaimer" aria-label="风险提示"><strong>风险提示</strong> 以 [Steam 官方](https://help.steampowered.com) 最新公告为准。</aside>
 
 > 规则经常变。下列内容来自 Steam 官方客服说明与多源整理（联网检索，2026-11-30）。遇到冲突，以 [Steam 客服](https://help.steampowered.com) 页面为准。
 
 
 ```mermaid
 flowchart TD
-    A[准备交易] --> B[确认交易对象与链接]
-    B --> C{是否出现异常提示?}
-    C -->|黄盾或新设备限制| D[暂停并查看 Steam 官方说明]
-    C -->|无异常| E[核对报价、物品和收货账号]
-    D --> F[等待限制结束或联系官方客服]
-    E --> G[确认后再接受报价]
+    A["准备交易"] --> B["确认交易对象与链接"]
+    B --> C{"是否出现异常提示?"}
+    C -->|黄盾或新设备限制| D["暂停并查看 Steam 官方说明"]
+    C -->|无异常| E["核对报价、物品和收货账号"]
+    D --> F["等待限制结束或联系官方客服"]
+    E --> G["确认后再接受报价"]
 ```
 
 ## Steam 社区市场 { #section-1 }
@@ -53,9 +53,9 @@ flowchart TD
 ## 账号安全清单 { #section-5 }
 1. **开启 Steam 手机令牌**，并保管好恢复码。
 2. **只走平台担保交易**，不要私下转账、不要先发货。
-3. **不点站外登录链接**；Steam 登录只在 `steamcommunity.com` / `store.steampowered.com`。
+3. **不点站外登录链接**；Steam 登录只在 [steamcommunity.com](https://steamcommunity.com) / [store.steampowered.com](https://store.steampowered.com)。
 4. **API Key 与交易链接不要泄露**：交易链接可被用来发恶意报价。
-5. 查对方历史：SteamRep（`steamrep.com`）。
+5. 查对方历史：SteamRep（[steamrep.com](https://steamrep.com)）。
 6. **不租出整账号**：整账号出租可能违反 Steam 用户协议并导致封禁。
 7. 浏览器扩展（CSGO Trader、SIH 等）注意权限，只从官方商店安装。
 
