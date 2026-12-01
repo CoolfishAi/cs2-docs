@@ -94,6 +94,39 @@
 - Major/赛事履历：2024 上海 Major 开幕阶段击败 fnatic，随后负于 MIBR。
 [资料 1](https://www.hltv.org/team/9591/rare-atom)
 
+| <span id='team-the-mongolz'>The MongolZ</span> | The MongolZ、蒙古队 | Asia | Mongolia | 17 | 1 | 1554 | 910、bLitz、cobrazera、nin9、Techno |
+
+## The MongolZ（The MongolZ、蒙古队） { #team-the-mongolz-profile }
+
+- 地区：Asia · 国家/地区：Mongolia
+- VRS 快照：全球第 17 名、亚洲第 1 名、1554 分
+- 阵容：910、bLitz、cobrazera、nin9、Techno
+- 档案：亚洲职业战队；2026-11-02 VRS 亚洲榜第一，全球榜第十七。
+- Major/赛事履历：2025 奥斯汀 Major 亚军；是亚洲赛区长期排名靠前的战队。
+[资料 1](https://www.hltv.org/team/11264/the-mongolz)
+
+| <span id='team-navi'>Natus Vincere</span> | NAVI、Na'Vi、乌克兰 NAVI | Europe | Ukraine | 13 | — | 1589 | Aleksib、b1t、iM、makazze、w0nderful |
+
+## Natus Vincere（NAVI、Na'Vi、乌克兰 NAVI） { #team-navi-profile }
+
+- 地区：Europe · 国家/地区：Ukraine
+- VRS 快照：全球第 13 名、亚洲第 — 名、1589 分
+- 阵容：Aleksib、b1t、iM、makazze、w0nderful
+- 档案：欧洲职业战队；2024 哥本哈根 Major 冠军，CS2 首届 Major 的冠军队伍。
+- Major/赛事履历：2024 哥本哈根 Major 冠军，jL 获 HLTV MVP；曾获得多届 CS:GO Major。
+[资料 1](https://www.hltv.org/team/4608/natus-vincere)
+
+| <span id='team-faze'>FaZe</span> | FaZe Clan、FaZe | Europe | Europe | 20 | — | 1539 | frozen、JBOEN、jcobbb、Neityu、Twistzz |
+
+## FaZe（FaZe Clan、FaZe） { #team-faze-profile }
+
+- 地区：Europe · 国家/地区：Europe
+- VRS 快照：全球第 20 名、亚洲第 — 名、1539 分
+- 阵容：frozen、JBOEN、jcobbb、Neityu、Twistzz
+- 档案：欧洲职业战队；2022 安特卫普 Major 冠军，近年多次进入 Major 决赛。
+- Major/赛事履历：2022 安特卫普 Major 冠军；2024 哥本哈根、上海和 2025 布达佩斯等 Major 决赛阶段常见。
+[资料 1](https://www.hltv.org/team/6667/faze)
+
 
 ## 亚洲 VRS 对比（2026-11-02） { #team-asia-vrs-comparison }
 

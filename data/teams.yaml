@@ -109,3 +109,42 @@ teams:
     profile: "中国职业战队；2026-11-02 VRS 亚洲榜第十三，2024 上海 Major 主场开幕阶段击败 fnatic。"
     major_history: "2024 上海 Major 开幕阶段击败 fnatic，随后负于 MIBR。"
     sources: [https://www.hltv.org/team/9591/rare-atom]
+
+  - id: team-the-mongolz
+    name: The MongolZ
+    aliases: [The MongolZ, 蒙古队]
+    region: Asia
+    country: Mongolia
+    vrs_global_rank: 17
+    vrs_asia_rank: 1
+    points: 1554
+    roster: ["910", bLitz, cobrazera, nin9, Techno]
+    profile: "亚洲职业战队；2026-11-02 VRS 亚洲榜第一，全球榜第十七。"
+    major_history: "2025 奥斯汀 Major 亚军；是亚洲赛区长期排名靠前的战队。"
+    sources: [https://www.hltv.org/team/11264/the-mongolz]
+
+  - id: team-navi
+    name: Natus Vincere
+    aliases: [NAVI, Na'Vi, 乌克兰 NAVI]
+    region: Europe
+    country: Ukraine
+    vrs_global_rank: 13
+    vrs_asia_rank: null
+    points: 1589
+    roster: [Aleksib, b1t, iM, makazze, w0nderful]
+    profile: "欧洲职业战队；2024 哥本哈根 Major 冠军，CS2 首届 Major 的冠军队伍。"
+    major_history: "2024 哥本哈根 Major 冠军，jL 获 HLTV MVP；曾获得多届 CS:GO Major。"
+    sources: [https://www.hltv.org/team/4608/natus-vincere]
+
+  - id: team-faze
+    name: FaZe
+    aliases: [FaZe Clan, FaZe]
+    region: Europe
+    country: Europe
+    vrs_global_rank: 20
+    vrs_asia_rank: null
+    points: 1539
+    roster: [frozen, JBOEN, jcobbb, Neityu, Twistzz]
+    profile: "欧洲职业战队；2022 安特卫普 Major 冠军，近年多次进入 Major 决赛。"
+    major_history: "2022 安特卫普 Major 冠军；2024 哥本哈根、上海和 2025 布达佩斯等 Major 决赛阶段常见。"
+    sources: [https://www.hltv.org/team/6667/faze]
