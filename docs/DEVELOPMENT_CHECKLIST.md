@@ -12,7 +12,7 @@
 | 知识本体主数据 | 武器 34 + 投掷物 6 + 装备 4；现役 7 图点位；2023–2026 更新里程碑 14 条；时效事实 14 条；VRS 四榜前 30 名 | `data/weapons.yaml`、`data/maps.yaml`、`data/updates.yaml`、`data/facts.yaml`、`data/vrs.json` |
 | 场景文章与术语 | 5 个场景共 18 篇文章；63 条中英术语 | `content/{newbie,gameplay,trading,esports,history}/`、`content/glossary.yaml` |
 | Wiki 与语义检索 | MkDocs Material 静态站 + 浏览器端 BGE-small-zh-v1.5 量化 ONNX 语义检索；共 671 段带锚点语料 | `scripts/build.py`、`mkdocs.yml`、`wiki/`、`scripts/retrieval.py` |
-| 自动化与评测 | VRS 每日自动同步 + Pages 部署；152 题评测混合检索 Hit@3 = 149/152（98.0%）、BGE = 142/152（93.4%）、TF-IDF = 146/152（96.1%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
+| 自动化与评测 | VRS 每日自动同步 + Pages 部署；160 题评测混合检索 Hit@3 = 157/160（98.1%）、BGE = 147/160（91.9%）、TF-IDF = 154/160（96.2%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
 | 协作规范与 Skills | 常驻规则 + 4 个按需 Skill 已就位 | `AGENTS.md`、`.agents/skills/{cs2-kb-article,cs2-kb-resource-review,cs2-kb-data-sync,cs2-kb-eval-and-release}/` |
 
 ---
@@ -298,3 +298,136 @@ Sprint 4 阶段验收时已有 126 道评测题与 628 段语料，支持单段�
 - **Valve 重大更新后**：检查武器、地图、经济、换弹、C4、交易保护和反作弊文章，更新对应结构化数据及来源日期。
 - **Steam 或第三方平台规则变化后**：重新核对交易保护、令牌限制、提现费率和平台活动说明，保留旧规则的历史上下文。
 - **点位来源或地图几何变化后**：重新验证相关投掷点位，标注失效原因并补充新的官方或作者来源。
+
+## 五、资料深度与 Wiki 体验任务清单
+
+这一阶段针对两个问题推进：知识库虽然覆盖主题较多，但部分页面仍停留在概览层；静态 Wiki 已能使用，但首页、长表格、参考页和语义检索页的阅读层级与视觉一致性还需要提升。任务按“先取证、再设计、后实现、最后验收”的顺序执行。
+
+### E0｜建立审计基线
+
+- [x] **E0.1 记录当前页面基线**
+  - **目标**：固定首页、新手文章、地图战术页、武器参考页、战队参考页、语义检索页的当前截图和页面路径。
+  - **交付物**：审计截图目录、页面清单、桌面与窄屏视口记录。
+  - **依赖 Skills**：`product-design:audit`、`build-web-apps:frontend-testing-debugging`。
+  - **验收**：每个页面都有稳定截图、页面标题、主要交互入口和已知问题记录；截图不包含加载中、空白或错误状态。
+
+- [x] **E0.2 输出 UI 问题优先级**
+  - **目标**：按严重程度整理信息层级、导航、表格、代码块、Mermaid、搜索结果、响应式、颜色对比度和键盘可用性问题。
+  - **交付物**：一份带截图证据的审计报告，问题分为 P0 阻断阅读、P1 明显影响使用、P2 视觉细节。
+  - **依赖 Skills**：`product-design:audit`、`ui-ux-pro-max`。
+  - **验收**：每个问题都指向具体页面和截图，不把无法由截图证明的结论写成已确认事实。
+
+### E1｜建立 Wiki 视觉与排版规则
+
+- [x] **E1.1 生成 Wiki 设计规则**
+  - **目标**：确定内容优先的视觉方向、字体层级、阅读宽度、间距、颜色、表格、提示框、引用块、代码块和 Mermaid 容器规范。
+  - **交付物**：`design-system/` 下的 Wiki 视觉规则文档，或等价的项目级设计说明。
+  - **依赖 Skills**：`ui-ux-pro-max`。
+  - **验收**：规则覆盖桌面和移动端，明确正文最小字号、行高、内容宽度、链接状态、焦点样式和暗色模式对比度。
+
+- [x] **E1.2 检查现代 Web 实现方式**
+  - **目标**：在修改 CSS、客户端 JS、响应式表格、图片和搜索交互前确认现代浏览器实现和回退策略。
+  - **交付物**：针对实际改动的 Modern Web Guidance 查询记录和实现约束。
+  - **依赖 Skills**：`modern-web-guidance`。
+  - **验收**：不引入项目目标浏览器不支持且没有回退的特性，不新增不必要的前端依赖。
+
+### E2｜Wiki 页面改造
+
+- [x] **E2.1 重做首页信息层级**
+  - **目标**：让新手入口、实战工具、参考数据、语义检索和资源目录在首屏清晰可达。
+  - **涉及文件**：`wiki/index.md`、`wiki/reading.css`、必要时 `mkdocs.yml`。
+  - **验收**：首次进入页面能在一个视口内找到新手入口、地图点位、控制台指令和语义检索；移动端无横向溢出。
+
+- [x] **E2.2 优化文章首屏与元数据徽章**
+  - **目标**：改善标题、核验日期、置信度、易变性、风险提示和首段之间的层级，减少徽章挤压正文。
+  - **涉及文件**：`scripts/build.py`、`wiki/reading.css`。
+  - **验收**：元数据仍不进入 RAG 语料；长标题、窄屏和风险提示均不溢出；文章首屏能快速识别核验口径。
+
+- [x] **E2.3 优化长表格和参考页**
+  - **目标**：改善武器、地图、Lineups、指令、VRS、战队和收藏品表格的列宽、冻结阅读感、换行和移动端查看方式。
+  - **涉及文件**：`wiki/reading.css`、`scripts/build.py`，必要时参考页生成模板。
+  - **验收**：桌面端列标题和数据对齐，移动端表格可读且不破坏页面整体滚动；锚点跳转后能看到对应行或小节。
+
+- [x] **E2.4 优化语义检索结果页**
+  - **目标**：让查询框、加载状态、结果标题、来源路径、锚点链接、无结果和错误状态更容易理解。
+  - **涉及文件**：`wiki/semantic.md`、`wiki/search.js`、`wiki/search.css`、必要时 `wiki/ranking.js`。
+  - **验收**：键盘可以完成输入、提交和访问结果；结果卡片显示来源和核验日期；无结果与加载失败不被误报为空数据。
+
+- [x] **E2.5 统一 Mermaid、代码块、引用和链接样式**
+  - **目标**：使流程图、代码、引用、外链和内部锚点在文章中保持一致，并提供清晰的焦点和 hover 状态。
+  - **涉及文件**：`wiki/reading.css`、`wiki/mermaid.js`。
+  - **验收**：18 篇场景文章中的 Mermaid 图在桌面和窄屏正常显示，代码块可横向查看，链接颜色满足对比度要求。
+
+### E3｜资料深度补充
+
+- [x] **E3.1 平台费率与交易规则专项核验**
+  - **目标**：继续核实悠悠有品 CS2 普通出售费率、提现费率、R8GAME 活动期限、订单条件和活动外费率。
+  - **涉及文件**：`data/overrides.yaml`、`content/trading/03-platforms-and-scam-prevention.md`、`data/link_reviews/`。
+  - **依赖 Skills**：`cs2-kb-resource-review`、`cs2-kb-article`。
+  - **验收**：每个结论都有官方来源、`as_of` 和适用边界；无法确认时保留 `needs_review`，不把营销页面数字写成确定费率。
+
+- [ ] **E3.2 七图逐图战术深化**
+  - **目标**：为每张 Active Duty 地图补充默认控图、常见爆弹、反清、回防、经济局和残局案例，并把抽象建议连接到具体报点与 Lineups。
+  - **涉及文件**：`content/gameplay/07-map-tactics.md`、`data/lineups.yaml`、`data/eval/questions.yaml`。
+  - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-data-sync`、`cs2-kb-eval-and-release`。
+  - **验收**：每张地图至少有一条可执行默认路线、一条爆弹协同、一条防守回防和一条残局检查；新增 8–15 道真实问题。
+
+- [ ] **E3.3 战队与选手档案扩展**
+  - **目标**：从当前 8 支队伍扩展到主要 Major 战队、中国队伍和常见选手，区分 VRS 快照阵容、赛事报名阵容与历史阵容。
+  - **涉及文件**：`data/teams.yaml`、`scripts/build.py`、`content/esports/03-major-history-and-teams.md`。
+  - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-article`。
+  - **验收**：每支队伍包含地区、别名、快照日期、来源、阵容和赛事履历；历史阵容不得被写成当前阵容。
+
+- [ ] **E3.4 武器与经济机制深度页**
+  - **目标**：补充枪械选择、击杀奖励、护甲穿透、换弹、经济局、强起和掉枪影响的横向对比。
+  - **涉及文件**：`content/gameplay/01-weapons-and-gear.md`、`content/newbie/02-economy-and-rules.md`、`data/weapons.yaml`、`data/eval/questions.yaml`。
+  - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-data-sync`。
+  - **验收**：每个对比小节在同一语料块中给出双方数字和适用模式；武器或经济变化有版本来源和 `as_of`。
+
+- [x] **E3.5 饰品识别与收藏品索引扩展**
+  - **目标**：继续扩展武器箱、地图收藏品、模板号、相位、磨损、印花和纪念品的可检索例子，并明确数据源限制。
+  - **涉及文件**：`data/collections_index.json`、`scripts/sync_skins_meta.py`、`content/trading/04-patterns-and-collections.md`。
+  - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-article`。
+  - **验收**：不把社区元数据当作实时价格；每条索引保留固定提交、许可、磨损上下限和来源链接。
+
+- [ ] **E3.6 Valve 更新影响回写**
+  - **目标**：补丁快照识别出地图、武器、经济、反作弊或交易主题后，将重要变化回写到中文文章、事实表和评测题。
+  - **涉及文件**：`data/patch_notes.json`、`data/updates.yaml`、`data/facts.yaml`、相关 `content/` 页面。
+  - **依赖 Skills**：`cs2-kb-resource-review`、`cs2-kb-article`、`cs2-kb-eval-and-release`。
+  - **验收**：补丁分类不止停留在标签，重要变化能在对应文章和评测题中找到来源与核验日期。
+
+### E4｜体验与内容联合验收
+
+- [x] **E4.1 浏览器回归**
+  - **目标**：验证首页、文章、参考表、语义检索和 Mermaid 页面在桌面与移动视口的视觉和交互表现。
+  - **依赖 Skills**：`build-web-apps:frontend-testing-debugging`。
+  - **验收**：无控制台错误、无空白页、无横向溢出；至少验证一个搜索提交、一个锚点跳转、一个表格页面和一个窄屏页面。
+
+- [x] **E4.2 内容与检索验收**
+  - **目标**：确保新增资料没有破坏单一数据源、Wiki 锚点或 RAG 切片。
+  - **依赖 Skills**：`cs2-kb-eval-and-release`。
+  - **验收命令**：
+    ```powershell
+    .venv/Scripts/python scripts/merge_resources.py
+    .venv/Scripts/python scripts/build.py
+    .venv/Scripts/python -m mkdocs build --strict
+    .venv/Scripts/python scripts/eval_retrieval.py 3 --backend all
+    .venv/Scripts/python -m pytest
+    ```
+  - **通过标准**：`build/build_report.md` 无 `⚠️`，`task_coverable == question_count`，Hybrid 与历史基线相比没有无理由退化。
+
+- [ ] **E4.3 发布前人工抽检**
+  - **目标**：由维护者抽查 10 个新增或改版页面，确认链接、来源、事实日期、风险提示、锚点和移动端排版。
+  - **交付物**：发布抽检记录，包含页面、问题、修复和未解决风险。
+  - **验收**：所有 P0/P1 问题关闭；保留的 P2 问题有明确原因和后续任务编号。
+
+### 推荐执行批次
+
+| 批次 | 任务 | 结果 |
+|---|---|---|
+| Batch 1 | `E0.1`、`E0.2` | 得到带截图证据的 UI 基线和问题优先级 |
+| Batch 2 | `E1.1`、`E1.2`、`E2.1`、`E2.2` | 建立统一视觉规则，先改善首屏和文章阅读层级 |
+| Batch 3 | `E2.3`、`E2.4`、`E2.5`、`E4.1` | 解决参考页、搜索和响应式体验问题 |
+| Batch 4 | `E3.1`、`E3.2`、`E3.3` | 优先补平台规则、地图战术和战队档案深度 |
+| Batch 5 | `E3.4`、`E3.5`、`E3.6` | 扩充武器、饰品和版本影响资料 |
+| Batch 6 | `E4.2`、`E4.3` | 完成检索、构建、测试和人工发布抽检 |
