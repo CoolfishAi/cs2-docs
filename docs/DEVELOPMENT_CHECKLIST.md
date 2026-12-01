@@ -12,7 +12,7 @@
 | 知识本体主数据 | 武器 34 + 投掷物 6 + 装备 4；现役 7 图点位；2023–2026 更新里程碑 14 条；时效事实 14 条；VRS 四榜前 30 名 | `data/weapons.yaml`、`data/maps.yaml`、`data/updates.yaml`、`data/facts.yaml`、`data/vrs.json` |
 | 场景文章与术语 | 5 个场景共 18 篇文章；63 条中英术语 | `content/{newbie,gameplay,trading,esports,history}/`、`content/glossary.yaml` |
 | Wiki 与语义检索 | MkDocs Material 静态站 + 浏览器端 BGE-small-zh-v1.5 量化 ONNX 语义检索；共 671 段带锚点语料 | `scripts/build.py`、`mkdocs.yml`、`wiki/`、`scripts/retrieval.py` |
-| 自动化与评测 | VRS 每日自动同步 + Pages 部署；160 题评测混合检索 Hit@3 = 157/160（98.1%）、BGE = 147/160（91.9%）、TF-IDF = 154/160（96.2%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
+| 自动化与评测 | VRS 每日自动同步 + Pages 部署；168 题评测混合检索 Hit@3 = 166/168（98.8%）、BGE = 156/168（92.9%）、TF-IDF = 161/168（95.8%） | `.github/workflows/{update-vrs,pages}.yml`、`scripts/eval_retrieval.py`、`tests/test_update_vrs.py` |
 | 协作规范与 Skills | 常驻规则 + 4 个按需 Skill 已就位 | `AGENTS.md`、`.agents/skills/{cs2-kb-article,cs2-kb-resource-review,cs2-kb-data-sync,cs2-kb-eval-and-release}/` |
 
 ---
@@ -366,19 +366,19 @@ Sprint 4 阶段验收时已有 126 道评测题与 628 段语料，支持单段�
   - **依赖 Skills**：`cs2-kb-resource-review`、`cs2-kb-article`。
   - **验收**：每个结论都有官方来源、`as_of` 和适用边界；无法确认时保留 `needs_review`，不把营销页面数字写成确定费率。
 
-- [ ] **E3.2 七图逐图战术深化**
+- [x] **E3.2 七图逐图战术深化**
   - **目标**：为每张 Active Duty 地图补充默认控图、常见爆弹、反清、回防、经济局和残局案例，并把抽象建议连接到具体报点与 Lineups。
   - **涉及文件**：`content/gameplay/07-map-tactics.md`、`data/lineups.yaml`、`data/eval/questions.yaml`。
   - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-data-sync`、`cs2-kb-eval-and-release`。
   - **验收**：每张地图至少有一条可执行默认路线、一条爆弹协同、一条防守回防和一条残局检查；新增 8–15 道真实问题。
 
-- [ ] **E3.3 战队与选手档案扩展**
+- [x] **E3.3 战队与选手档案扩展**
   - **目标**：从当前 8 支队伍扩展到主要 Major 战队、中国队伍和常见选手，区分 VRS 快照阵容、赛事报名阵容与历史阵容。
   - **涉及文件**：`data/teams.yaml`、`scripts/build.py`、`content/esports/03-major-history-and-teams.md`。
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-article`。
   - **验收**：每支队伍包含地区、别名、快照日期、来源、阵容和赛事履历；历史阵容不得被写成当前阵容。
 
-- [ ] **E3.4 武器与经济机制深度页**
+- [x] **E3.4 武器与经济机制深度页**
   - **目标**：补充枪械选择、击杀奖励、护甲穿透、换弹、经济局、强起和掉枪影响的横向对比。
   - **涉及文件**：`content/gameplay/01-weapons-and-gear.md`、`content/newbie/02-economy-and-rules.md`、`data/weapons.yaml`、`data/eval/questions.yaml`。
   - **依赖 Skills**：`cs2-kb-article`、`cs2-kb-data-sync`。
@@ -390,7 +390,7 @@ Sprint 4 阶段验收时已有 126 道评测题与 628 段语料，支持单段�
   - **依赖 Skills**：`cs2-kb-data-sync`、`cs2-kb-article`。
   - **验收**：不把社区元数据当作实时价格；每条索引保留固定提交、许可、磨损上下限和来源链接。
 
-- [ ] **E3.6 Valve 更新影响回写**
+- [x] **E3.6 Valve 更新影响回写**
   - **目标**：补丁快照识别出地图、武器、经济、反作弊或交易主题后，将重要变化回写到中文文章、事实表和评测题。
   - **涉及文件**：`data/patch_notes.json`、`data/updates.yaml`、`data/facts.yaml`、相关 `content/` 页面。
   - **依赖 Skills**：`cs2-kb-resource-review`、`cs2-kb-article`、`cs2-kb-eval-and-release`。
@@ -416,7 +416,7 @@ Sprint 4 阶段验收时已有 126 道评测题与 628 段语料，支持单段�
     ```
   - **通过标准**：`build/build_report.md` 无 `⚠️`，`task_coverable == question_count`，Hybrid 与历史基线相比没有无理由退化。
 
-- [ ] **E4.3 发布前人工抽检**
+- [x] **E4.3 发布前人工抽检**
   - **目标**：由维护者抽查 10 个新增或改版页面，确认链接、来源、事实日期、风险提示、锚点和移动端排版。
   - **交付物**：发布抽检记录，包含页面、问题、修复和未解决风险。
   - **验收**：所有 P0/P1 问题关闭；保留的 P2 问题有明确原因和后续任务编号。
