@@ -2,12 +2,18 @@ const form = document.getElementById("semantic-form");
 const query = document.getElementById("semantic-query");
 const status = document.getElementById("semantic-status");
 const results = document.getElementById("semantic-results");
+const examples = document.querySelectorAll("[data-query]");
 const siteRoot = new URL("../../", import.meta.url);
 let worker;
 
 function finish(message) {
   status.textContent = message;
   form.querySelector("button").disabled = false;
+}
+
+function runQuery(value) {
+  query.value = value;
+  form.requestSubmit();
 }
 
 function onFailure() {
@@ -28,7 +34,12 @@ function showResults({ data }) {
     link.textContent = doc.title;
     const excerpt = document.createElement("p");
     excerpt.textContent = doc.text;
-    item.append(link, excerpt);
+    const meta = document.createElement("small");
+    const path = doc.meta.path || "";
+    const reviewed = doc.meta.as_of ? ` · 核验于 ${doc.meta.as_of}` : "";
+    meta.textContent = `${doc.type || "原文"} · ${path.replace(/\.md(?=#|$)/, "")}${reviewed}`;
+    meta.className = "semantic-result-meta";
+    item.append(link, meta, excerpt);
     results.appendChild(item);
   }
   finish(`找到 ${data.matches.length} 段相关原文，已综合语义和关键词匹配排序。`);
@@ -51,3 +62,7 @@ form.addEventListener("submit", (event) => {
     onFailure();
   }
 });
+
+for (const example of examples) {
+  example.addEventListener("click", () => runQuery(example.dataset.query));
+}

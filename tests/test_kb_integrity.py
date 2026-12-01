@@ -362,6 +362,19 @@ def test_mermaid_fences_use_a_runtime_specific_class(fresh_build):
     assert 'querySelectorAll("pre.mermaid")' not in loader
 
 
+def test_wiki_home_and_semantic_console_expose_primary_entry_points():
+    home = (ROOT / "wiki/index.md").read_text(encoding="utf-8")
+    semantic = (ROOT / "wiki/semantic.md").read_text(encoding="utf-8")
+    css = (ROOT / "wiki/reading.css").read_text(encoding="utf-8")
+    assert 'class="wiki-hero"' in home
+    assert 'trading/04-patterns-and-collections.md' in home
+    assert 'reference/collections.md' in home
+    assert 'class="semantic-hero"' in semantic
+    assert 'data-query="爪子刀 P4 和蓝宝石怎么区分？"' in semantic
+    assert 'data-query' in (ROOT / "wiki/search.js").read_text(encoding="utf-8")
+    assert ".wiki-card-grid" in css and ".semantic-result-meta" in css
+
+
 def test_weapon_comparison_reads_the_complete_static_game_table(fresh_build):
     _, pages = fresh_build
     page = pages["reference/weapons.md"]
