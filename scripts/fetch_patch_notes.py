@@ -15,6 +15,13 @@ from urllib.request import Request, urlopen
 APP = 730
 FEED = "steam_community_announcements"
 LIMIT = 20
+IMPACT_RULES = {
+    "map": ("地图", "map", "cache", "mirage", "inferno", "dust", "nuke", "ancient", "anubis", "overpass"),
+    "weapons": ("weapon", "rifle", "pistol", "damage", "ammo", "reload", "price", "grenade"),
+    "economy": ("economy", "buy", "money", "reward", "loss bonus", "round win"),
+    "anti-cheat": ("anti-cheat", "anticheat", "vac", "trusted", "cheat", "input automation"),
+    "trade": ("trade", "market", "sticker", "souvenir", "inventory", "item")
+}
 URL = (f"https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid={APP}"
        f"&feeds={FEED}&tags=patchnotes&count={LIMIT}&maxlength=0")
 OUTPUT = Path(__file__).resolve().parents[1] / "data" / "patch_notes.json"
@@ -32,6 +39,12 @@ def excerpt(contents):
     if len(words) > 24:
         snippet += "…"
     return textwrap.shorten(snippet, width=165, placeholder="…")
+
+
+def impact_topics(title, contents):
+    """Return deterministic review topics for a patch note's searchable text."""
+    haystack = f"{title} {contents}".lower()
+    return [topic for topic, terms in IMPACT_RULES.items() if any(term in haystack for term in terms)]
 
 
 def parse_feed(payload):
@@ -55,7 +68,7 @@ def parse_feed(payload):
         if not title or not summary or timestamp <= 0:
             raise ValueError(f"Invalid patch note {gid}")
         note = {"gid": gid, "date": date, "timestamp": timestamp, "title": title, "url": url,
-                "content_excerpt": summary}
+                "content_excerpt": summary, "impact_topics": impact_topics(title, item["contents"])}
         if gid in notes and notes[gid] != note:
             raise ValueError(f"Conflicting Steam records for {gid}")
         notes[gid] = note

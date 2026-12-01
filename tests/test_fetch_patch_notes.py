@@ -61,3 +61,13 @@ class PatchNotesTests(unittest.TestCase):
         saved = json.loads(self.output.read_text("utf-8"))["notes"]
         self.assertEqual(len(saved), patches.LIMIT)
         self.assertEqual(saved[-1]["gid"], "2")
+
+    def test_patch_topics_flag_pages_that_need_review(self):
+        item = release(contents="[p]MAPS and weapon reload changes plus VAC input automation.[/p]")
+        parsed = patches.parse_feed(feed(item))
+        self.assertEqual(parsed["101"]["impact_topics"], ["map", "weapons", "anti-cheat"])
+
+    def test_patch_without_known_topic_is_still_kept(self):
+        item = release(contents="[p]Fixed a localization typo.[/p]")
+        parsed = patches.parse_feed(feed(item))
+        self.assertEqual(parsed["101"]["impact_topics"], [])

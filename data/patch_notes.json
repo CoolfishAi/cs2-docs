@@ -9,7 +9,11 @@
       "timestamp": 1795474927,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
-      "content_excerpt": "[ MAPS ] Cobblestone Fixed a spot in princess tower where the bomb could be thrown out of reach · Fixed some bad wall…"
+      "content_excerpt": "[ MAPS ] Cobblestone Fixed a spot in princess tower where the bomb could be thrown out of reach · Fixed some bad wall…",
+      "impact_topics": [
+        "map",
+        "weapons"
+      ]
     },
     {
       "gid": "1849827110426557",
@@ -17,7 +21,12 @@
       "timestamp": 1795049879,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557",
-      "content_excerpt": "[ MAPS ] Cobblestone Fixed some walkable ledges in long A · Fixed map issue that was loading an empty skybox · Fixed an…"
+      "content_excerpt": "[ MAPS ] Cobblestone Fixed some walkable ledges in long A · Fixed map issue that was loading an empty skybox · Fixed an…",
+      "impact_topics": [
+        "map",
+        "weapons",
+        "trade"
+      ]
     },
     {
       "gid": "1849827110421976",
@@ -25,7 +34,12 @@
       "timestamp": 1794958807,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
-      "content_excerpt": "[ SINGAPORE 2026 MAJOR ] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em…"
+      "content_excerpt": "[ SINGAPORE 2026 MAJOR ] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em…",
+      "impact_topics": [
+        "map",
+        "economy",
+        "trade"
+      ]
     },
     {
       "gid": "1849192144180746",
@@ -33,7 +47,10 @@
       "timestamp": 1794438200,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746",
-      "content_excerpt": "[ ANIMATION ] Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles · [ MISC ] Fixed bot…"
+      "content_excerpt": "[ ANIMATION ] Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles · [ MISC ] Fixed bot…",
+      "impact_topics": [
+        "weapons"
+      ]
     },
     {
       "gid": "1848557880481353",
@@ -41,7 +58,11 @@
       "timestamp": 1793840047,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481353",
-      "content_excerpt": "[ GAMEPLAY ] Bomb defusal in Retakes mode will now instantly finish when there is sufficient time remaining in the round and no active…"
+      "content_excerpt": "[ GAMEPLAY ] Bomb defusal in Retakes mode will now instantly finish when there is sufficient time remaining in the round and no active…",
+      "impact_topics": [
+        "map",
+        "trade"
+      ]
     },
     {
       "gid": "1847920302232686",
@@ -49,7 +70,10 @@
       "timestamp": 1793224089,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302232686",
-      "content_excerpt": "[ GAMEPLAY ] Added an option to switch Silent Reload Mode between Hold and Toggle. With toggle enabled, once the silent reload starts you…"
+      "content_excerpt": "[ GAMEPLAY ] Added an option to switch Silent Reload Mode between Hold and Toggle. With toggle enabled, once the silent reload starts you…",
+      "impact_topics": [
+        "weapons"
+      ]
     },
     {
       "gid": "1847286114034398",
@@ -57,7 +81,13 @@
       "timestamp": 1792709770,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114034398",
-      "content_excerpt": "[ MAP SCRIPTING ] Added Instance.Precache Returns a CSPrecache object · Added CSPrecache.IsServerLoading · Added CSPrecache.IsServerLoaded · Added…"
+      "content_excerpt": "[ MAP SCRIPTING ] Added Instance.Precache Returns a CSPrecache object · Added CSPrecache.IsServerLoading · Added CSPrecache.IsServerLoaded · Added…",
+      "impact_topics": [
+        "map",
+        "weapons",
+        "economy",
+        "anti-cheat"
+      ]
     },
     {
       "gid": "1846651706675829",
@@ -65,7 +95,10 @@
       "timestamp": 1792018968,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706675829",
-      "content_excerpt": "[ UI ] Demo/Replay viewer improvements: Added a progress bar for demo/replay downloads · Camera controls now use click-and-drag scheme · Free and chase…"
+      "content_excerpt": "[ UI ] Demo/Replay viewer improvements: Added a progress bar for demo/replay downloads · Camera controls now use click-and-drag scheme · Free and chase…",
+      "impact_topics": [
+        "weapons"
+      ]
     },
     {
       "gid": "1846018067931597",
@@ -73,7 +106,11 @@
       "timestamp": 1791499009,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067931597",
-      "content_excerpt": "[ MISC ] Added a ping icon for dropped defuse kits · Reduced the time for AUG reload by half second · Fixed the…"
+      "content_excerpt": "[ MISC ] Added a ping icon for dropped defuse kits · Reduced the time for AUG reload by half second · Fixed the…",
+      "impact_topics": [
+        "map",
+        "weapons"
+      ]
     },
     {
       "gid": "1845383656394875",
@@ -81,7 +118,10 @@
       "timestamp": 1791243583,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656394875",
-      "content_excerpt": "[ MISC ] Pet photobook pages now have localized text art. · Added play menu buttons to manage downloaded Workshop maps. · Adjusted VK…"
+      "content_excerpt": "[ MISC ] Pet photobook pages now have localized text art. · Added play menu buttons to manage downloaded Workshop maps. · Adjusted VK…",
+      "impact_topics": [
+        "map"
+      ]
     },
     {
       "gid": "1845383656387875",
@@ -89,7 +129,12 @@
       "timestamp": 1790979853,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656387875",
-      "content_excerpt": "[ MISC ] Agents now wear their equipped gloves during the photobooth photography sessions and in buy menu · Fixed grenade crosshair rendering when…"
+      "content_excerpt": "[ MISC ] Agents now wear their equipped gloves during the photobooth photography sessions and in buy menu · Fixed grenade crosshair rendering when…",
+      "impact_topics": [
+        "map",
+        "weapons",
+        "economy"
+      ]
     },
     {
       "gid": "1845383656379136",
@@ -97,7 +142,11 @@
       "timestamp": 1790808379,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656379136",
-      "content_excerpt": "[ MISC ] Various clipping fixes in Rush maps · [ CROSSHAIR ] Fixed visualization of weapon inaccuracy + spread · Added crosshair outline…"
+      "content_excerpt": "[ MISC ] Various clipping fixes in Rush maps · [ CROSSHAIR ] Fixed visualization of weapon inaccuracy + spread · Added crosshair outline…",
+      "impact_topics": [
+        "map",
+        "weapons"
+      ]
     },
     {
       "gid": "1844751498232642",
@@ -105,7 +154,8 @@
       "timestamp": 1790635105,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498232642",
-      "content_excerpt": "[ MISC ] Fixed pixel-gaps in various Rush rooms. · Clipping adjustments in T/CT Castle rooms."
+      "content_excerpt": "[ MISC ] Fixed pixel-gaps in various Rush rooms. · Clipping adjustments in T/CT Castle rooms.",
+      "impact_topics": []
     },
     {
       "gid": "1844751498226015",
@@ -113,7 +163,10 @@
       "timestamp": 1790373294,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498226015",
-      "content_excerpt": "[ RUSH ] Various gap fixes and clipping adjustments. · [ GAMEPLAY ] Fixed some cases where loud reloads would persist while trying to…"
+      "content_excerpt": "[ RUSH ] Various gap fixes and clipping adjustments. · [ GAMEPLAY ] Fixed some cases where loud reloads would persist while trying to…",
+      "impact_topics": [
+        "weapons"
+      ]
     },
     {
       "gid": "1844751498222773",
@@ -121,7 +174,10 @@
       "timestamp": 1790286698,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498222773",
-      "content_excerpt": "[ RUSH ] Added a better description of the rules to the loading screen. · Adjusted rules for determining when to kick players due…"
+      "content_excerpt": "[ RUSH ] Added a better description of the rules to the loading screen. · Adjusted rules for determining when to kick players due…",
+      "impact_topics": [
+        "weapons"
+      ]
     },
     {
       "gid": "1844751498219795",
@@ -129,7 +185,10 @@
       "timestamp": 1790204844,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498219795",
-      "content_excerpt": "[ RUSH ] Increased the maximum countdown-after-elimination time from 7 seconds to 14 seconds on end rooms and Convoy. · The countdown-after-elimination time does…"
+      "content_excerpt": "[ RUSH ] Increased the maximum countdown-after-elimination time from 7 seconds to 14 seconds on end rooms and Convoy. · The countdown-after-elimination time does…",
+      "impact_topics": [
+        "weapons"
+      ]
     },
     {
       "gid": "1844751498216924",
@@ -137,7 +196,13 @@
       "timestamp": 1790120256,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498216924",
-      "content_excerpt": "[ PREMIER ] Updated the map selection process to give players more opportunities to play maps they've been learning. · Map selection process: Team…"
+      "content_excerpt": "[ PREMIER ] Updated the map selection process to give players more opportunities to play maps they've been learning. · Map selection process: Team…",
+      "impact_topics": [
+        "map",
+        "weapons",
+        "economy",
+        "trade"
+      ]
     },
     {
       "gid": "1843481262690556",
@@ -145,7 +210,11 @@
       "timestamp": 1788994268,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262690556",
-      "content_excerpt": "[ MAPS ] Cache Fixed various gaps in map. · Fixed a wallbang spot on B site. · Added a missing competitive CT spawn…"
+      "content_excerpt": "[ MAPS ] Cache Fixed various gaps in map. · Fixed a wallbang spot on B site. · Added a missing competitive CT spawn…",
+      "impact_topics": [
+        "map",
+        "economy"
+      ]
     },
     {
       "gid": "1841579228676851",
@@ -153,7 +222,12 @@
       "timestamp": 1787614760,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228676851",
-      "content_excerpt": "[ MAP SCRIPTING ] Added custom_hud_layout entity: custom_hud_layouts are the entry point for scripted maps to provide custom UI. · Panel, Label, Image, and…"
+      "content_excerpt": "[ MAP SCRIPTING ] Added custom_hud_layout entity: custom_hud_layouts are the entry point for scripted maps to provide custom UI. · Panel, Label, Image, and…",
+      "impact_topics": [
+        "map",
+        "weapons",
+        "economy"
+      ]
     },
     {
       "gid": "1841579228663932",
@@ -161,7 +235,10 @@
       "timestamp": 1787182593,
       "title": "Counter-Strike 2 Update",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228663932",
-      "content_excerpt": "[ MAPS ] Boulder Updated to the latest version from the Community Workshop ( Update Notes ) · Poseidon Updated to the latest version…"
+      "content_excerpt": "[ MAPS ] Boulder Updated to the latest version from the Community Workshop ( Update Notes ) · Poseidon Updated to the latest version…",
+      "impact_topics": [
+        "map"
+      ]
     }
   ]
 }
