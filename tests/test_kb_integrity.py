@@ -375,6 +375,12 @@ def test_wiki_home_and_semantic_console_expose_primary_entry_points():
     assert ".wiki-card-grid" in css and ".semantic-result-meta" in css
 
 
+def test_major_cross_event_comparison_is_self_contained(fresh_build):
+    corpus, _ = fresh_build
+    matches = [row for row in corpus if row["type"] == "article" and all(term in row["text"] for term in ("NAVI", "Spirit", "Vitality"))]
+    assert matches, "Major cross-event comparison must be answerable from one article chunk"
+
+
 def test_weapon_comparison_reads_the_complete_static_game_table(fresh_build):
     _, pages = fresh_build
     page = pages["reference/weapons.md"]
@@ -407,6 +413,7 @@ def test_patch_notes_snapshot_reaches_wiki_and_corpus(fresh_build):
         chunk = chunks["patch-" + note["gid"]]
         assert chunk["meta"]["as_of"] == note["date"]
         assert chunk["meta"]["sources"] == [note["url"]]
+        assert chunk["meta"]["review_pages"] == sorted(chunk["meta"]["review_pages"])
         assert note["url"] in page.hrefs and note["content_excerpt"] in chunk["text"]
 
 

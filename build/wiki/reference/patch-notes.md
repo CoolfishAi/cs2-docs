@@ -10,6 +10,8 @@
 
 <p>建议复核：map、weapons</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md、reference/weapons.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052">Steam 公告全文</a></p>
 
 ## 2026-11-19 { #patch-1849827110426557 }
@@ -19,6 +21,8 @@
 <p lang="en">[ MAPS ] Cobblestone Fixed some walkable ledges in long A · Fixed map issue that was loading an empty skybox · Fixed an…</p>
 
 <p>建议复核：map、weapons、trade</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md、reference/weapons.md、trading/02-steam-rules-and-account-safety.md、trading/03-platforms-and-scam-prevention.md、trading/04-patterns-and-collections.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557">Steam 公告全文</a></p>
 
@@ -30,6 +34,8 @@
 
 <p>建议复核：map、economy、trade</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/02-economy-and-rules.md、newbie/03-rank-and-maps.md、trading/02-steam-rules-and-account-safety.md、trading/03-platforms-and-scam-prevention.md、trading/04-patterns-and-collections.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976">Steam 公告全文</a></p>
 
 ## 2026-11-11 { #patch-1849192144180746 }
@@ -39,6 +45,8 @@
 <p lang="en">[ ANIMATION ] Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles · [ MISC ] Fixed bot…</p>
 
 <p>建议复核：weapons</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、reference/weapons.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746">Steam 公告全文</a></p>
 
@@ -50,6 +58,8 @@
 
 <p>建议复核：map、trade</p>
 
+<p>建议回写页面：gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md、trading/02-steam-rules-and-account-safety.md、trading/03-platforms-and-scam-prevention.md、trading/04-patterns-and-collections.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481353">Steam 公告全文</a></p>
 
 ## 2026-10-28 { #patch-1847920302232686 }
@@ -59,6 +69,8 @@
 <p lang="en">[ GAMEPLAY ] Added an option to switch Silent Reload Mode between Hold and Toggle. With toggle enabled, once the silent reload starts you…</p>
 
 <p>建议复核：weapons</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、reference/weapons.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302232686">Steam 公告全文</a></p>
 
@@ -70,6 +82,8 @@
 
 <p>建议复核：map、weapons、economy、anti-cheat</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/06-core-mechanics-and-anticheat.md、gameplay/07-map-tactics.md、newbie/02-economy-and-rules.md、newbie/03-rank-and-maps.md、reference/weapons.md、trading/02-steam-rules-and-account-safety.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114034398">Steam 公告全文</a></p>
 
 ## 2026-10-14 { #patch-1846651706675829 }
@@ -79,6 +93,8 @@
 <p lang="en">[ UI ] Demo/Replay viewer improvements: Added a progress bar for demo/replay downloads · Camera controls now use click-and-drag scheme · Free and chase…</p>
 
 <p>建议复核：weapons</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、reference/weapons.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706675829">Steam 公告全文</a></p>
 
@@ -90,6 +106,8 @@
 
 <p>建议复核：map、weapons</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md、reference/weapons.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067931597">Steam 公告全文</a></p>
 
 ## 2026-10-05 { #patch-1845383656394875 }
@@ -99,6 +117,8 @@
 <p lang="en">[ MISC ] Pet photobook pages now have localized text art. · Added play menu buttons to manage downloaded Workshop maps. · Adjusted VK…</p>
 
 <p>建议复核：map</p>
+
+<p>建议回写页面：gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656394875">Steam 公告全文</a></p>
 
@@ -110,6 +130,8 @@
 
 <p>建议复核：map、weapons、economy</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/02-economy-and-rules.md、newbie/03-rank-and-maps.md、reference/weapons.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656387875">Steam 公告全文</a></p>
 
 ## 2026-09-30 { #patch-1845383656379136 }
@@ -119,6 +141,8 @@
 <p lang="en">[ MISC ] Various clipping fixes in Rush maps · [ CROSSHAIR ] Fixed visualization of weapon inaccuracy + spread · Added crosshair outline…</p>
 
 <p>建议复核：map、weapons</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md、reference/weapons.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656379136">Steam 公告全文</a></p>
 
@@ -130,6 +154,8 @@
 
 <p>建议复核：通用版本记录</p>
 
+<p>建议回写页面：通用版本记录</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498232642">Steam 公告全文</a></p>
 
 ## 2026-09-25 { #patch-1844751498226015 }
@@ -139,6 +165,8 @@
 <p lang="en">[ RUSH ] Various gap fixes and clipping adjustments. · [ GAMEPLAY ] Fixed some cases where loud reloads would persist while trying to…</p>
 
 <p>建议复核：weapons</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、reference/weapons.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498226015">Steam 公告全文</a></p>
 
@@ -150,6 +178,8 @@
 
 <p>建议复核：weapons</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、reference/weapons.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498222773">Steam 公告全文</a></p>
 
 ## 2026-09-23 { #patch-1844751498219795 }
@@ -159,6 +189,8 @@
 <p lang="en">[ RUSH ] Increased the maximum countdown-after-elimination time from 7 seconds to 14 seconds on end rooms and Convoy. · The countdown-after-elimination time does…</p>
 
 <p>建议复核：weapons</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、reference/weapons.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498219795">Steam 公告全文</a></p>
 
@@ -170,6 +202,8 @@
 
 <p>建议复核：map、weapons、economy、trade</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/02-economy-and-rules.md、newbie/03-rank-and-maps.md、reference/weapons.md、trading/02-steam-rules-and-account-safety.md、trading/03-platforms-and-scam-prevention.md、trading/04-patterns-and-collections.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498216924">Steam 公告全文</a></p>
 
 ## 2026-09-09 { #patch-1843481262690556 }
@@ -179,6 +213,8 @@
 <p lang="en">[ MAPS ] Cache Fixed various gaps in map. · Fixed a wallbang spot on B site. · Added a missing competitive CT spawn…</p>
 
 <p>建议复核：map、economy</p>
+
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/02-economy-and-rules.md、newbie/03-rank-and-maps.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262690556">Steam 公告全文</a></p>
 
@@ -190,6 +226,8 @@
 
 <p>建议复核：map、weapons、economy</p>
 
+<p>建议回写页面：gameplay/01-weapons-and-gear.md、gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/02-economy-and-rules.md、newbie/03-rank-and-maps.md、reference/weapons.md</p>
+
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228676851">Steam 公告全文</a></p>
 
 ## 2026-08-19 { #patch-1841579228663932 }
@@ -199,5 +237,7 @@
 <p lang="en">[ MAPS ] Boulder Updated to the latest version from the Community Workshop ( Update Notes ) · Poseidon Updated to the latest version…</p>
 
 <p>建议复核：map</p>
+
+<p>建议回写页面：gameplay/02-map-callouts.md、gameplay/07-map-tactics.md、newbie/03-rank-and-maps.md</p>
 
 <p><a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228663932">Steam 公告全文</a></p>

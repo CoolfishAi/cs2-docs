@@ -249,21 +249,34 @@ if os.path.exists(upd_path):
     open(os.path.join(refdir, "updates.md"), "w", encoding="utf-8").write("\n".join(u_lines) + "\n")
 
 patches = json.loads(Path(ROOT, "data/patch_notes.json").read_text(encoding="utf-8"))
+PATCH_REVIEW_PAGES = {
+    "map": ("gameplay/02-map-callouts.md", "newbie/03-rank-and-maps.md", "gameplay/07-map-tactics.md"),
+    "weapons": ("gameplay/01-weapons-and-gear.md", "reference/weapons.md"),
+    "economy": ("newbie/02-economy-and-rules.md", "gameplay/01-weapons-and-gear.md"),
+    "anti-cheat": ("gameplay/06-core-mechanics-and-anticheat.md", "trading/02-steam-rules-and-account-safety.md"),
+    "trade": ("trading/02-steam-rules-and-account-safety.md", "trading/03-platforms-and-scam-prevention.md", "trading/04-patterns-and-collections.md")
+}
 p_lines = ["# Valve 官方补丁日志\n",
            f"最近一期发布于 {patches['as_of']}（UTC）。以下为 Steam 官方补丁的英文原文节选。"
            "完整改动见每条公告，已整理的中文说明见[版本里程碑](updates.md)。\n"]
 for note in patches["notes"]:
     cid = f"patch-{note['gid']}"
     title = f"{note['date']} · {note['title']}"
+    topics = note.get("impact_topics", [])
+    review_pages = sorted({page for topic in topics for page in PATCH_REVIEW_PAGES.get(topic, ())})
+    review_text = "、".join(review_pages) if review_pages else "通用版本记录"
     # Raw HTML text nodes keep external excerpts literal, including Markdown punctuation.
     p_lines.extend([f"## {note['date']} {{ #{cid} }}\n",
                     f"<p><strong>{escape(note['title'])}</strong></p>\n",
                     f"<p lang=\"en\">{escape(note['content_excerpt'])}</p>\n",
-                    f"<p>建议复核：{escape('、'.join(note.get('impact_topics', [])) or '通用版本记录')}</p>\n",
+                    f"<p>建议复核：{escape('、'.join(topics) or '通用版本记录')}</p>\n",
+                    f"<p>建议回写页面：{escape(review_text)}</p>\n",
                     f'<p><a href="{escape(note["url"], quote=True)}">Steam 公告全文</a></p>\n'])
     add(cid, "patch", title, f"【CS2 官方补丁 / {note['date']}】{note['title']}。"
-        f"Valve 英文原文节选：{note['content_excerpt']}",
-        {"as_of": note["date"], "gid": note["gid"], "impact_topics": note.get("impact_topics", []), "sources": [note["url"]]})
+        f"Valve 英文原文节选：{note['content_excerpt']}。主题：{'、'.join(topics) or '通用版本记录'}。"
+        f"建议回写页面：{'、'.join(review_pages) or '通用版本记录'}。",
+        {"as_of": note["date"], "gid": note["gid"], "impact_topics": topics,
+         "review_pages": review_pages, "sources": [note["url"]]})
 (wiki / REF_PAGES["patch"]).write_text("\n".join(p_lines), encoding="utf-8")
 
 # 4. official VRS snapshot
@@ -423,7 +436,7 @@ for team in teams_data["teams"]:
                        f"- Major/赛事履历：{esc(team['major_history'])}",
                        source_links(team["sources"]) + "\n"])
     add(team["id"], "team", f"{team['name']}（{'、'.join(team['aliases'])}）",
-        f"【战队档案 / {team['name']}】{team['profile']} VRS {team_as_of} 快照：{team['region']}赛区，"
+        f"【战队档案 / {team['name']}】别名：{'、'.join(team['aliases'])}。{team['profile']} VRS {team_as_of} 快照：{team['region']}赛区，"
         f"全球排名 {global_rank}，亚洲排名 {asia_rank}，积分 {team['points']}，登记阵容为{roster}。"
         f"Major/赛事履历：{team['major_history']}（资料核验于 {team_as_of}）",
         {"region": team["region"], "country": team["country"], "as_of": team_as_of,

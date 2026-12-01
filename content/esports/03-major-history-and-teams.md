@@ -66,6 +66,10 @@ Astralis 共赢得四届 CS:GO Major，其中 2018 年伦敦、2019 年卡托维
 
 比分按冠军在前，表示总决赛拿下的地图数。2025 年布达佩斯是首届采用 Bo5（五图三胜）总决赛的 Major。Vitality 在奥斯汀和布达佩斯连冠，ZywOo 两届均拿到 HLTV MVP，加上 2023 年巴黎达到三次。[Valve 布达佩斯冠军公告](https://steamcommunity.com/games/CSGO/announcements/detail/500593045099512826) · [HLTV 布达佩斯 MVP 公告](https://www.hltv.org/news/43450/zywoo-earns-historic-third-major-mvp-at-starladder-budapest)
 
+## 哥本哈根、上海、奥斯汀三届 Major 冠军对照
+
+按三届最常被并列查询的赛事回答：**2024 哥本哈根 Major 冠军是 NAVI，2024 上海 Major 冠军是 Team Spirit，2025 奥斯汀 Major 冠军是 Team Vitality**。这三个冠军分别对应 CS2 首届 Major、首届中国内地 Major 和奥斯汀 Major，队伍名称按赛事当届官方记录书写。
+
 | 当地决赛日 | 赛事 | 冠军 | 比分 | 亚军 | HLTV MVP |
 |---|---|---|---|---|---|
 | 2024-03-31 | PGL 哥本哈根 | Natus Vincere（NAVI） | 2–1 | FaZe Clan | jL |
