@@ -65,6 +65,7 @@ flowchart TD
 2. **只走平台担保交易**，不要私下转账、不要先发货。
 3. **不点站外登录链接**；Steam 登录只在 [steamcommunity.com](https://steamcommunity.com) / [store.steampowered.com](https://store.steampowered.com)。
 4. **API Key 与交易链接不要泄露**：交易链接可被用来发恶意报价。
+5. **第三方要求 Steam 密码或令牌时立即停止**：不要提供 Steam 密码、手机令牌、恢复码或远程控制权限，也不要按对方要求绕过异常登录和安全确认。账号风险极高。
 5. 查对方历史：SteamRep（[steamrep.com](https://steamrep.com)）。
 6. **不租出整账号**：整账号出租可能违反 Steam 用户协议并导致封禁。
 7. 浏览器扩展（CSGO Trader、SIH 等）注意权限，只从官方商店安装。

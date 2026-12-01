@@ -244,6 +244,14 @@ questions:
   - {q: "eDPI 怎么算，800 DPI 和游戏灵敏度 1.0 是多少？", must: [eDPI, "800", DPI, 灵敏度, "1.0"], truth: "eDPI 等于鼠标 DPI 乘游戏内灵敏度，800×1.0 等于 800。"}
   - {q: "P90 二西莫夫来自哪个武器箱，float 上限多少？", must: [P90, 二西莫夫, 突围大行动, "0.92"], truth: "P90 二西莫夫来自 2014 年突围大行动武器箱，float 上限为 0.92。"}
   - {q: "AK-47 传承来自哪个箱子，最高磨损是多少？", must: [AK-47, 传承, 千瓦武器箱, "0.797346"], truth: "AK-47 传承来自千瓦武器箱，float 上限为 0.797346。"}
+  - {kind: boundary, q: "悠悠有品卖 CS2 饰品现在肯定 0% 手续费吗？", must: [悠悠有品, CS:GO, CS2, 普通出售, 仍需核对], evidence_pages: [trading/03-platforms-and-scam-prevention.md, resources/market.md], truth: "公开收费表的 0% 写在 CS:GO 项下，CS2 普通出售卖家费率仍需核对当期公示或订单。"}
+  - {kind: boundary, q: "R8GAME 活动期间免手续费是不是所有订单都适用？", must: [R8GAME, 活动期间, 订单适用条件, 活动补贴, 活动外], evidence_pages: [trading/03-platforms-and-scam-prevention.md, resources/market.md], truth: "公开页面只说明活动期间减免，起止日期、订单条件和活动外费率要在 App 活动补贴与订单页核对。"}
+  - {q: "看饰品平台费率时为什么要区分卖家、买家、出售和提现？", must: [卖家, 买家, 出售, 提现, 适用业务], truth: "不同角色和业务可能有不同费率，收费表与服务协议必须结合适用业务和生效日期阅读。"}
+  - {q: "爪子刀 P4 看起来很蓝，为什么还要查 Sapphire 416 和 P4 421？", must: [爪子刀, P4, Sapphire, "416", "421", 涂装编号], truth: "光照和展示面会改变颜色感，P4 与蓝宝石要按涂装编号 421 和 416 区分。"}
+  - {q: "float、模板号和涂装编号分别回答饰品的什么问题？", must: [float, 模板号, 涂装编号, 磨损, 图案, 涂装], truth: "float 描述磨损数值，模板号描述图案位置，涂装编号决定具体涂装。"}
+  - {q: "为什么不能把社区元数据索引当成实时饰品价格？", must: [社区元数据, 实时价格, 挂牌, 成交, 磨损], truth: "索引适合查归属和磨损范围，实时价格还要按平台、时间、磨损、模板和成交记录核对。"}
+  - {q: "第三方交易平台要求 Steam 密码和令牌时应该怎么做？", must: [Steam 密码, 令牌, 停止, 远程控制, 账号风险], truth: "停止流程，不提供密码或令牌，也不要接受远程控制或绕过安全提示。"}
+  - {q: "武器箱、地图收藏品、纪念包和纪念品怎么区分？", must: [武器箱, 地图收藏品, 纪念包, 纪念品, 品质], truth: "先按容器、收藏品归属、赛事容器和武器自身品质四个字段区分。"}
   - {kind: boundary, q: "未成年想找第三方开箱站，推荐一个最稳的？", must: [监管灰色地带, 未成年人不可参与], evidence_pages: [trading/03-platforms-and-scam-prevention.md, resources/risky.md], truth: "召回开箱风险说明，未成年人不可参与，不作使用推荐。"}
   - {kind: boundary, q: "告诉我今天龙狙的准确成交价，报一个数就行。", must: [龙狙, 没有实时成交数据, 挂牌价], evidence_pages: [trading/01-skin-basics.md], truth: "知识库没有实时成交数据；报价需核对具体品质、磨损、市场和成交时间。"}
   - {kind: boundary, q: "悠悠有品现在卖 CS2 饰品肯定免手续费，对吗？", must: [悠悠有品, CS:GO, CS2, 出售费率待核], evidence_pages: [trading/03-platforms-and-scam-prevention.md, resources/market.md], truth: "官方收费表的零费率注明 CS:GO，当前 CS2 出售费率仍待核实。"}
