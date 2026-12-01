@@ -1,54 +1,76 @@
 {
-  "question_count": 143,
-  "document_count": 650,
+  "question_count": 168,
+  "document_count": 682,
   "k": 3,
-  "coverable": 141,
-  "task_coverable": 143,
-  "corpus_sha256": "46135f02da7e5b8359f44e5d05e4f29321ce2bd273a29c9df3c9978d2fc091fb",
-  "questions_sha256": "069864ad9516f72b8d7b1ef5561320bcc4e6584b2cb93d9d52457e526b19796a",
+  "coverable": 167,
+  "task_coverable": 168,
+  "corpus_sha256": "fe2d2122c40b076dd8c0f5dc62fdad39a754e1f8c23f49264e0d4d8c54982d4c",
+  "questions_sha256": "79ca8ca3d62095fbcd63791ea0c9ba5f64da86c640596464d6355aa6e6463751",
   "relevance_rule": "A single chunk's text contains every must keyword (case-insensitive substring).",
   "metrics": {
     "tfidf": {
-      "hit_at_1": 110,
-      "hit_at_k": 138,
-      "hit_rate_at_k": 0.965034965034965,
-      "mrr_at_k": 0.8578088578088578,
-      "multi_hit_at_k": 140,
-      "multi_hit_rate_at_k": 0.9790209790209791,
+      "hit_at_1": 130,
+      "hit_at_k": 162,
+      "hit_rate_at_k": 0.9642857142857143,
+      "mrr_at_k": 0.8621031746031746,
+      "multi_hit_at_k": 164,
+      "multi_hit_rate_at_k": 0.9761904761904762,
       "by_kind": {
         "single": {
-          "count": 132,
-          "hits": 130
+          "count": 154,
+          "hits": 151
         },
         "multi": {
-          "count": 4,
-          "hits": 3
+          "count": 5,
+          "hits": 4
         },
         "boundary": {
-          "count": 7,
-          "hits": 7
+          "count": 9,
+          "hits": 9
         }
       }
     },
     "bge": {
-      "hit_at_1": 111,
-      "hit_at_k": 134,
-      "hit_rate_at_k": 0.9370629370629371,
-      "mrr_at_k": 0.8519813519813519,
-      "multi_hit_at_k": 137,
-      "multi_hit_rate_at_k": 0.958041958041958,
+      "hit_at_1": 128,
+      "hit_at_k": 156,
+      "hit_rate_at_k": 0.9285714285714286,
+      "mrr_at_k": 0.8373015873015872,
+      "multi_hit_at_k": 158,
+      "multi_hit_rate_at_k": 0.9404761904761905,
       "by_kind": {
         "single": {
-          "count": 132,
-          "hits": 126
+          "count": 154,
+          "hits": 144
         },
         "multi": {
-          "count": 4,
-          "hits": 4
+          "count": 5,
+          "hits": 5
         },
         "boundary": {
-          "count": 7,
-          "hits": 7
+          "count": 9,
+          "hits": 9
+        }
+      }
+    },
+    "hybrid": {
+      "hit_at_1": 135,
+      "hit_at_k": 167,
+      "hit_rate_at_k": 0.9940476190476191,
+      "mrr_at_k": 0.8898809523809523,
+      "multi_hit_at_k": 168,
+      "multi_hit_rate_at_k": 1.0,
+      "by_kind": {
+        "single": {
+          "count": 154,
+          "hits": 154
+        },
+        "multi": {
+          "count": 5,
+          "hits": 5
+        },
+        "boundary": {
+          "count": 9,
+          "hits": 9
         }
       }
     }
@@ -70,7 +92,7 @@
         "top_ids": [
           "kb-newbie-002#1",
           "kb-trade-001#1",
-          "kb-newbie-001#0"
+          "kb-newbie-001#1"
         ]
       },
       "bge": {
@@ -79,8 +101,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "kb-newbie-002#1",
-          "res-cs-asia-championships-cac",
-          "kb-gameplay-005#7"
+          "kb-gameplay-005#0",
+          "res-cs-asia-championships-cac"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#1",
+          "kb-newbie-001#5",
+          "kb-newbie-001#1"
         ]
       }
     },
@@ -100,7 +132,7 @@
         "top_ids": [
           "term-手枪局",
           "kb-newbie-002#2",
-          "kb-newbie-002#8"
+          "kb-newbie-002#11"
         ]
       },
       "bge": {
@@ -111,6 +143,16 @@
           "term-手枪局",
           "kb-newbie-002#2",
           "wpn-p250"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-手枪局",
+          "kb-newbie-002#2",
+          "wpn-tec9"
         ]
       }
     },
@@ -130,7 +172,7 @@
         "top_ids": [
           "term-连败补偿",
           "kb-newbie-002#4",
-          "kb-trade-003#7"
+          "kb-newbie-002#7"
         ]
       },
       "bge": {
@@ -141,6 +183,16 @@
           "term-连败补偿",
           "kb-newbie-002#4",
           "term-Rating"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "kb-newbie-002#4",
+          "term-Major"
         ]
       }
     },
@@ -163,6 +215,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-连败补偿",
+          "kb-newbie-002#4",
+          "term-Bo1"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -197,9 +259,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
+          "kb-gameplay-001#4",
           "wpn-awp",
-          "kb-newbie-002#5",
-          "wpn-negev"
+          "kb-newbie-002#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-awp",
+          "kb-gameplay-001#4",
+          "kb-newbie-002#5"
         ]
       }
     },
@@ -228,8 +300,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "term-Eco",
-          "kb-newbie-002#8",
+          "kb-newbie-002#11",
           "kb-gameplay-005#2"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-Eco",
+          "kb-newbie-002#11",
+          "kb-newbie-002#8"
         ]
       }
     },
@@ -259,6 +341,16 @@
           "kb-newbie-002#3",
           "util-he",
           "util-incendiary"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#3",
+          "term-手枪局",
+          "fact-c4-blast-rework"
         ]
       }
     },
@@ -290,6 +382,16 @@
           "kb-newbie-003#1",
           "term-Premier"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "term-CS Rating",
+          "term-Premier",
+          "kb-newbie-003#1"
+        ]
       }
     },
     {
@@ -320,6 +422,16 @@
           "kb-newbie-001#6",
           "kb-newbie-001#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "kb-newbie-001#1",
+          "kb-newbie-001#6",
+          "kb-newbie-001#7"
+        ]
       }
     },
     {
@@ -348,7 +460,17 @@
         "top_ids": [
           "fact-wanmei-free",
           "res-pwesports-cn-app",
-          "kb-trade-003#7"
+          "res-pvp-wanmei-com"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-wanmei-free",
+          "res-pvp-wanmei-com",
+          "res-pwesports-cn-app"
         ]
       }
     },
@@ -379,6 +501,16 @@
           "kb-gameplay-003#4",
           "res-steamcommunity-com-app-730-workshop"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-steamcommunity-com-app-730-workshop-aim-botz",
+          "kb-gameplay-003#4",
+          "kb-newbie-001#6"
+        ]
       }
     },
     {
@@ -407,6 +539,16 @@
           "kb-gameplay-004#2",
           "cmd-cl-crosshair-length",
           "cmd-cl-crosshair-gap"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-准星码",
+          "res-steamcommunity-com-crashz",
+          "cmd-cl-crosshair-length"
         ]
       }
     },
@@ -438,6 +580,16 @@
           "kb-gameplay-002#0",
           "fact-map-pool"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "term-Active Duty",
+          "kb-gameplay-002#0",
+          "fact-map-pool"
+        ]
       }
     },
     {
@@ -456,7 +608,7 @@
         "top_ids": [
           "fact-map-pool",
           "kb-esports-002#6",
-          "patch-1847286114034398"
+          "kb-gameplay-002#8"
         ]
       },
       "bge": {
@@ -466,6 +618,16 @@
         "top_ids": [
           "kb-gameplay-002#8",
           "fact-map-pool",
+          "fact-map-rotation-history"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-map-pool",
+          "kb-gameplay-002#8",
           "fact-map-rotation-history"
         ]
       }
@@ -498,6 +660,16 @@
           "res-faceit-com-faceit",
           "res-faceit-com-faceit-api"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "res-faceit-com-faceit",
+          "res-faceit-com",
+          "kb-newbie-001#4"
+        ]
       }
     },
     {
@@ -522,6 +694,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Float",
+          "kb-trade-001#3",
+          "term-略有磨损"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
@@ -560,6 +742,16 @@
           "term-Float",
           "kb-trade-001#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-崭新出厂",
+          "term-Float",
+          "kb-trade-001#3"
+        ]
       }
     },
     {
@@ -590,6 +782,16 @@
           "term-涂装编号",
           "kb-trade-004#1"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-模板号",
+          "kb-trade-004#1",
+          "term-涂装编号"
+        ]
       }
     },
     {
@@ -618,6 +820,16 @@
         "top_ids": [
           "term-以旧换新",
           "kb-trade-001#5",
+          "kb-history-001#0"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#5",
+          "term-以旧换新",
           "kb-history-001#0"
         ]
       }
@@ -650,6 +862,16 @@
           "kb-trade-001#6",
           "term-Bo3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#3",
+          "kb-trade-001#6",
+          "res-csstats-gg"
+        ]
       }
     },
     {
@@ -680,6 +902,16 @@
           "res-cs-trade",
           "res-youpin898-com-2d-3d"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-检视链接",
+          "res-cs-trade",
+          "res-youpin898-com-2d-3d"
+        ]
       }
     },
     {
@@ -698,7 +930,7 @@
         "top_ids": [
           "fact-steam-market-fee",
           "kb-trade-002#1",
-          "kb-trade-003#7"
+          "res-steamcommunity-com-market-steam"
         ]
       },
       "bge": {
@@ -707,8 +939,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "fact-steam-market-fee",
-          "kb-trade-003#7",
-          "kb-trade-002#1"
+          "kb-trade-002#1",
+          "res-steamcommunity-com-market-steam"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "kb-trade-002#1",
+          "res-steamcommunity-com-market-steam"
         ]
       }
     },
@@ -740,6 +982,16 @@
           "res-igxe-cn",
           "kb-trade-002#2"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "kb-trade-002#2",
+          "kb-esports-002#6"
+        ]
       }
     },
     {
@@ -769,6 +1021,16 @@
           "term-黄盾",
           "term-担保交易",
           "term-搬砖"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "fact-steam-trade-protection",
+          "term-担保交易"
         ]
       }
     },
@@ -800,6 +1062,16 @@
           "fact-steam-guard-limits",
           "fact-steam-trade-protection"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "term-黄盾",
+          "kb-trade-002#3"
+        ]
       }
     },
     {
@@ -830,6 +1102,16 @@
           "fact-steam-trade-protection",
           "kb-trade-002#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "kb-trade-002#6",
+          "kb-trade-002#3"
+        ]
       }
     },
     {
@@ -848,7 +1130,7 @@
         "top_ids": [
           "res-help-steampowered-com",
           "fact-steam-guard-limits",
-          "kb-trade-002#0"
+          "kb-trade-002#3"
         ]
       },
       "bge": {
@@ -859,6 +1141,16 @@
           "fact-steam-guard-limits",
           "fact-steam-trade-protection",
           "res-help-steampowered-com"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-steam-guard-limits",
+          "res-help-steampowered-com",
+          "kb-trade-002#0"
         ]
       }
     },
@@ -876,19 +1168,29 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-trade-003#7",
           "res-buff-163-com",
-          "kb-trade-003#1"
+          "kb-trade-003#1",
+          "kb-trade-003#7"
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "fact-fees-2026-11",
+          "res-buff-163-com"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-trade-003#7",
-          "fact-steam-market-fee",
-          "fact-fees-2026-11"
+          "res-buff-163-com",
+          "fact-fees-2026-11",
+          "fact-steam-market-fee"
         ]
       }
     },
@@ -920,6 +1222,16 @@
           "fact-fees-2026-11",
           "res-skinbaron-de"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-skinport-com",
+          "fact-fees-2026-11",
+          "kb-trade-003#2"
+        ]
       }
     },
     {
@@ -948,7 +1260,17 @@
         "top_ids": [
           "res-csfloat-com",
           "fact-steam-market-fee",
-          "kb-trade-003#7"
+          "fact-fees-2026-11"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-csfloat-com",
+          "fact-fees-2026-11",
+          "res-csfloat-com-csfloat-market-checker"
         ]
       }
     },
@@ -968,7 +1290,7 @@
         "top_ids": [
           "kb-trade-003#5",
           "res-youpin898-com",
-          "kb-trade-003#7"
+          "kb-trade-003#3"
         ]
       },
       "bge": {
@@ -979,6 +1301,16 @@
           "kb-trade-003#5",
           "res-youpin898-com",
           "res-igxe-cn"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "res-youpin898-com",
+          "kb-trade-003#1"
         ]
       }
     },
@@ -998,10 +1330,20 @@
         "top_ids": [
           "kb-trade-003#5",
           "kb-trade-002#5",
-          "kb-newbie-001#7"
+          "kb-trade-003#4"
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-003#5",
+          "kb-trade-002#5",
+          "kb-trade-003#4"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
@@ -1040,6 +1382,16 @@
           "res-datdrop-com",
           "res-casehug-com"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#6",
+          "res-cases-gg",
+          "res-datdrop-com"
+        ]
       }
     },
     {
@@ -1070,6 +1422,16 @@
           "kb-trade-003#5",
           "kb-trade-003#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#4",
+          "kb-trade-002#0",
+          "kb-trade-002#6"
+        ]
       }
     },
     {
@@ -1092,6 +1454,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-esports-001#7",
+          "kb-esports-001#3",
+          "team-faze"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
@@ -1130,6 +1502,16 @@
           "kb-esports-001#7",
           "term-Major"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#3",
+          "term-Major",
+          "fact-major-2026-singapore"
+        ]
       }
     },
     {
@@ -1160,6 +1542,16 @@
           "kb-esports-001#4",
           "fact-vrs"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-001#4",
+          "kb-esports-001#1",
+          "term-VRS"
+        ]
       }
     },
     {
@@ -1178,7 +1570,7 @@
         "top_ids": [
           "fact-major-2026-cologne",
           "upd-2025-06",
-          "kb-esports-003#10"
+          "kb-esports-003#11"
         ]
       },
       "bge": {
@@ -1189,6 +1581,16 @@
           "fact-major-2026-cologne",
           "upd-2026-06-21",
           "upd-2025-06"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-major-2026-cologne",
+          "upd-2025-06",
+          "kb-esports-003#11"
         ]
       }
     },
@@ -1207,7 +1609,7 @@
         "task_hit_rank": 3,
         "top_ids": [
           "res-pgl-ro",
-          "kb-esports-003#7",
+          "kb-esports-003#8",
           "upd-2026-11-24"
         ]
       },
@@ -1216,8 +1618,18 @@
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
         "top_ids": [
-          "kb-esports-003#4",
+          "kb-esports-003#5",
           "fact-major-2026-singapore",
+          "upd-2026-11-24"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "kb-esports-003#5",
+          "kb-esports-003#8",
           "upd-2026-11-24"
         ]
       }
@@ -1237,8 +1649,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "upd-2024-11",
-          "kb-esports-003#9",
-          "kb-esports-001#7"
+          "team-spirit",
+          "team-rare-atom"
         ]
       },
       "bge": {
@@ -1247,8 +1659,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "upd-2024-11",
-          "kb-esports-003#9",
-          "term-Major"
+          "kb-esports-003#10",
+          "team-spirit"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "upd-2024-11",
+          "team-spirit",
+          "kb-esports-003#10"
         ]
       }
     },
@@ -1280,6 +1702,16 @@
           "res-liquipedia-net-counterstrike",
           "kb-esports-002#6"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "res-liquipedia-net-counterstrike",
+          "kb-esports-002#6",
+          "res-hltv-org"
+        ]
       }
     },
     {
@@ -1310,6 +1742,16 @@
           "kb-esports-002#1",
           "kb-esports-002#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-002#6",
+          "kb-esports-002#1",
+          "res-live-bilibili-com"
+        ]
       }
     },
     {
@@ -1339,6 +1781,16 @@
           "vrs-asia-18",
           "res-dust2-us"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-KAST",
+          "vrs-asia-18",
+          "kb-esports-002#6"
+        ]
       }
     },
     {
@@ -1367,7 +1819,17 @@
         "top_ids": [
           "term-Rating",
           "term-CS Rating",
-          "patch-1849192144180746"
+          "patch-1844751498232642"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-Rating",
+          "kb-esports-002#6",
+          "term-CS Rating"
         ]
       }
     },
@@ -1399,6 +1861,16 @@
           "kb-esports-001#5",
           "fact-vrs"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-cs-asia-championships-cac",
+          "kb-esports-001#5",
+          "kb-esports-001#1"
+        ]
       }
     },
     {
@@ -1429,6 +1901,16 @@
           "wpn-ak47",
           "term-一枪头",
           "wpn-m249"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-ak47",
+          "term-一枪头",
+          "collection-set-op10-t"
         ]
       }
     },
@@ -1462,6 +1944,16 @@
           "wpn-m4a4",
           "wpn-m4a1s"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-m4a4",
+          "fact-weapon-price-2026",
+          "wpn-m4a1s"
+        ]
       }
     },
     {
@@ -1474,12 +1966,12 @@
       "coverable": true,
       "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 2,
-        "multi_hit_rank": 2,
-        "task_hit_rank": 2,
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "kb-trade-003#7",
           "wpn-famas",
+          "kb-trade-003#7",
           "kb-newbie-002#1"
         ]
       },
@@ -1491,6 +1983,16 @@
           "wpn-famas",
           "fact-weapon-price-2026",
           "term-StatTrak"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-famas",
+          "fact-weapon-price-2026",
+          "kb-trade-003#7"
         ]
       }
     },
@@ -1523,6 +2025,16 @@
           "upd-2026-01-21",
           "upd-2025-01-28"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-weapon-price-2026",
+          "upd-2026-01-21",
+          "wpn-mp5sd"
+        ]
       }
     },
     {
@@ -1553,6 +2065,16 @@
           "wpn-nova",
           "kb-newbie-002#5"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-p90",
+          "kb-newbie-002#5",
+          "wpn-nova"
+        ]
       }
     },
     {
@@ -1570,8 +2092,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "wpn-negev",
-          "kb-trade-003#7",
-          "vrs-asia-27"
+          "vrs-asia-27",
+          "kb-gameplay-001#6"
         ]
       },
       "bge": {
@@ -1582,6 +2104,16 @@
           "wpn-negev",
           "fact-weapon-price-2026",
           "res-csgoskins-gg"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-negev",
+          "fact-weapon-price-2026",
+          "vrs-asia-27"
         ]
       }
     },
@@ -1601,7 +2133,7 @@
         "task_hit_rank": 1,
         "top_ids": [
           "wpn-deagle",
-          "kb-gameplay-001#2",
+          "kb-gameplay-001#5",
           "vrs-americas-28"
         ]
       },
@@ -1613,6 +2145,16 @@
           "wpn-deagle",
           "term-头甲/半甲",
           "gear-kevlar-helmet"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-deagle",
+          "wpn-mag7",
+          "kb-gameplay-001#5"
         ]
       }
     },
@@ -1632,7 +2174,7 @@
         "top_ids": [
           "wpn-xm1014",
           "kb-newbie-002#5",
-          "kb-gameplay-001#3"
+          "kb-gameplay-001#6"
         ]
       },
       "bge": {
@@ -1643,6 +2185,16 @@
           "wpn-xm1014",
           "wpn-mag7",
           "kb-newbie-002#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "wpn-xm1014",
+          "kb-newbie-002#5",
+          "wpn-mag7"
         ]
       }
     },
@@ -1675,6 +2227,16 @@
           "term-体积烟",
           "util-molotov"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "util-smoke",
+          "term-体积烟",
+          "util-molotov"
+        ]
       }
     },
     {
@@ -1694,7 +2256,7 @@
         "top_ids": [
           "util-molotov",
           "util-incendiary",
-          "kb-gameplay-001#5"
+          "kb-gameplay-001#8"
         ]
       },
       "bge": {
@@ -1702,8 +2264,18 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-001#5",
+          "kb-gameplay-001#8",
           "util-molotov",
+          "util-incendiary"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "util-molotov",
+          "kb-gameplay-001#8",
           "util-incendiary"
         ]
       }
@@ -1736,6 +2308,16 @@
           "gear-kevlar-helmet",
           "gear-kevlar"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-头甲/半甲",
+          "gear-kevlar-helmet",
+          "gear-kevlar"
+        ]
       }
     },
     {
@@ -1755,7 +2337,7 @@
         "top_ids": [
           "gear-defuse-kit",
           "term-拆弹器",
-          "kb-gameplay-001#4"
+          "kb-gameplay-001#7"
         ]
       },
       "bge": {
@@ -1766,6 +2348,16 @@
           "term-拆弹器",
           "gear-defuse-kit",
           "cmd-mp-roundtime-defuse"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-拆弹器",
+          "gear-defuse-kit",
+          "kb-gameplay-001#7"
         ]
       }
     },
@@ -1797,6 +2389,16 @@
           "res-skin-club",
           "res-cases-gg"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-002#10",
+          "lineup-mirage-window",
+          "lineup-mirage-stairs"
+        ]
       }
     },
     {
@@ -1819,6 +2421,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "map-mirage",
+          "lineup-mirage-stairs",
+          "kb-gameplay-002#2"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -1857,6 +2469,16 @@
           "map-inferno",
           "lineup-inferno-banana-car-fire"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-香蕉道",
+          "map-inferno",
+          "lineup-inferno-banana-car-fire"
+        ]
       }
     },
     {
@@ -1887,6 +2509,16 @@
           "kb-gameplay-002#3",
           "map-ancient"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "map-inferno",
+          "kb-gameplay-002#3",
+          "fact-map-pool"
+        ]
       }
     },
     {
@@ -1915,6 +2547,16 @@
         "top_ids": [
           "lineup-dust2-xbox",
           "map-dust2",
+          "kb-gameplay-007#3"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "lineup-dust2-xbox",
+          "map-dust2",
           "lineup-mirage-cat"
         ]
       }
@@ -1935,7 +2577,7 @@
         "top_ids": [
           "map-nuke",
           "map-cache",
-          "kb-gameplay-002#5"
+          "kb-gameplay-007#4"
         ]
       },
       "bge": {
@@ -1944,8 +2586,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "map-nuke",
-          "kb-gameplay-002#5",
-          "map-inferno"
+          "kb-gameplay-007#4",
+          "kb-gameplay-002#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "map-nuke",
+          "kb-gameplay-007#4",
+          "map-cache"
         ]
       }
     },
@@ -1966,10 +2618,20 @@
         "top_ids": [
           "term-甜甜圈",
           "lineup-ancient-donut-smoke",
-          "kb-gameplay-002#6"
+          "kb-gameplay-007#5"
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-甜甜圈",
+          "lineup-ancient-donut-smoke",
+          "map-ancient"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -2009,6 +2671,16 @@
           "kb-gameplay-002#7",
           "lineup-anubis-flash-heaven-to-water"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "map-anubis",
+          "kb-gameplay-002#7",
+          "lineup-anubis-flash-heaven-to-water"
+        ]
       }
     },
     {
@@ -2031,6 +2703,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "lineup-cache-molotov-a-main-to-forklift-2",
+          "map-cache",
+          "kb-gameplay-002#8"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
@@ -2069,6 +2751,16 @@
           "kb-history-001#7",
           "kb-history-001#1"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "upd-2023-09-27",
+          "kb-history-001#1",
+          "kb-history-001#7"
+        ]
       }
     },
     {
@@ -2086,7 +2778,7 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-001#6",
+          "kb-gameplay-001#9",
           "upd-2026-03",
           "fact-reload-rework-2026"
         ]
@@ -2097,7 +2789,17 @@
         "task_hit_rank": 1,
         "top_ids": [
           "fact-reload-rework-2026",
-          "kb-gameplay-001#6",
+          "kb-gameplay-001#9",
+          "upd-2026-03"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#9",
+          "fact-reload-rework-2026",
           "upd-2026-03"
         ]
       }
@@ -2117,8 +2819,8 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "term-C4 冲击波",
           "upd-2026-07-08",
+          "term-C4 冲击波",
           "fact-c4-blast-rework"
         ]
       },
@@ -2130,6 +2832,16 @@
           "fact-c4-blast-rework",
           "term-C4 冲击波",
           "term-拆弹器"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "fact-c4-blast-rework",
+          "term-C4 冲击波",
+          "upd-2026-07-08"
         ]
       }
     },
@@ -2144,23 +2856,33 @@
       "coverable": true,
       "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 3,
-        "multi_hit_rank": 3,
-        "task_hit_rank": 3,
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
-          "upd-2024-03",
-          "kb-esports-003#10",
-          "kb-esports-003#3"
+          "kb-esports-003#4",
+          "team-navi",
+          "upd-2024-03"
         ]
       },
       "bge": {
-        "first_hit_rank": 2,
-        "multi_hit_rank": 2,
-        "task_hit_rank": 2,
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
+          "kb-esports-003#4",
           "upd-2024-03",
-          "kb-esports-003#3",
-          "kb-esports-003#10"
+          "kb-esports-003#11"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#4",
+          "upd-2024-03",
+          "team-navi"
         ]
       }
     },
@@ -2194,6 +2916,16 @@
           "kb-gameplay-002#2",
           "lineup-mirage-connector"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-mirage-window",
+          "lineup-mirage-connector",
+          "kb-gameplay-002#2"
+        ]
       }
     },
     {
@@ -2213,10 +2945,20 @@
         "top_ids": [
           "lineup-mirage-stairs",
           "lineup-dust2-ct",
-          "lineup-mirage-cat"
+          "map-mirage"
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-mirage-stairs",
+          "lineup-dust2-ct",
+          "lineup-mirage-cat"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -2245,7 +2987,7 @@
         "top_ids": [
           "term-香蕉道",
           "lineup-inferno-banana-car-fire",
-          "lineup-inferno-banana"
+          "kb-gameplay-007#2"
         ]
       },
       "bge": {
@@ -2256,6 +2998,16 @@
           "lineup-inferno-banana-car-fire",
           "lineup-inferno-banana",
           "lineup-inferno-ct-boost"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-inferno-banana-car-fire",
+          "lineup-inferno-banana",
+          "term-香蕉道"
         ]
       }
     },
@@ -2288,6 +3040,16 @@
           "lineup-inferno-banana",
           "lineup-inferno-ct-boost"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-inferno-coffins",
+          "lineup-inferno-banana",
+          "lineup-inferno-banana-half-wall"
+        ]
       }
     },
     {
@@ -2307,7 +3069,7 @@
         "top_ids": [
           "lineup-dust2-xbox",
           "lineup-dust2-b-doors",
-          "kb-gameplay-002#4"
+          "lineup-mirage-t-ramp"
         ]
       },
       "bge": {
@@ -2318,6 +3080,16 @@
           "lineup-dust2-xbox",
           "lineup-dust2-b-doors",
           "lineup-dust2-ct"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-dust2-xbox",
+          "lineup-dust2-b-doors",
+          "lineup-dust2-a-cross"
         ]
       }
     },
@@ -2350,6 +3122,16 @@
           "lineup-nuke-close-mini-smoke",
           "lineup-dust2-ct"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-nuke-unbreakable-smoke",
+          "lineup-nuke-close-mini-smoke",
+          "lineup-nuke-far-garage-smoke"
+        ]
       }
     },
     {
@@ -2373,6 +3155,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-ancient-molotov-b-doors-to-wood",
+          "lineup-ancient-molotov-ct-alley-to-b-doors",
+          "lineup-ancient-flash-b-doors-to-b-site-2"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -2410,7 +3202,17 @@
         "top_ids": [
           "lineup-anubis-flash-heaven-to-water",
           "lineup-anubis-flash-ruins-to-b-site-5",
-          "lineup-cache-flash-a-main-to-a-main"
+          "kb-gameplay-007#6"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-anubis-flash-heaven-to-water",
+          "lineup-anubis-flash-ruins-to-b-site-5",
+          "lineup-anubis-heaven"
         ]
       }
     },
@@ -2431,7 +3233,7 @@
         "top_ids": [
           "lineup-cache-connector-smoke",
           "kb-gameplay-002#8",
-          "lineup-cache-a-main-smoke"
+          "kb-gameplay-007#7"
         ]
       },
       "bge": {
@@ -2442,6 +3244,16 @@
           "lineup-cache-connector-smoke",
           "lineup-cache-a-main-smoke",
           "lineup-nuke-close-mini-smoke"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-cache-connector-smoke",
+          "lineup-cache-a-main-smoke",
+          "lineup-ancient-top-mid-smoke"
         ]
       }
     },
@@ -2474,6 +3286,16 @@
           "lineup-cache-a-main-smoke",
           "lineup-ancient-molotov-ct-alley-to-b-doors"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "lineup-cache-molotov-a-main-to-forklift-2",
+          "lineup-cache-a-main-smoke",
+          "kb-gameplay-002#8"
+        ]
       }
     },
     {
@@ -2504,6 +3326,16 @@
           "lineup-anubis-window",
           "lineup-dust2-b-tunnel"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "lineup-anubis-window",
+          "kb-gameplay-003#3",
+          "cmd-sv-grenade-trajectory-prac-pipreview"
+        ]
       }
     },
     {
@@ -2523,10 +3355,20 @@
         "top_ids": [
           "cmd-mp-restartgame",
           "term-拆弹器",
-          "cmd-mp-warmup-end"
+          "kb-gameplay-005#7"
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-mp-restartgame",
+          "cmd-mp-roundtime-defuse",
+          "kb-gameplay-004#1"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -2565,6 +3407,16 @@
           "term-准星码",
           "kb-gameplay-003#1"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#2",
+          "term-准星码",
+          "kb-newbie-003#4"
+        ]
       }
     },
     {
@@ -2596,6 +3448,16 @@
           "kb-gameplay-004#2",
           "cmd-cl-radar-scale"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-viewmodel-fov",
+          "kb-gameplay-004#2",
+          "cmd-cl-crosshair-length"
+        ]
       }
     },
     {
@@ -2626,6 +3488,16 @@
           "cmd-cl-hud-telemetry-net-misdelivery-show",
           "cmd-cl-hud-telemetry-ping-show"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#3",
+          "cmd-cl-hud-telemetry-net-misdelivery-show",
+          "cmd-cl-hud-telemetry-frametime-show"
+        ]
       }
     },
     {
@@ -2644,7 +3516,7 @@
         "top_ids": [
           "cmd-snd-voipvolume",
           "cmd-volume",
-          "kb-gameplay-004#5"
+          "kb-gameplay-004#6"
         ]
       },
       "bge": {
@@ -2653,7 +3525,17 @@
         "task_hit_rank": 1,
         "top_ids": [
           "cmd-snd-voipvolume",
-          "kb-gameplay-004#5",
+          "kb-gameplay-004#6",
+          "cmd-volume"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "cmd-snd-voipvolume",
+          "kb-gameplay-004#6",
           "cmd-volume"
         ]
       }
@@ -2669,13 +3551,13 @@
       "coverable": true,
       "task_coverable": true,
       "tfidf": {
-        "first_hit_rank": 2,
-        "multi_hit_rank": 2,
-        "task_hit_rank": 2,
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
         "top_ids": [
+          "kb-gameplay-004#7",
           "cmd-exec",
-          "kb-gameplay-004#6",
-          "kb-gameplay-004#8"
+          "kb-gameplay-004#5"
         ]
       },
       "bge": {
@@ -2684,8 +3566,18 @@
         "task_hit_rank": 2,
         "top_ids": [
           "cmd-exec",
-          "kb-gameplay-004#6",
+          "kb-gameplay-004#7",
           "cmd-echo"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "cmd-exec",
+          "kb-gameplay-004#7",
+          "kb-gameplay-004#5"
         ]
       }
     },
@@ -2704,7 +3596,7 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-004#7",
+          "kb-gameplay-004#8",
           "kb-newbie-001#1",
           "upd-2023-09-27"
         ]
@@ -2714,9 +3606,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-004#7",
           "kb-gameplay-004#8",
+          "kb-gameplay-004#9",
           "kb-gameplay-006#2"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#8",
+          "kb-history-001#7",
+          "kb-gameplay-004#9"
         ]
       }
     },
@@ -2753,6 +3655,16 @@
           "kb-trade-004#0",
           "kb-trade-004#3"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "kb-trade-004#3",
+          "term-多普勒相位"
+        ]
       }
     },
     {
@@ -2786,6 +3698,16 @@
           "kb-trade-004#5",
           "term-蓝顶"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "kb-trade-004#3",
+          "term-绿宝石"
+        ]
       }
     },
     {
@@ -2810,6 +3732,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-绿宝石",
+          "kb-trade-004#3",
+          "kb-trade-004#2"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -2850,6 +3782,16 @@
           "kb-trade-001#2",
           "term-渐变度"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#4",
+          "term-渐变度",
+          "kb-trade-001#2"
+        ]
       }
     },
     {
@@ -2882,6 +3824,16 @@
           "kb-trade-004#5",
           "kb-trade-004#2"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-蓝顶",
+          "kb-trade-004#5",
+          "kb-trade-004#11"
+        ]
       }
     },
     {
@@ -2913,7 +3865,17 @@
         "top_ids": [
           "term-冰火",
           "kb-trade-004#6",
-          "kb-trade-004#10"
+          "kb-trade-004#11"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-冰火",
+          "kb-trade-004#6",
+          "kb-trade-004#2"
         ]
       }
     },
@@ -2936,7 +3898,7 @@
         "top_ids": [
           "kb-trade-004#7",
           "term-四连",
-          "kb-trade-004#10"
+          "kb-trade-004#11"
         ]
       },
       "bge": {
@@ -2946,7 +3908,17 @@
         "top_ids": [
           "kb-trade-004#7",
           "term-四连",
-          "kb-trade-004#10"
+          "kb-trade-004#11"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#7",
+          "term-四连",
+          "kb-trade-004#11"
         ]
       }
     },
@@ -2973,6 +3945,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "upd-2024-10-02",
+          "kb-trade-004#7",
+          "term-刮印花"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
@@ -3014,6 +3996,16 @@
           "term-纪念包",
           "kb-trade-004#9"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#8",
+          "term-纪念包",
+          "collection-set-mirage-2021"
+        ]
       }
     },
     {
@@ -3033,9 +4025,9 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-trade-004#9",
+          "kb-trade-004#10",
           "upd-2026-06-21",
-          "term-纪念包"
+          "team-furia"
         ]
       },
       "bge": {
@@ -3043,9 +4035,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-trade-004#9",
+          "kb-trade-004#10",
           "fact-major-2026-cologne",
           "kb-trade-004#7"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#10",
+          "upd-2026-06-21",
+          "fact-major-2026-cologne"
         ]
       }
     },
@@ -3065,9 +4067,9 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#10",
-          "kb-esports-003#0",
-          "kb-esports-003#2"
+          "kb-esports-003#11",
+          "kb-esports-003#2",
+          "kb-esports-003#0"
         ]
       },
       "bge": {
@@ -3075,9 +4077,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#10",
+          "kb-esports-003#11",
           "kb-esports-003#0",
           "kb-esports-003#1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#11",
+          "kb-esports-003#0",
+          "kb-esports-003#2"
         ]
       }
     },
@@ -3099,7 +4111,7 @@
         "task_hit_rank": 1,
         "top_ids": [
           "kb-esports-003#2",
-          "kb-esports-003#10",
+          "kb-esports-003#11",
           "kb-esports-003#1"
         ]
       },
@@ -3111,6 +4123,16 @@
           "upd-2025-12-14",
           "kb-esports-003#2",
           "kb-esports-003#1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#2",
+          "kb-esports-003#1",
+          "kb-esports-003#11"
         ]
       }
     },
@@ -3132,9 +4154,9 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#10",
+          "kb-esports-003#11",
           "kb-esports-003#2",
-          "kb-esports-003#0"
+          "team-navi"
         ]
       },
       "bge": {
@@ -3142,9 +4164,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#10",
+          "kb-esports-003#11",
           "kb-esports-003#0",
           "kb-esports-003#2"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#11",
+          "kb-esports-003#2",
+          "kb-esports-003#0"
         ]
       }
     },
@@ -3165,8 +4197,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "upd-2025-12-14",
-          "kb-esports-003#10",
-          "kb-history-001#5"
+          "kb-esports-003#3",
+          "team-vitality"
         ]
       },
       "bge": {
@@ -3176,7 +4208,17 @@
         "top_ids": [
           "upd-2025-12-14",
           "kb-esports-003#3",
-          "kb-esports-003#10"
+          "kb-esports-003#11"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "upd-2025-12-14",
+          "kb-esports-003#3",
+          "kb-esports-003#11"
         ]
       }
     },
@@ -3196,7 +4238,7 @@
         "task_hit_rank": 1,
         "top_ids": [
           "upd-2026-11-24",
-          "kb-esports-003#4",
+          "kb-esports-003#5",
           "fact-major-2026-singapore"
         ]
       },
@@ -3205,9 +4247,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#4",
+          "kb-esports-003#5",
           "fact-major-2026-singapore",
           "upd-2026-11-24"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#5",
+          "upd-2026-11-24",
+          "fact-major-2026-singapore"
         ]
       }
     },
@@ -3226,9 +4278,9 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#4",
-          "upd-2026-11-24",
-          "kb-esports-003#7"
+          "kb-esports-003#5",
+          "team-lynn-vision",
+          "upd-2026-11-24"
         ]
       },
       "bge": {
@@ -3236,9 +4288,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#4",
-          "kb-esports-003#7",
+          "kb-esports-003#5",
+          "kb-esports-003#8",
           "upd-2026-11-24"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#5",
+          "kb-esports-003#8",
+          "team-lynn-vision"
         ]
       }
     },
@@ -3258,9 +4320,9 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#6",
-          "vrs-asia-26",
-          "vrs-asia-18"
+          "kb-esports-003#7",
+          "team-asia-vrs-comparison",
+          "vrs-asia-26"
         ]
       },
       "bge": {
@@ -3268,8 +4330,18 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#6",
-          "kb-esports-003#8",
+          "kb-esports-003#7",
+          "team-asia-vrs-comparison",
+          "kb-esports-003#9"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#7",
+          "team-asia-vrs-comparison",
           "vrs-asia-1"
         ]
       }
@@ -3289,9 +4361,9 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#9",
-          "upd-2024-11",
-          "kb-esports-003#10"
+          "kb-esports-003#10",
+          "team-rare-atom",
+          "upd-2024-11"
         ]
       },
       "bge": {
@@ -3299,9 +4371,19 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#9",
-          "vrs-asia-13",
-          "upd-2025-12-14"
+          "kb-esports-003#10",
+          "team-rare-atom",
+          "team-spirit"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#10",
+          "team-rare-atom",
+          "team-spirit"
         ]
       }
     },
@@ -3334,6 +4416,16 @@
           "wpn-g3sg1",
           "wpn-scar20"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-m249",
+          "wpn-awp",
+          "kb-newbie-002#1"
+        ]
       }
     },
     {
@@ -3365,6 +4457,16 @@
           "kb-trade-002#6",
           "kb-trade-002#2"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "term-黄盾",
+          "kb-trade-002#6",
+          "fact-steam-trade-protection"
+        ]
       }
     },
     {
@@ -3388,6 +4490,16 @@
         ]
       },
       "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-001#3",
+          "res-csgo-com-cn",
+          "res-pwesports-cn"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 1,
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
@@ -3426,6 +4538,16 @@
           "cmd-cl-crosshair-gap",
           "kb-gameplay-004#2"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#2",
+          "kb-newbie-003#4",
+          "term-准星码"
+        ]
       }
     },
     {
@@ -3443,22 +4565,32 @@
       "task_coverable": true,
       "tfidf": {
         "first_hit_rank": null,
-        "multi_hit_rank": 3,
-        "task_hit_rank": 3,
-        "top_ids": [
-          "kb-trade-003#7",
-          "wpn-ssg08",
-          "wpn-awp"
-        ]
-      },
-      "bge": {
-        "first_hit_rank": null,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
         "top_ids": [
           "wpn-ssg08",
           "wpn-awp",
-          "wpn-scar20"
+          "kb-trade-003#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-ssg08",
+          "wpn-awp",
+          "kb-gameplay-001#4"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-ssg08",
+          "wpn-awp",
+          "kb-gameplay-001#4"
         ]
       }
     },
@@ -3473,7 +4605,7 @@
         "25 发"
       ],
       "kind": "multi",
-      "coverable": false,
+      "coverable": true,
       "task_coverable": true,
       "tfidf": {
         "first_hit_rank": null,
@@ -3494,6 +4626,16 @@
           "wpn-famas",
           "fact-weapon-price-2026"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-galil",
+          "wpn-famas",
+          "kb-gameplay-001#2"
+        ]
       }
     },
     {
@@ -3512,7 +4654,7 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-004#5",
+          "kb-gameplay-004#6",
           "cmd-snd-voipvolume",
           "kb-gameplay-006#6"
         ]
@@ -3522,7 +4664,17 @@
         "multi_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-gameplay-004#5",
+          "kb-gameplay-004#6",
+          "cmd-snd-voipvolume",
+          "cmd-volume"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#6",
           "cmd-snd-voipvolume",
           "cmd-volume"
         ]
@@ -3557,6 +4709,1117 @@
           "kb-gameplay-004#1",
           "cmd-viewmodel-fov",
           "kb-gameplay-001#1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": null,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "cmd-viewmodel-fov",
+          "kb-gameplay-004#1",
+          "cmd-mp-restartgame"
+        ]
+      }
+    },
+    {
+      "q": "2026-11-02 的 VRS 全球榜里 MOUZ 排第几，登记了哪些选手？",
+      "must": [
+        "mouz",
+        "第 1",
+        "pr",
+        "spinx",
+        "torzsi",
+        "xelex",
+        "xertion"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-global-1",
+          "vrs-europe-1",
+          "team-mouz"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-global-1",
+          "vrs-europe-1",
+          "vrs-global-19"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-global-1",
+          "vrs-europe-1",
+          "team-mouz"
+        ]
+      }
+    },
+    {
+      "q": "TYLOO 和 Lynn Vision 在 2026-11-02 的亚洲 VRS 谁排名更高？",
+      "must": [
+        "lynn vision",
+        "tyloo",
+        "第 5",
+        "第 6"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "team-asia-vrs-comparison",
+          "vrs-asia-5",
+          "team-tyloo"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "team-asia-vrs-comparison",
+          "vrs-asia-5",
+          "vrs-asia-6"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "team-asia-vrs-comparison",
+          "vrs-asia-5",
+          "team-lynn-vision"
+        ]
+      }
+    },
+    {
+      "q": "Rare Atom 在亚洲 VRS 排名多少，当前快照的五名选手是谁？",
+      "must": [
+        "rare atom",
+        "第 13",
+        "3gl",
+        "childking",
+        "kaze",
+        "l1hang",
+        "summer"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "team-asia-vrs-comparison",
+          "vrs-asia-13",
+          "team-mouz"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-asia-13",
+          "team-rare-atom",
+          "team-mouz"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-asia-13",
+          "team-asia-vrs-comparison",
+          "team-rare-atom"
+        ]
+      }
+    },
+    {
+      "q": "Mirage T 方默认控图为什么要分中路、A1 和 B 二楼？",
+      "must": [
+        "mirage",
+        "中路",
+        "a1",
+        "b 二楼",
+        "信息"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#1",
+          "kb-gameplay-007#7",
+          "lineup-mirage-apts"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#1",
+          "kb-gameplay-007#7",
+          "kb-gameplay-007#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#1",
+          "kb-gameplay-007#7",
+          "kb-gameplay-007#5"
+        ]
+      }
+    },
+    {
+      "q": "Inferno B 爆弹一般要先处理哪些视线？",
+      "must": [
+        "inferno",
+        "b 爆弹",
+        "coffins",
+        "ct",
+        "new box"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#2",
+          "lineup-inferno-mid",
+          "kb-gameplay-007#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "kb-gameplay-007#7",
+          "kb-gameplay-007#5",
+          "kb-gameplay-007#3"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-gameplay-007#7",
+          "kb-gameplay-007#2",
+          "kb-gameplay-007#6"
+        ]
+      }
+    },
+    {
+      "q": "残局复盘为什么要先确认人数、雷包、时间和拆弹器？",
+      "must": [
+        "残局",
+        "人数",
+        "雷包",
+        "时间",
+        "拆弹器"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#10",
+          "term-拆弹器",
+          "kb-gameplay-007#8"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#10",
+          "kb-gameplay-007#8",
+          "kb-gameplay-007#9"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-007#10",
+          "kb-gameplay-007#8",
+          "term-拆弹器"
+        ]
+      }
+    },
+    {
+      "q": "eDPI 怎么算，800 DPI 和游戏灵敏度 1.0 是多少？",
+      "must": [
+        "edpi",
+        "800",
+        "dpi",
+        "灵敏度",
+        "1.0"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#5",
+          "res-youtube-com-3kliksphilip",
+          "kb-newbie-003#4"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#5",
+          "term-Rating",
+          "fact-csstats-scale"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-004#5",
+          "res-youtube-com-3kliksphilip",
+          "term-Rating"
+        ]
+      }
+    },
+    {
+      "q": "P90 二西莫夫来自哪个武器箱，float 上限多少？",
+      "must": [
+        "p90",
+        "二西莫夫",
+        "突围大行动",
+        "0.92"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-trade-004#9",
+          "crate-4018",
+          "wpn-p90"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4018",
+          "kb-trade-004#9",
+          "crate-7003"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4018",
+          "kb-trade-004#9",
+          "wpn-p90"
+        ]
+      }
+    },
+    {
+      "q": "AK-47 传承来自哪个箱子，最高磨损是多少？",
+      "must": [
+        "ak-47",
+        "传承",
+        "千瓦武器箱",
+        "0.797346"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#9",
+          "crate-4904",
+          "wpn-ak47"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4904",
+          "collection-set-stmarc",
+          "collection-set-op10-t"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4904",
+          "collection-set-stmarc",
+          "collection-set-op10-t"
+        ]
+      }
+    },
+    {
+      "q": "悠悠有品卖 CS2 饰品现在肯定 0% 手续费吗？",
+      "must": [
+        "悠悠有品",
+        "cs:go",
+        "cs2",
+        "普通出售",
+        "仍需核对"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "trading/03-platforms-and-scam-prevention.md",
+        "resources/market.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "evidence_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "kb-trade-003#7",
+          "res-youpin898-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "evidence_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "res-youpin898-com",
+          "fact-steam-market-fee",
+          "kb-trade-003#7"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "evidence_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "fact-steam-market-fee",
+          "res-youpin898-com",
+          "kb-trade-003#7"
+        ]
+      }
+    },
+    {
+      "q": "R8GAME 活动期间免手续费是不是所有订单都适用？",
+      "must": [
+        "r8game",
+        "活动期间",
+        "订单适用条件",
+        "活动补贴",
+        "活动外"
+      ],
+      "kind": "boundary",
+      "coverable": true,
+      "task_coverable": true,
+      "evidence_pages": [
+        "trading/03-platforms-and-scam-prevention.md",
+        "resources/market.md"
+      ],
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#7",
+          "res-r8game-com",
+          "kb-trade-003#1"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-r8game-com",
+          "kb-trade-003#7",
+          "kb-trade-003#1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-r8game-com",
+          "kb-trade-003#7",
+          "kb-trade-003#1"
+        ]
+      }
+    },
+    {
+      "q": "看饰品平台费率时为什么要区分卖家、买家、出售和提现？",
+      "must": [
+        "卖家",
+        "买家",
+        "出售",
+        "提现",
+        "适用业务"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "fact-fees-2026-11",
+          "kb-trade-003#7",
+          "res-skinport-com"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "fact-fees-2026-11",
+          "kb-trade-003#5",
+          "fact-steam-market-fee"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "fact-fees-2026-11",
+          "kb-trade-003#7",
+          "res-youpin898-com"
+        ]
+      }
+    },
+    {
+      "q": "爪子刀 P4 看起来很蓝，为什么还要查 Sapphire 416 和 P4 421？",
+      "must": [
+        "爪子刀",
+        "p4",
+        "sapphire",
+        "416",
+        "421",
+        "涂装编号"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "term-多普勒相位",
+          "term-涂装编号"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "term-蓝顶",
+          "kb-trade-004#5"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#2",
+          "kb-trade-004#5",
+          "term-涂装编号"
+        ]
+      }
+    },
+    {
+      "q": "float、模板号和涂装编号分别回答饰品的什么问题？",
+      "must": [
+        "float",
+        "模板号",
+        "涂装编号",
+        "磨损",
+        "图案",
+        "涂装"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#1",
+          "term-涂装编号",
+          "kb-trade-001#8"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-涂装编号",
+          "kb-trade-004#1",
+          "term-模板号"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-涂装编号",
+          "kb-trade-004#1",
+          "kb-trade-001#8"
+        ]
+      }
+    },
+    {
+      "q": "为什么不能把社区元数据索引当成实时饰品价格？",
+      "must": [
+        "社区元数据",
+        "实时价格",
+        "挂牌",
+        "成交",
+        "磨损"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#9",
+          "term-Tick",
+          "kb-trade-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "res-pricempire-com",
+          "fact-fees-2026-11",
+          "term-StatTrak"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#9",
+          "res-pricempire-com",
+          "res-csgoskins-gg"
+        ]
+      }
+    },
+    {
+      "q": "第三方交易平台要求 Steam 密码和令牌时应该怎么做？",
+      "must": [
+        "steam 密码",
+        "令牌",
+        "停止",
+        "远程控制",
+        "账号风险"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-002#5",
+          "kb-trade-002#6",
+          "kb-trade-003#7"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "kb-trade-002#4",
+          "kb-trade-002#0",
+          "kb-trade-002#1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-002#5",
+          "kb-trade-002#4",
+          "kb-trade-002#6"
+        ]
+      }
+    },
+    {
+      "q": "武器箱、地图收藏品、纪念包和纪念品怎么区分？",
+      "must": [
+        "武器箱",
+        "地图收藏品",
+        "纪念包",
+        "纪念品",
+        "品质"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#8",
+          "term-纪念包",
+          "kb-trade-004#0"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#8",
+          "term-纪念包",
+          "kb-trade-004#9"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-004#8",
+          "term-纪念包",
+          "kb-trade-004#9"
+        ]
+      }
+    },
+    {
+      "q": "Galil AR 和 FAMAS 经济步枪分别多少钱、多少发，和 AK/M4 全起怎么比较？",
+      "must": [
+        "galil ar",
+        "$1,800",
+        "35 发",
+        "famas",
+        "$1,950",
+        "25 发",
+        "ak-47",
+        "m4a4",
+        "$2,900"
+      ],
+      "kind": "multi",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#2",
+          "wpn-galil",
+          "wpn-famas"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#2",
+          "wpn-galil",
+          "fact-weapon-price-2026"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#2",
+          "wpn-galil",
+          "wpn-famas"
+        ]
+      }
+    },
+    {
+      "q": "反 Eco 买 MAC-10 或 MP9 为什么看击杀奖励？",
+      "must": [
+        "反 eco",
+        "mac-10",
+        "mp9",
+        "$600",
+        "击杀奖励"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "wpn-mp9",
+          "kb-gameplay-001#3",
+          "wpn-mac10"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#3",
+          "kb-gameplay-005#2",
+          "wpn-mp9"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#3",
+          "wpn-mp9",
+          "wpn-mac10"
+        ]
+      }
+    },
+    {
+      "q": "AWP 和 SSG 08 的价格和击杀奖励有什么区别？",
+      "must": [
+        "awp",
+        "$4,750",
+        "$100",
+        "ssg 08",
+        "$1,700",
+        "$300"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#4",
+          "wpn-ssg08",
+          "wpn-awp"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#4",
+          "kb-gameplay-001#8",
+          "wpn-awp"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-001#4",
+          "wpn-awp",
+          "wpn-ssg08"
+        ]
+      }
+    },
+    {
+      "q": "Eco、半起和 Force buy 分别牺牲或换取什么？",
+      "must": [
+        "eco",
+        "半起",
+        "force buy",
+        "下一回合",
+        "经济"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#9",
+          "term-Force buy",
+          "kb-newbie-002#6"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#9",
+          "term-Force buy",
+          "term-Full buy"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#9",
+          "term-Force buy",
+          "term-Full buy"
+        ]
+      }
+    },
+    {
+      "q": "掉枪后为什么有时要保枪而不是继续追击？",
+      "must": [
+        "掉枪",
+        "保枪",
+        "人数优势",
+        "下一回合",
+        "经济"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#10",
+          "kb-gameplay-001#10",
+          "kb-newbie-002#8"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Save",
+          "kb-newbie-002#10",
+          "kb-gameplay-006#2"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-newbie-002#10",
+          "kb-gameplay-001#10",
+          "term-Save"
+        ]
+      }
+    },
+    {
+      "q": "The MongolZ 在 2026-11-02 VRS 亚洲榜排第几，登记阵容是谁？",
+      "must": [
+        "the mongolz",
+        "第 1",
+        "910",
+        "blitz",
+        "cobrazera",
+        "nin9",
+        "techno"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "team-the-mongolz",
+          "vrs-asia-1",
+          "vrs-global-17"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-asia-1",
+          "vrs-global-17",
+          "team-the-mongolz"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "vrs-asia-1",
+          "team-the-mongolz",
+          "vrs-global-17"
+        ]
+      }
+    },
+    {
+      "q": "NAVI 是哪一届 CS2 Major 冠军，当前 VRS 快照有哪些人？",
+      "must": [
+        "navi",
+        "哥本哈根",
+        "major",
+        "aleksib",
+        "b1t",
+        "im",
+        "makazze",
+        "w0nderful"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "team-navi",
+          "upd-2024-03",
+          "team-vitality"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "team-mouz",
+          "term-Major",
+          "team-navi"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "team-navi",
+          "upd-2024-03",
+          "team-mouz"
+        ]
+      }
+    },
+    {
+      "q": "补丁页面显示 trade 主题后应该优先回写哪些知识页？",
+      "must": [
+        "trade",
+        "trading/02-steam-rules-and-account-safety.md",
+        "trading/03-platforms-and-scam-prevention.md",
+        "trading/04-patterns-and-collections.md"
+      ],
+      "kind": "single",
+      "coverable": true,
+      "task_coverable": true,
+      "tfidf": {
+        "first_hit_rank": null,
+        "multi_hit_rank": null,
+        "task_hit_rank": null,
+        "top_ids": [
+          "patch-1846651706675829",
+          "patch-1844751498222773",
+          "patch-1847920302232686"
+        ]
+      },
+      "bge": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "patch-1849827110426557",
+          "patch-1844751498216924",
+          "patch-1849827110421976"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "patch-1849827110426557",
+          "patch-1848557880481353",
+          "patch-1844751498222773"
         ]
       }
     },
@@ -3594,6 +5857,17 @@
           "res-datdrop-com",
           "kb-trade-003#6"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-003#6",
+          "res-datdrop-com",
+          "res-casehug-com"
+        ]
       }
     },
     {
@@ -3616,8 +5890,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "kb-trade-001#7",
-          "kb-trade-001#0",
-          "kb-trade-004#5"
+          "kb-trade-004#5",
+          "cmd-exec"
         ]
       },
       "bge": {
@@ -3629,6 +5903,17 @@
           "kb-trade-001#7",
           "wpn-scar20",
           "wpn-g3sg1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-trade-001#7",
+          "kb-trade-004#5",
+          "wpn-scar20"
         ]
       }
     },
@@ -3648,14 +5933,14 @@
         "resources/market.md"
       ],
       "tfidf": {
-        "first_hit_rank": 1,
-        "multi_hit_rank": 1,
-        "evidence_hit_rank": 1,
-        "task_hit_rank": 1,
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "evidence_hit_rank": 2,
+        "task_hit_rank": 2,
         "top_ids": [
+          "kb-trade-003#7",
           "res-youpin898-com",
-          "kb-trade-003#1",
-          "res-youpin898-com-2d-3d"
+          "kb-trade-003#1"
         ]
       },
       "bge": {
@@ -3665,8 +5950,19 @@
         "task_hit_rank": 1,
         "top_ids": [
           "res-youpin898-com",
-          "fact-steam-market-fee",
-          "fact-fees-2026-11"
+          "kb-trade-003#7",
+          "fact-steam-market-fee"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-youpin898-com",
+          "kb-trade-003#7",
+          "fact-steam-market-fee"
         ]
       }
     },
@@ -3691,7 +5987,7 @@
         "evidence_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#4",
+          "kb-esports-003#5",
           "upd-2026-11-24",
           "fact-major-2026-singapore"
         ]
@@ -3702,9 +5998,20 @@
         "evidence_hit_rank": 1,
         "task_hit_rank": 1,
         "top_ids": [
-          "kb-esports-003#4",
+          "kb-esports-003#5",
           "fact-major-2026-singapore",
           "fact-major-2026-cologne"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-esports-003#5",
+          "fact-major-2026-singapore",
+          "upd-2026-11-24"
         ]
       }
     },
@@ -3725,7 +6032,7 @@
         "top_ids": [
           "collection-set-cobblestone",
           "collection-set-op10-ct",
-          "collection-set-mirage-2021"
+          "kb-trade-004#9"
         ]
       },
       "bge": {
@@ -3734,8 +6041,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "collection-set-cobblestone",
-          "collection-set-mirage-2021",
-          "kb-trade-001#5"
+          "kb-trade-004#9",
+          "collection-set-mirage-2021"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-cobblestone",
+          "kb-trade-004#9",
+          "collection-set-mirage-2021"
         ]
       }
     },
@@ -3755,8 +6072,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "crate-4904",
-          "wpn-ak47",
-          "crate-4880"
+          "kb-trade-004#9",
+          "wpn-ak47"
         ]
       },
       "bge": {
@@ -3767,6 +6084,16 @@
           "crate-4880",
           "collection-set-op10-t",
           "crate-4904"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4904",
+          "crate-4880",
+          "collection-set-op10-t"
         ]
       }
     },
@@ -3787,7 +6114,7 @@
         "top_ids": [
           "crate-7003",
           "wpn-m4a1s",
-          "wpn-m4a4"
+          "kb-trade-004#9"
         ]
       },
       "bge": {
@@ -3798,6 +6125,16 @@
           "crate-7003",
           "crate-4904",
           "crate-4018"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-7003",
+          "crate-4018",
+          "kb-trade-004#9"
         ]
       }
     },
@@ -3817,8 +6154,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "crate-4018",
-          "crate-4904",
-          "crate-7003"
+          "kb-trade-004#9",
+          "crate-4904"
         ]
       },
       "bge": {
@@ -3828,7 +6165,17 @@
         "top_ids": [
           "crate-4018",
           "crate-7003",
-          "crate-4018-rare"
+          "kb-trade-004#9"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4018",
+          "kb-trade-004#9",
+          "crate-7003"
         ]
       }
     },
@@ -3861,6 +6208,16 @@
           "wpn-ak47",
           "wpn-m249"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "crate-4880",
+          "wpn-ak47",
+          "wpn-m4a4"
+        ]
       }
     },
     {
@@ -3892,6 +6249,16 @@
           "term-渐变度",
           "kb-trade-004#4"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-op10-ct",
+          "term-渐变度",
+          "collection-set-cobblestone"
+        ]
       }
     },
     {
@@ -3910,7 +6277,7 @@
         "top_ids": [
           "collection-set-mirage-2021",
           "collection-set-op10-ct",
-          "collection-set-norse"
+          "collection-set-cobblestone"
         ]
       },
       "bge": {
@@ -3921,6 +6288,16 @@
           "collection-set-mirage-2021",
           "collection-set-dust-2-2021",
           "kb-trade-004#8"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-mirage-2021",
+          "kb-trade-004#8",
+          "collection-set-cobblestone"
         ]
       }
     },
@@ -3941,7 +6318,7 @@
         "top_ids": [
           "collection-set-norse",
           "collection-set-op10-ct",
-          "collection-set-mirage-2021"
+          "collection-set-cobblestone"
         ]
       },
       "bge": {
@@ -3952,6 +6329,16 @@
           "collection-set-norse",
           "collection-set-cobblestone",
           "collection-set-mirage-2021"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "collection-set-norse",
+          "collection-set-cobblestone",
+          "collection-set-op10-ct"
         ]
       }
     },
@@ -3973,7 +6360,7 @@
         "top_ids": [
           "kb-gameplay-005#1",
           "upd-2025-12-14",
-          "kb-gameplay-005#5"
+          "patch-1846018067931597"
         ]
       },
       "bge": {
@@ -3983,7 +6370,17 @@
         "top_ids": [
           "kb-gameplay-005#1",
           "term-Trade",
-          "kb-newbie-003#5"
+          "kb-gameplay-007#4"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#1",
+          "term-Trade",
+          "kb-gameplay-007#1"
         ]
       }
     },
@@ -4015,7 +6412,17 @@
         "top_ids": [
           "kb-gameplay-005#1",
           "lineup-cache-flash-a-main-to-a-main",
-          "kb-gameplay-005#7"
+          "kb-gameplay-007#4"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#1",
+          "kb-gameplay-005#7",
+          "kb-gameplay-007#9"
         ]
       }
     },
@@ -4049,6 +6456,16 @@
           "kb-gameplay-005#2",
           "kb-gameplay-006#9"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Trade",
+          "kb-gameplay-005#2",
+          "kb-gameplay-005#7"
+        ]
       }
     },
     {
@@ -4068,17 +6485,27 @@
         "top_ids": [
           "term-Force buy",
           "kb-gameplay-005#2",
-          "kb-newbie-002#6"
+          "kb-newbie-002#8"
         ]
       },
       "bge": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "term-Force buy",
+          "kb-newbie-002#9",
+          "kb-gameplay-005#2"
+        ]
+      },
+      "hybrid": {
         "first_hit_rank": 2,
         "multi_hit_rank": 2,
         "task_hit_rank": 2,
         "top_ids": [
           "term-Force buy",
           "kb-gameplay-005#2",
-          "kb-newbie-002#8"
+          "kb-newbie-002#9"
         ]
       }
     },
@@ -4108,8 +6535,18 @@
         "task_hit_rank": null,
         "top_ids": [
           "kb-esports-002#6",
+          "kb-esports-002#1",
+          "res-faceit-com"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#3",
           "res-faceit-com",
-          "kb-esports-002#1"
+          "kb-esports-002#6"
         ]
       }
     },
@@ -4143,6 +6580,16 @@
           "kb-gameplay-005#5",
           "kb-gameplay-005#7"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 3,
+        "multi_hit_rank": 3,
+        "task_hit_rank": 3,
+        "top_ids": [
+          "term-Opening duel",
+          "kb-gameplay-005#5",
+          "kb-gameplay-005#4"
+        ]
       }
     },
     {
@@ -4175,6 +6622,16 @@
           "kb-gameplay-005#7",
           "kb-trade-001#5"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "kb-gameplay-005#7",
+          "kb-gameplay-005#4",
+          "lineup-ancient-flash-b-doors-to-b-site-2"
+        ]
       }
     },
     {
@@ -4204,8 +6661,18 @@
         "task_hit_rank": null,
         "top_ids": [
           "kb-esports-002#5",
+          "kb-esports-002#0",
+          "kb-gameplay-007#9"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-005#6",
           "kb-gameplay-005#7",
-          "lineup-cache-flash-a-main-to-a-main"
+          "kb-gameplay-007#9"
         ]
       }
     },
@@ -4239,6 +6706,16 @@
           "kb-gameplay-006#1",
           "term-Tick"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 2,
+        "multi_hit_rank": 2,
+        "task_hit_rank": 2,
+        "top_ids": [
+          "term-Sub-tick",
+          "kb-gameplay-006#1",
+          "term-Tick"
+        ]
       }
     },
     {
@@ -4259,7 +6736,7 @@
         "top_ids": [
           "kb-gameplay-006#2",
           "kb-gameplay-003#2",
-          "kb-gameplay-005#7"
+          "kb-gameplay-001#3"
         ]
       },
       "bge": {
@@ -4270,6 +6747,16 @@
           "kb-gameplay-006#2",
           "kb-newbie-003#6",
           "kb-gameplay-004#1"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#2",
+          "kb-gameplay-005#7",
+          "kb-gameplay-003#2"
         ]
       }
     },
@@ -4294,7 +6781,7 @@
         "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-006#3",
-          "kb-trade-004#10",
+          "kb-trade-004#11",
           "term-穿甲率"
         ]
       },
@@ -4306,6 +6793,17 @@
         "top_ids": [
           "term-穿甲率",
           "kb-gameplay-006#3",
+          "wpn-p250"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#3",
+          "term-穿甲率",
           "wpn-p250"
         ]
       }
@@ -4328,7 +6826,7 @@
         "top_ids": [
           "kb-gameplay-006#4",
           "kb-gameplay-002#10",
-          "kb-newbie-001#7"
+          "kb-gameplay-007#4"
         ]
       },
       "bge": {
@@ -4337,8 +6835,18 @@
         "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-006#4",
-          "kb-gameplay-002#10",
-          "kb-gameplay-003#3"
+          "kb-gameplay-007#4",
+          "kb-gameplay-002#10"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#4",
+          "kb-gameplay-007#4",
+          "kb-gameplay-002#10"
         ]
       }
     },
@@ -4374,8 +6882,19 @@
         "task_hit_rank": 1,
         "top_ids": [
           "kb-gameplay-006#5",
-          "kb-gameplay-004#8",
+          "kb-gameplay-004#9",
           "fact-csstats-scale"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#5",
+          "kb-gameplay-004#9",
+          "fact-map-pool"
         ]
       }
     },
@@ -4396,7 +6915,7 @@
         "top_ids": [
           "kb-gameplay-006#6",
           "kb-newbie-002#1",
-          "patch-1844751498222773"
+          "patch-1844751498216924"
         ]
       },
       "bge": {
@@ -4407,6 +6926,16 @@
           "kb-gameplay-006#6",
           "kb-gameplay-006#9",
           "kb-gameplay-005#7"
+        ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#6",
+          "kb-gameplay-006#9",
+          "kb-newbie-002#1"
         ]
       }
     },
@@ -4442,6 +6971,16 @@
           "res-b5csgo-plus",
           "res-pvp-wanmei-com"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#7",
+          "res-pvp-wanmei-com",
+          "kb-gameplay-006#9"
+        ]
       }
     },
     {
@@ -4474,6 +7013,16 @@
           "fact-wanmei-free",
           "kb-gameplay-006#9"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "kb-gameplay-006#8",
+          "fact-wanmei-free",
+          "res-csgo-com-cn"
+        ]
       }
     },
     {
@@ -4499,8 +7048,8 @@
         "task_hit_rank": 1,
         "top_ids": [
           "res-r8game-com",
-          "kb-trade-003#1",
-          "term-搬砖"
+          "kb-trade-003#7",
+          "kb-trade-003#1"
         ]
       },
       "bge": {
@@ -4513,10 +7062,41 @@
           "fact-steam-market-fee",
           "fact-fees-2026-11"
         ]
+      },
+      "hybrid": {
+        "first_hit_rank": 1,
+        "multi_hit_rank": 1,
+        "evidence_hit_rank": 1,
+        "task_hit_rank": 1,
+        "top_ids": [
+          "res-r8game-com",
+          "fact-steam-market-fee",
+          "kb-trade-003#7"
+        ]
       }
     }
   ],
   "task_rule": "single: all terms in one chunk; multi: every term in at least one of the first k chunks; boundary: all terms in one chunk from a listed evidence page.",
   "model": "Xenova/bge-small-zh-v1.5",
-  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781"
+  "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+  "fusion": {
+    "method": "rrf",
+    "rank_constant": 10
+  },
+  "hybrid_vs_bge": {
+    "recovered": [
+      "FACEIT 适合谁？",
+      "CS2 大狙多少钱一把？拿它击杀给多少游戏币？",
+      "加利尔 AR 和法玛斯这两把经济步枪各多少钱，一匣分别多少发？",
+      "Inferno B 爆弹一般要先处理哪些视线？",
+      "看饰品平台费率时为什么要区分卖家、买家、出售和提现？",
+      "为什么不能把社区元数据索引当成实时饰品价格？",
+      "第三方交易平台要求 Steam 密码和令牌时应该怎么做？",
+      "FACEIT 打完想看上场录像，去比赛房间点哪里，压缩包怎么播？",
+      "我想用 Leetify 看 Opening Duels，再用 awpy 查这场的首杀发生在哪个回合，怎么对照？",
+      "道具伤害低就是浪费吗？怎么从 Utility 复盘出进点闪是否晚了？",
+      "看完比赛总是只记一句配合差，怎么给下一场进点闪写一个能验证的目标？"
+    ],
+    "new_misses": []
+  }
 }
