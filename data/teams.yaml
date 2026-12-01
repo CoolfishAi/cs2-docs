@@ -1,0 +1,111 @@
+as_of: "2026-11-02"
+note: "战队与选手档案采用 Valve Regional Standings（VRS）快照中的队名、地区、积分和登记阵容；赛事履历是历史资料，当前合同、替补和报名名单以赛事官方公告为准。"
+sources:
+  - https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/live/2026/standings_global_2026_11_02.md
+  - https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/live/2026/standings_asia_2026_11_02.md
+  - https://www.hltv.org/events/archive?startDate=2013-01-01&endDate=2026-12-31
+
+teams:
+  - id: team-vitality
+    name: Team Vitality
+    aliases: [Vitality, 小蜜蜂]
+    region: Europe
+    country: France
+    vrs_global_rank: 2
+    vrs_asia_rank: null
+    points: 1922
+    roster: [flameZ, jL, mezii, ropz, ZywOo]
+    profile: "欧洲职业战队；2025 年奥斯汀和布达佩斯 Major 冠军，ZywOo 两届均获 HLTV MVP。"
+    major_history: "2023 巴黎 Major 冠军；2025 奥斯汀与布达佩斯 Major 冠军。"
+    sources: [https://www.hltv.org/team/9565/vitality]
+
+  - id: team-mouz
+    name: MOUZ
+    aliases: [MOUZ, mousesports]
+    region: Europe
+    country: Germany
+    vrs_global_rank: 1
+    vrs_asia_rank: null
+    points: 1960
+    roster: [PR, Spinx, torzsi, xelex, xertioN]
+    profile: "欧洲职业战队；2026-11-02 VRS 全球榜第一，当前快照阵容包含 torzsi、Spinx 和 xertioN。"
+    major_history: "2024 上海 Major 四强；具体届次阵容应按赛事报名名单核对。"
+    sources: [https://www.hltv.org/team/4494/mouz]
+
+  - id: team-spirit
+    name: Team Spirit
+    aliases: [Spirit, 斗鱼 Spirit]
+    region: Europe
+    country: Russia
+    vrs_global_rank: 5
+    vrs_asia_rank: null
+    points: 1842
+    roster: [donk, magixx, sh1ro, tN1R, zont1x]
+    profile: "欧洲职业战队；2024 上海 Major 冠军，donk 获该届 HLTV MVP。"
+    major_history: "2024 上海 Major 冠军。"
+    sources: [https://www.hltv.org/team/7020/spirit]
+
+  - id: team-falcons
+    name: Team Falcons
+    aliases: [Falcons, 猎鹰]
+    region: Europe
+    country: Saudi Arabia
+    vrs_global_rank: 7
+    vrs_asia_rank: null
+    points: 1764
+    roster: [karrigan, kyousuke, m0NESY, NiKo, TeSeS]
+    profile: "欧洲赛区职业战队；2026 IEM 科隆 Major 冠军，决赛 3–0 击败 FURIA。"
+    major_history: "2026 IEM 科隆 Major 冠军，m0NESY 获 HLTV MVP。"
+    sources: [https://www.hltv.org/team/11283/falcons]
+
+  - id: team-furia
+    name: FURIA
+    aliases: [FURIA, 巴西 FURIA]
+    region: Americas
+    country: Brazil
+    vrs_global_rank: 3
+    vrs_asia_rank: null
+    points: 1912
+    roster: [FalleN, KSCERATO, molodoy, YEKINDAR, yuurih]
+    profile: "美洲职业战队；2026-11-02 VRS 全球榜第三，2026 科隆 Major 亚军。"
+    major_history: "2026 IEM 科隆 Major 亚军。"
+    sources: [https://www.hltv.org/team/8297/furia]
+
+  - id: team-lynn-vision
+    name: Lynn Vision
+    aliases: [LVG, Lynn Vision Gaming, 林肯维深]
+    region: Asia
+    country: China
+    vrs_global_rank: null
+    vrs_asia_rank: 5
+    points: 1267
+    roster: [C4LLM3SU3, EmiliaQAQ, Starry, Westmelon, z4KR]
+    profile: "中国职业战队；2026-11-02 VRS 亚洲榜第五，2026 新加坡 Major 第二阶段出局。"
+    major_history: "2025 奥斯汀 Major 晋级第三阶段；2026 新加坡 Major 晋级第二阶段。"
+    sources: [https://www.hltv.org/team/11295/lynn-vision]
+
+  - id: team-tyloo
+    name: TYLOO
+    aliases: [TYLOO, 天禄]
+    region: Asia
+    country: China
+    vrs_global_rank: null
+    vrs_asia_rank: 6
+    points: 1264
+    roster: [JamYoung, Mercury, Moseyuh, Zero, zhokiNg]
+    profile: "中国职业战队；2026-11-02 VRS 亚洲榜第六，紧随 Lynn Vision。"
+    major_history: "2018 伦敦 Major 晋级传奇组；曾参加多届 Major。"
+    sources: [https://www.hltv.org/team/4863/tyloo]
+
+  - id: team-rare-atom
+    name: Rare Atom
+    aliases: [RA, Rare Atom, 稀土]
+    region: Asia
+    country: China
+    vrs_global_rank: null
+    vrs_asia_rank: 13
+    points: 956
+    roster: [3gl, ChildKing, kaze, L1haNg, Summer]
+    profile: "中国职业战队；2026-11-02 VRS 亚洲榜第十三，2024 上海 Major 主场开幕阶段击败 fnatic。"
+    major_history: "2024 上海 Major 开幕阶段击败 fnatic，随后负于 MIBR。"
+    sources: [https://www.hltv.org/team/9591/rare-atom]

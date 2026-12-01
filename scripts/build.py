@@ -33,7 +33,8 @@ def anchor_id(cid):
 REF_PAGES = {"fact": "reference/facts.md", "glossary": "glossary.md",
              "map": "reference/maps.md", "weapon": "reference/weapons.md", "update": "reference/updates.md",
              "lineup": "reference/lineups.md", "command": "reference/commands.md",
-             "patch": "reference/patch-notes.md", "collection": "reference/collections.md"}
+             "patch": "reference/patch-notes.md", "collection": "reference/collections.md",
+             "team": "reference/teams.md"}
 
 
 def add(cid, ctype, title, text, meta):
@@ -258,10 +259,11 @@ for note in patches["notes"]:
     p_lines.extend([f"## {note['date']} {{ #{cid} }}\n",
                     f"<p><strong>{escape(note['title'])}</strong></p>\n",
                     f"<p lang=\"en\">{escape(note['content_excerpt'])}</p>\n",
+                    f"<p>建议复核：{escape('、'.join(note.get('impact_topics', [])) or '通用版本记录')}</p>\n",
                     f'<p><a href="{escape(note["url"], quote=True)}">Steam 公告全文</a></p>\n'])
     add(cid, "patch", title, f"【CS2 官方补丁 / {note['date']}】{note['title']}。"
         f"Valve 英文原文节选：{note['content_excerpt']}",
-        {"as_of": note["date"], "gid": note["gid"], "sources": [note["url"]]})
+        {"as_of": note["date"], "gid": note["gid"], "impact_topics": note.get("impact_topics", []), "sources": [note["url"]]})
 (wiki / REF_PAGES["patch"]).write_text("\n".join(p_lines), encoding="utf-8")
 
 # 4. official VRS snapshot
@@ -396,6 +398,50 @@ for record in skins_index["records"]:
                 text += f"同箱的稀有特殊物品包括{families}。"
         add(chunk_id, "collection", chunk_title, text + stamp, dict(meta))
 (wiki / REF_PAGES["collection"]).write_text("\n".join(lines), encoding="utf-8")
+
+# 6. Team and player profiles from an auditable VRS snapshot.
+teams_data = yaml.safe_load(Path(ROOT, "data/teams.yaml").read_text(encoding="utf-8"))
+team_as_of = str(teams_data["as_of"])
+team_lines = ["# CS2 战队与选手档案\n",
+              f"> 资料快照：{team_as_of}。{teams_data['note']}\n",
+              source_links(teams_data["sources"]) + "\n",
+              "| 战队 | 别名 | 地区 | 国家/地区 | VRS 全球 | VRS 亚洲 | 积分 | 当前快照阵容 |",
+              "|---|---|---|---|---:|---:|---:|---|"]
+for team in teams_data["teams"]:
+    global_rank = "—" if team.get("vrs_global_rank") is None else team["vrs_global_rank"]
+    asia_rank = "—" if team.get("vrs_asia_rank") is None else team["vrs_asia_rank"]
+    roster = "、".join(team["roster"])
+    team_lines.append(
+        f"| <span id='{anchor_id(team['id'])}'>{esc(team['name'])}</span> | {esc('、'.join(team['aliases']))} | "
+        f"{esc(team['region'])} | {esc(team['country'])} | {global_rank} | {asia_rank} | {team['points']} | {esc(roster)} |"
+    )
+    team_lines.extend([f"\n## {esc(team['name'])}（{esc('、'.join(team['aliases']))}） {{ #{anchor_id(team['id'])}-profile }}\n",
+                       f"- 地区：{esc(team['region'])} · 国家/地区：{esc(team['country'])}",
+                       f"- VRS 快照：全球第 {global_rank} 名、亚洲第 {asia_rank} 名、{team['points']} 分",
+                       f"- 阵容：{esc(roster)}",
+                       f"- 档案：{esc(team['profile'])}",
+                       f"- Major/赛事履历：{esc(team['major_history'])}",
+                       source_links(team["sources"]) + "\n"])
+    add(team["id"], "team", f"{team['name']}（{'、'.join(team['aliases'])}）",
+        f"【战队档案 / {team['name']}】{team['profile']} VRS {team_as_of} 快照：{team['region']}赛区，"
+        f"全球排名 {global_rank}，亚洲排名 {asia_rank}，积分 {team['points']}，登记阵容为{roster}。"
+        f"Major/赛事履历：{team['major_history']}（资料核验于 {team_as_of}）",
+        {"region": team["region"], "country": team["country"], "as_of": team_as_of,
+         "vrs_global_rank": team.get("vrs_global_rank"), "vrs_asia_rank": team.get("vrs_asia_rank"),
+         "sources": teams_data["sources"] + team["sources"]})
+asia = {team["name"]: team for team in teams_data["teams"] if team.get("vrs_asia_rank") is not None}
+if {"Lynn Vision", "TYLOO", "Rare Atom"} <= asia.keys():
+    comparison = (
+        f"【亚洲 VRS 对比 / {team_as_of}】2026-11-02 Valve 亚洲 VRS 中，Lynn Vision（LVG）排名第 {asia['Lynn Vision']['vrs_asia_rank']}、"
+        f"积分 {asia['Lynn Vision']['points']}，TYLOO（天禄）排名第 {asia['TYLOO']['vrs_asia_rank']}、积分 {asia['TYLOO']['points']}，"
+        f"Rare Atom（RA）排名第 {asia['Rare Atom']['vrs_asia_rank']}、积分 {asia['Rare Atom']['points']}。"
+        "因此 Lynn Vision 的排名高于 TYLOO，TYLOO 高于 Rare Atom。"
+    )
+    team_lines.extend(["\n## 亚洲 VRS 对比（2026-11-02） { #team-asia-vrs-comparison }\n",
+                       "Lynn Vision（LVG）第 5、TYLOO（天禄）第 6、Rare Atom（RA）第 13。排名顺序为 Lynn Vision 高于 TYLOO，TYLOO 高于 Rare Atom。\n"])
+    add("team-asia-vrs-comparison", "team", "亚洲 VRS 战队排名对比",
+        comparison, {"region": "Asia", "as_of": team_as_of, "sources": teams_data["sources"]})
+(wiki / REF_PAGES["team"]).write_text("\n".join(team_lines) + "\n", encoding="utf-8")
 
 with open(os.path.join(OUT, "corpus.jsonl"), "w", encoding="utf-8") as fh:
     for c in corpus:

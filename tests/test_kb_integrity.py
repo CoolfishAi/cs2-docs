@@ -26,6 +26,7 @@ SCHEMAS = {
     "resources": {"resources": "id name url taxonomy sources as_of review category_src risk tagline "
                                "key_params use features language link_status audience"},
     "updates": {"milestones": "id date title category summary impact sources confidence"},
+    "teams": {"teams": "id name aliases region country points roster profile major_history sources"},
     "weapons": {
         "weapons": "id name zh_name category side price kill_reward damage armor_pen mag notes",
         "grenades": "id name zh_name side price duration effect",
@@ -149,7 +150,7 @@ def test_structured_sources_have_required_records_and_fields():
             for row in doc["add"]:
                 required(row, SCHEMAS["resources"]["resources"], path)
             continue
-        if path.stem in ("maps", "weapons", "updates", "lineups", "commands"):
+        if path.stem in ("maps", "weapons", "updates", "lineups", "commands", "teams"):
             required(doc, "as_of note", path)
             iso_date(doc["as_of"], path)
         if path.stem in ("maps", "weapons"):
@@ -168,7 +169,7 @@ def test_structured_sources_have_required_records_and_fields():
                 where = f"{path.name}:{collection}[{i}]"
                 required(row, fields, where)
                 for key in fields.split():
-                    if key not in {"sources", "category_src", "must", "callouts"}:
+                    if key not in {"sources", "category_src", "must", "callouts", "aliases", "roster"}:
                         assert not isinstance(row[key], (list, dict)), f"{where}.{key}: expected scalar"
                 for key in ("sources", "review_sources", "category_src", "must"):
                     if key in row:
@@ -191,6 +192,13 @@ def test_structured_sources_have_required_records_and_fields():
                     assert isinstance(row["callouts"], list), where
                     for callout in row["callouts"]:
                         required(callout, "zh en desc", where)
+                if collection == "teams":
+                    assert "vrs_global_rank" in row and "vrs_asia_rank" in row, where
+                    strings(row["aliases"], f"{where}.aliases")
+                    strings(row["roster"], f"{where}.roster")
+                    assert row["vrs_global_rank"] is None or isinstance(row["vrs_global_rank"], int), where
+                    assert row["vrs_asia_rank"] is None or isinstance(row["vrs_asia_rank"], int), where
+                    assert isinstance(row["points"], int) and row["points"] > 0, where
                 if collection == "weapons":
                     assert "rpm" in row, where  # null is valid for a manually cycled weapon.
             unique((r[id_field] for r in rows), f"{path}:{collection}")
@@ -335,6 +343,23 @@ def test_article_review_badges_and_weapon_controls_stay_out_of_corpus(fresh_buil
     for row in corpus:
         for marker in ("article-metadata", "article-disclaimer", "data-compare-", "weapon-comparison"):
             assert marker not in row["text"], row["id"]
+
+
+def test_mermaid_fences_use_a_runtime_specific_class(fresh_build):
+    """Keep SuperFences output separate from Material's Mermaid integration.
+
+    SuperFences nests the source in ``<code>``.  The custom browser loader
+    extracts that text before rendering, while Material's bundled loader must
+    not scan the same node a second time.
+    """
+    _, pages = fresh_build
+    mermaid_pages = [page for page in pages.values() if 'class="mermaid-diagram"' in page.html]
+    assert len(mermaid_pages) == len(list((ROOT / "content").rglob("*.md")))
+
+    loader = (ROOT / "wiki/mermaid.js").read_text(encoding="utf-8")
+    assert 'querySelectorAll("pre.mermaid-diagram")' in loader
+    assert 'block.querySelector("code")' in loader
+    assert 'querySelectorAll("pre.mermaid")' not in loader
 
 
 def test_weapon_comparison_reads_the_complete_static_game_table(fresh_build):

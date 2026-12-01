@@ -50,13 +50,19 @@ flowchart TD
 
 `fps_max 144` 将帧率上限设为 144，`fps_max 0` 取消该上限。限帧只决定允许的最高帧率。比较设置时把帧率上限、地图和显示器刷新率记下来，避免把场景差异当成调参收益。
 
-## 单独调队友语音和小地图 { #section-5 }
+## 灵敏度、eDPI 和启动项排错 { #section-5 }
+
+灵敏度比较先记录鼠标 DPI 与游戏内 sensitivity。`eDPI = 鼠标 DPI × 游戏内灵敏度`，例如 800 DPI × 1.0 等于 800 eDPI。eDPI 只能帮助比较输入尺度，不能直接代表瞄准能力；调整时一次只改一个变量，并在同一张练习图记录转身距离、急停和点射稳定性。启动项和 autoexec 只负责加载配置，不能替代游戏内视频、网络或服务器设置。
+
+如果 `autoexec.cfg` 没有生效，按顺序检查文件实际位于 `game/csgo/cfg`、扩展名不是 `.txt`、控制台能执行 `exec autoexec.cfg`、文件末行的 `echo` 能出现，以及 Steam 启动项是否写成 `+exec autoexec.cfg`。若执行后立即恢复原值，检查后续配置文件或平台启动参数是否再次写入同一变量。
+
+## 单独调队友语音和小地图 { #section-6 }
 
 队友语音盖住环境音时，可以先保持主音量 `volume` 不动，只试 `snd_voipvolume 0.5`。在相同的游戏主音量下听队友讲话，再按自己的耳机调整。降低主音量会同时改变整场听感。
 
 想让雷达多显示几个路口，试 `cl_radar_scale 0.4` 缩小小地图比例。若站在地图边缘时半张雷达空白，再试 `cl_radar_always_centered 0`，让雷达可以离开以自己为中心的布局。保留能分清相邻队友和点位的比例。
 
-## Steam 启动项与 autoexec.cfg 怎么写 { #section-6 }
+## Steam 启动项与 autoexec.cfg 怎么写 { #section-7 }
 
 普通启动可以留空启动项。要固定加载个人设置，先在 Steam 库中打开 CS2 的「管理 → 浏览本地文件」，然后进入 `game/csgo/cfg`。用文本编辑器在这里创建 `autoexec.cfg`，让文件扩展名显示出来，检查没有保存成 `autoexec.cfg.txt`。每行写一条游戏指令，例如：
 
@@ -68,7 +74,7 @@ echo CS2_CONFIG_LOADED
 
 先在游戏控制台输入 `exec autoexec.cfg`，看到 `CS2_CONFIG_LOADED` 表示读到了末行。重新启动游戏后再检查一次；若想显式指定启动时加载，可在 Steam 库右击 CS2，打开「属性 → 通用 → 启动选项」，填入 `+exec autoexec.cfg`。手动执行时用 `exec`，从 Steam 启动项调用时加前缀 `+`。[Steam 启动选项说明](https://help.steampowered.com/en/faqs/view/7D01-D2DD-D75E-2955)
 
-## 侧键标点、手动跳投和旧版清血迹键 { #section-7 }
+## 侧键标点、手动跳投和旧版清血迹键 { #section-8 }
 
 先用 `key_listboundkeys` 查看现有按键，把鼠标侧键的原动作记下来。输入 `bind "MOUSE4" "player_ping"` 后，按这个侧键会在准星所指处为队友标点。`unbind "MOUSE4"` 会清空这个键；要恢复原动作，需在键位设置里重新指定。
 
@@ -76,7 +82,7 @@ echo CS2_CONFIG_LOADED
 
 旧配置中绑定 `r_cleardecals` 的一键清血迹也应移除。当前 CS2 构建未登记该旧命令；普通匹配里无法沿用这行来清除全图血迹。[当前构建的命令清单](https://github.com/SteamTracking/GameTracking-CS2/blob/10495120218488f938b2ad7b574b314f87b6e10c/DumpSource2/commands.txt)
 
-## 常见问题 { #section-8 }
+## 常见问题 { #section-9 }
 
 **预览窗口可以在官匹打开吗？** 道具落点画中画是练习服务器设置。请自己主持练习局，在控制台输入 `sv_grenade_trajectory_prac_pipreview 1`；普通玩家进入官匹后不能更改服务器的练习规则。
 

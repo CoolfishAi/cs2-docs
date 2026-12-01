@@ -23,7 +23,7 @@ markdown_extensions:
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
-          class: mermaid
+          class: mermaid-diagram
           format: !!python/name:pymdownx.superfences.fence_code_format
 hooks:
   - scripts/wiki_assets.py
@@ -41,6 +41,7 @@ nav:
     - gameplay/04-config-and-console.md
     - gameplay/05-tactics-and-demo-review.md
     - gameplay/06-core-mechanics-and-anticheat.md
+    - gameplay/07-map-tactics.md
   - 饰品交易:
     - trading/01-skin-basics.md
     - trading/02-steam-rules-and-account-safety.md
@@ -52,6 +53,7 @@ nav:
     - esports/02-how-to-follow.md
     - esports/03-major-history-and-teams.md
     - reference/vrs.md
+    - reference/teams.md
   - 参考资料:
     - glossary.md
     - reference/facts.md
