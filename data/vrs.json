@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-11-02",
+  "as_of": "2026-12-07",
   "source_repo": "https://github.com/ValveSoftware/counter-strike_regional_standings",
-  "source_commit": "f8c55f250fdef796d708aa32814587932154fa04",
+  "source_commit": "5b543948dac4603bf1609cdf3c3a99ae45b438a2",
   "limit": 30,
   "standings": {
     "global": {
-      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/live/2026/standings_global_2026_11_02.md",
-      "total": 376,
+      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/5b543948dac4603bf1609cdf3c3a99ae45b438a2/live/2026/standings_global_2026_12_07.md",
+      "total": 359,
       "teams": [
         {
           "rank": 1,
-          "points": 1960,
+          "points": 1959,
           "team": "MOUZ",
           "roster": [
             "PR",
@@ -22,19 +22,7 @@
         },
         {
           "rank": 2,
-          "points": 1922,
-          "team": "Vitality",
-          "roster": [
-            "flameZ",
-            "jL",
-            "mezii",
-            "ropz",
-            "ZywOo"
-          ]
-        },
-        {
-          "rank": 3,
-          "points": 1912,
+          "points": 1938,
           "team": "FURIA",
           "roster": [
             "FalleN",
@@ -45,20 +33,32 @@
           ]
         },
         {
-          "rank": 4,
-          "points": 1860,
-          "team": "Aurora",
+          "rank": 3,
+          "points": 1863,
+          "team": "Vitality",
           "roster": [
-            "Jimpphat",
-            "kyxsan",
-            "Wicadia",
-            "woxic",
-            "XANTARES"
+            "flameZ",
+            "jL",
+            "mezii",
+            "ropz",
+            "ZywOo"
+          ]
+        },
+        {
+          "rank": 4,
+          "points": 1846,
+          "team": "BETBOOM",
+          "roster": [
+            "Boombl4",
+            "d1Ledez",
+            "Magnojez",
+            "S1ren",
+            "zorte"
           ]
         },
         {
           "rank": 5,
-          "points": 1842,
+          "points": 1845,
           "team": "Spirit",
           "roster": [
             "donk",
@@ -70,19 +70,31 @@
         },
         {
           "rank": 6,
-          "points": 1786,
-          "team": "BETBOOM",
+          "points": 1790,
+          "team": "Aurora",
           "roster": [
-            "Boombl4",
-            "d1Ledez",
-            "Magnojez",
-            "S1ren",
-            "zorte"
+            "Jimpphat",
+            "kyxsan",
+            "Wicadia",
+            "woxic",
+            "XANTARES"
           ]
         },
         {
           "rank": 7,
-          "points": 1764,
+          "points": 1762,
+          "team": "Natus Vincere",
+          "roster": [
+            "Aleksib",
+            "b1t",
+            "iM",
+            "makazze",
+            "w0nderful"
+          ]
+        },
+        {
+          "rank": 8,
+          "points": 1740,
           "team": "Falcons",
           "roster": [
             "karrigan",
@@ -93,44 +105,32 @@
           ]
         },
         {
-          "rank": 8,
-          "points": 1721,
-          "team": "FUT",
-          "roster": [
-            "cmtry",
-            "dem0n",
-            "dziugss",
-            "Krabeni",
-            "xfl0ud"
-          ]
-        },
-        {
           "rank": 9,
-          "points": 1662,
-          "team": "Legacy",
+          "points": 1716,
+          "team": "The MongolZ",
           "roster": [
-            "arT",
-            "dumau",
-            "latto",
-            "n1ssim",
-            "try"
+            "910",
+            "bLitz",
+            "cobrazera",
+            "nin9",
+            "Techno"
           ]
         },
         {
           "rank": 10,
-          "points": 1650,
-          "team": "Nemiga",
+          "points": 1678,
+          "team": "FUT",
           "roster": [
-            "KaiR0N-",
-            "khaN",
-            "robo",
-            "syph0",
-            "Xant3r"
+            "dem0n",
+            "dziugss",
+            "Krabeni",
+            "SunPayus",
+            "xfl0ud"
           ]
         },
         {
           "rank": 11,
-          "points": 1616,
+          "points": 1643,
           "team": "G2",
           "roster": [
             "HeavyGod",
@@ -142,7 +142,19 @@
         },
         {
           "rank": 12,
-          "points": 1598,
+          "points": 1626,
+          "team": "Nemiga",
+          "roster": [
+            "KaiR0N-",
+            "khaN",
+            "robo",
+            "syph0",
+            "Xant3r"
+          ]
+        },
+        {
+          "rank": 13,
+          "points": 1600,
           "team": "1win",
           "roster": [
             "ArtFr0st",
@@ -153,32 +165,8 @@
           ]
         },
         {
-          "rank": 13,
-          "points": 1589,
-          "team": "Natus Vincere",
-          "roster": [
-            "Aleksib",
-            "b1t",
-            "iM",
-            "makazze",
-            "w0nderful"
-          ]
-        },
-        {
           "rank": 14,
-          "points": 1572,
-          "team": "Astralis",
-          "roster": [
-            "jabbi",
-            "phzy",
-            "ryu",
-            "siuhy",
-            "Staehr"
-          ]
-        },
-        {
-          "rank": 15,
-          "points": 1564,
+          "points": 1574,
           "team": "Ninjas in Pyjamas",
           "roster": [
             "adamb",
@@ -189,8 +177,8 @@
           ]
         },
         {
-          "rank": 16,
-          "points": 1560,
+          "rank": 15,
+          "points": 1567,
           "team": "PARIVISION",
           "roster": [
             "FL1T",
@@ -201,55 +189,42 @@
           ]
         },
         {
+          "rank": 16,
+          "points": 1557,
+          "team": "Legacy",
+          "roster": [
+            "arT",
+            "dumau",
+            "latto",
+            "n1ssim",
+            "try"
+          ]
+        },
+        {
           "rank": 17,
           "points": 1554,
-          "team": "The MongolZ",
+          "team": "Astralis",
           "roster": [
-            "910",
-            "bLitz",
-            "cobrazera",
-            "nin9",
-            "Techno"
+            "phzy",
+            "ryu",
+            "siuhy",
+            "Staehr"
           ]
         },
         {
           "rank": 18,
-          "points": 1548,
-          "team": "HEROIC",
+          "points": 1541,
+          "team": "100 Thieves",
           "roster": [
-            "Brollan",
-            "Chr1zN",
-            "MartinezSa",
-            "nilo",
-            "susp"
+            "device",
+            "Gizmy",
+            "poiii",
+            "rain",
+            "sirah"
           ]
         },
         {
           "rank": 19,
-          "points": 1546,
-          "team": "MIBR",
-          "roster": [
-            "insani",
-            "LNZ",
-            "nqz",
-            "tomaszin",
-            "venomzera"
-          ]
-        },
-        {
-          "rank": 20,
-          "points": 1539,
-          "team": "FaZe",
-          "roster": [
-            "frozen",
-            "JBOEN",
-            "jcobbb",
-            "Neityu",
-            "Twistzz"
-          ]
-        },
-        {
-          "rank": 21,
           "points": 1528,
           "team": "Liquid",
           "roster": [
@@ -261,398 +236,8 @@
           ]
         },
         {
-          "rank": 22,
-          "points": 1513,
-          "team": "Eternal Fire",
-          "roster": [
-            "jottAAA",
-            "Kvem",
-            "MisteM",
-            "regali",
-            "soulfly"
-          ]
-        },
-        {
-          "rank": 23,
-          "points": 1511,
-          "team": "100 Thieves",
-          "roster": [
-            "device",
-            "Gizmy",
-            "poiii",
-            "rain",
-            "sirah"
-          ]
-        },
-        {
-          "rank": 24,
-          "points": 1490,
-          "team": "9z",
-          "roster": [
-            "dgt",
-            "HUASOPEEK",
-            "luchov",
-            "max",
-            "meyern"
-          ]
-        },
-        {
-          "rank": 25,
-          "points": 1489,
-          "team": "M80",
-          "roster": [
-            "JBa",
-            "Lake",
-            "s1n",
-            "slaxz-",
-            "Swisher"
-          ]
-        },
-        {
-          "rank": 26,
-          "points": 1488,
-          "team": "HOTU",
-          "roster": [
-            "dwushka",
-            "frontales",
-            "kade0",
-            "mizu",
-            "n0rb3r7"
-          ]
-        },
-        {
-          "rank": 27,
-          "points": 1488,
-          "team": "fnatic",
-          "roster": [
-            "cairne",
-            "fEAR",
-            "jackasmo",
-            "jambo",
-            "mazay"
-          ]
-        },
-        {
-          "rank": 28,
-          "points": 1472,
-          "team": "B8",
-          "roster": [
-            "alex666",
-            "esenthial",
-            "kensizor",
-            "npl",
-            "s1zzi"
-          ]
-        },
-        {
-          "rank": 29,
-          "points": 1466,
-          "team": "DENDELE",
-          "roster": [
-            "doc",
-            "gafolo",
-            "koala",
-            "maxxkor",
-            "rdnzao"
-          ]
-        },
-        {
-          "rank": 30,
-          "points": 1423,
-          "team": "Inner Circle",
-          "roster": [
-            "cptkurtka023",
-            "Dawy",
-            "headtr1ck",
-            "onic",
-            "zeRRoFIX"
-          ]
-        }
-      ]
-    },
-    "europe": {
-      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/live/2026/standings_europe_2026_11_02.md",
-      "total": 244,
-      "teams": [
-        {
-          "rank": 1,
-          "points": 1960,
-          "team": "MOUZ",
-          "roster": [
-            "PR",
-            "Spinx",
-            "torzsi",
-            "xelex",
-            "xertioN"
-          ]
-        },
-        {
-          "rank": 2,
-          "points": 1922,
-          "team": "Vitality",
-          "roster": [
-            "flameZ",
-            "jL",
-            "mezii",
-            "ropz",
-            "ZywOo"
-          ]
-        },
-        {
-          "rank": 3,
-          "points": 1860,
-          "team": "Aurora",
-          "roster": [
-            "Jimpphat",
-            "kyxsan",
-            "Wicadia",
-            "woxic",
-            "XANTARES"
-          ]
-        },
-        {
-          "rank": 4,
-          "points": 1842,
-          "team": "Spirit",
-          "roster": [
-            "donk",
-            "magixx",
-            "sh1ro",
-            "tN1R",
-            "zont1x"
-          ]
-        },
-        {
-          "rank": 5,
-          "points": 1786,
-          "team": "BETBOOM",
-          "roster": [
-            "Boombl4",
-            "d1Ledez",
-            "Magnojez",
-            "S1ren",
-            "zorte"
-          ]
-        },
-        {
-          "rank": 6,
-          "points": 1764,
-          "team": "Falcons",
-          "roster": [
-            "karrigan",
-            "kyousuke",
-            "m0NESY",
-            "NiKo",
-            "TeSeS"
-          ]
-        },
-        {
-          "rank": 7,
-          "points": 1721,
-          "team": "FUT",
-          "roster": [
-            "cmtry",
-            "dem0n",
-            "dziugss",
-            "Krabeni",
-            "xfl0ud"
-          ]
-        },
-        {
-          "rank": 8,
-          "points": 1650,
-          "team": "Nemiga",
-          "roster": [
-            "KaiR0N-",
-            "khaN",
-            "robo",
-            "syph0",
-            "Xant3r"
-          ]
-        },
-        {
-          "rank": 9,
-          "points": 1616,
-          "team": "G2",
-          "roster": [
-            "HeavyGod",
-            "huNter-",
-            "MATYS",
-            "NertZ",
-            "r1nkle"
-          ]
-        },
-        {
-          "rank": 10,
-          "points": 1598,
-          "team": "1win",
-          "roster": [
-            "ArtFr0st",
-            "Ax1Le",
-            "BELCHONOKK",
-            "fame",
-            "nafany"
-          ]
-        },
-        {
-          "rank": 11,
-          "points": 1589,
-          "team": "Natus Vincere",
-          "roster": [
-            "Aleksib",
-            "b1t",
-            "iM",
-            "makazze",
-            "w0nderful"
-          ]
-        },
-        {
-          "rank": 12,
-          "points": 1572,
-          "team": "Astralis",
-          "roster": [
-            "jabbi",
-            "phzy",
-            "ryu",
-            "siuhy",
-            "Staehr"
-          ]
-        },
-        {
-          "rank": 13,
-          "points": 1564,
-          "team": "Ninjas in Pyjamas",
-          "roster": [
-            "adamb",
-            "Krimbo",
-            "sjuush",
-            "stavn",
-            "xKacpersky"
-          ]
-        },
-        {
-          "rank": 14,
-          "points": 1560,
-          "team": "PARIVISION",
-          "roster": [
-            "FL1T",
-            "HObbit",
-            "Jame",
-            "xiELO",
-            "zweih"
-          ]
-        },
-        {
-          "rank": 15,
-          "points": 1548,
-          "team": "HEROIC",
-          "roster": [
-            "Brollan",
-            "Chr1zN",
-            "MartinezSa",
-            "nilo",
-            "susp"
-          ]
-        },
-        {
-          "rank": 16,
-          "points": 1539,
-          "team": "FaZe",
-          "roster": [
-            "frozen",
-            "JBOEN",
-            "jcobbb",
-            "Neityu",
-            "Twistzz"
-          ]
-        },
-        {
-          "rank": 17,
-          "points": 1513,
-          "team": "Eternal Fire",
-          "roster": [
-            "jottAAA",
-            "Kvem",
-            "MisteM",
-            "regali",
-            "soulfly"
-          ]
-        },
-        {
-          "rank": 18,
-          "points": 1511,
-          "team": "100 Thieves",
-          "roster": [
-            "device",
-            "Gizmy",
-            "poiii",
-            "rain",
-            "sirah"
-          ]
-        },
-        {
-          "rank": 19,
-          "points": 1488,
-          "team": "HOTU",
-          "roster": [
-            "dwushka",
-            "frontales",
-            "kade0",
-            "mizu",
-            "n0rb3r7"
-          ]
-        },
-        {
           "rank": 20,
-          "points": 1488,
-          "team": "fnatic",
-          "roster": [
-            "cairne",
-            "fEAR",
-            "jackasmo",
-            "jambo",
-            "mazay"
-          ]
-        },
-        {
-          "rank": 21,
-          "points": 1472,
-          "team": "B8",
-          "roster": [
-            "alex666",
-            "esenthial",
-            "kensizor",
-            "npl",
-            "s1zzi"
-          ]
-        },
-        {
-          "rank": 22,
-          "points": 1423,
-          "team": "Inner Circle",
-          "roster": [
-            "cptkurtka023",
-            "Dawy",
-            "headtr1ck",
-            "onic",
-            "zeRRoFIX"
-          ]
-        },
-        {
-          "rank": 23,
-          "points": 1421,
-          "team": "Virtus.pro",
-          "roster": [
-            "AquaRS",
-            "b1st",
-            "mir",
-            "Patsi",
-            "tO0RO"
-          ]
-        },
-        {
-          "rank": 24,
-          "points": 1408,
+          "points": 1503,
           "team": "BIG",
           "roster": [
             "blameF",
@@ -663,8 +248,104 @@
           ]
         },
         {
+          "rank": 21,
+          "points": 1488,
+          "team": "MIBR",
+          "roster": [
+            "insani",
+            "LNZ",
+            "nqz",
+            "tomaszin",
+            "venomzera"
+          ]
+        },
+        {
+          "rank": 22,
+          "points": 1478,
+          "team": "fnatic",
+          "roster": [
+            "cairne",
+            "fEAR",
+            "jackasmo",
+            "jambo",
+            "mazay"
+          ]
+        },
+        {
+          "rank": 23,
+          "points": 1453,
+          "team": "B8",
+          "roster": [
+            "alex666",
+            "esenthial",
+            "kensizor",
+            "npl",
+            "s1zzi"
+          ]
+        },
+        {
+          "rank": 24,
+          "points": 1453,
+          "team": "HEROIC",
+          "roster": [
+            "Brollan",
+            "Chr1zN",
+            "MartinezSa",
+            "nilo",
+            "susp"
+          ]
+        },
+        {
           "rank": 25,
-          "points": 1408,
+          "points": 1452,
+          "team": "FlyQuest",
+          "roster": [
+            "aliStair",
+            "INS",
+            "jks",
+            "nettik",
+            "Vexite"
+          ]
+        },
+        {
+          "rank": 26,
+          "points": 1450,
+          "team": "Eternal Fire",
+          "roster": [
+            "jottAAA",
+            "Kvem",
+            "MisteM",
+            "regali",
+            "soulfly"
+          ]
+        },
+        {
+          "rank": 27,
+          "points": 1438,
+          "team": "HOTU",
+          "roster": [
+            "dwushka",
+            "frontales",
+            "kade0",
+            "mizu",
+            "n0rb3r7"
+          ]
+        },
+        {
+          "rank": 28,
+          "points": 1404,
+          "team": "M80",
+          "roster": [
+            "JBa",
+            "Lake",
+            "s1n",
+            "slaxz-",
+            "Swisher"
+          ]
+        },
+        {
+          "rank": 29,
+          "points": 1401,
           "team": "SINNERS",
           "roster": [
             "beastik",
@@ -675,56 +356,8 @@
           ]
         },
         {
-          "rank": 26,
-          "points": 1407,
-          "team": "K27",
-          "roster": [
-            "clax",
-            "kashl1d",
-            "qw1nk1",
-            "X5G7V",
-            "xeedo"
-          ]
-        },
-        {
-          "rank": 27,
-          "points": 1400,
-          "team": "JiJieHao",
-          "roster": [
-            "0SAMAS",
-            "Bibu",
-            "CacaNito",
-            "m1N1",
-            "sinnopsyy"
-          ]
-        },
-        {
-          "rank": 28,
-          "points": 1392,
-          "team": "GamerLegion",
-          "roster": [
-            "FL4MUS",
-            "hypex",
-            "REZ",
-            "shalfey",
-            "Tauson"
-          ]
-        },
-        {
-          "rank": 29,
-          "points": 1371,
-          "team": "Nemesis",
-          "roster": [
-            "mag1k3Y",
-            "r3salt",
-            "Sdaim",
-            "SELLTER",
-            "tex1y"
-          ]
-        },
-        {
           "rank": 30,
-          "points": 1371,
+          "points": 1400,
           "team": "Luminosity",
           "roster": [
             "afro",
@@ -736,13 +369,378 @@
         }
       ]
     },
-    "americas": {
-      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/live/2026/standings_americas_2026_11_02.md",
-      "total": 87,
+    "europe": {
+      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/5b543948dac4603bf1609cdf3c3a99ae45b438a2/live/2026/standings_europe_2026_12_07.md",
+      "total": 229,
       "teams": [
         {
           "rank": 1,
-          "points": 1912,
+          "points": 1959,
+          "team": "MOUZ",
+          "roster": [
+            "PR",
+            "Spinx",
+            "torzsi",
+            "xelex",
+            "xertioN"
+          ]
+        },
+        {
+          "rank": 2,
+          "points": 1863,
+          "team": "Vitality",
+          "roster": [
+            "flameZ",
+            "jL",
+            "mezii",
+            "ropz",
+            "ZywOo"
+          ]
+        },
+        {
+          "rank": 3,
+          "points": 1846,
+          "team": "BETBOOM",
+          "roster": [
+            "Boombl4",
+            "d1Ledez",
+            "Magnojez",
+            "S1ren",
+            "zorte"
+          ]
+        },
+        {
+          "rank": 4,
+          "points": 1845,
+          "team": "Spirit",
+          "roster": [
+            "donk",
+            "magixx",
+            "sh1ro",
+            "tN1R",
+            "zont1x"
+          ]
+        },
+        {
+          "rank": 5,
+          "points": 1790,
+          "team": "Aurora",
+          "roster": [
+            "Jimpphat",
+            "kyxsan",
+            "Wicadia",
+            "woxic",
+            "XANTARES"
+          ]
+        },
+        {
+          "rank": 6,
+          "points": 1762,
+          "team": "Natus Vincere",
+          "roster": [
+            "Aleksib",
+            "b1t",
+            "iM",
+            "makazze",
+            "w0nderful"
+          ]
+        },
+        {
+          "rank": 7,
+          "points": 1740,
+          "team": "Falcons",
+          "roster": [
+            "karrigan",
+            "kyousuke",
+            "m0NESY",
+            "NiKo",
+            "TeSeS"
+          ]
+        },
+        {
+          "rank": 8,
+          "points": 1678,
+          "team": "FUT",
+          "roster": [
+            "dem0n",
+            "dziugss",
+            "Krabeni",
+            "SunPayus",
+            "xfl0ud"
+          ]
+        },
+        {
+          "rank": 9,
+          "points": 1643,
+          "team": "G2",
+          "roster": [
+            "HeavyGod",
+            "huNter-",
+            "MATYS",
+            "NertZ",
+            "r1nkle"
+          ]
+        },
+        {
+          "rank": 10,
+          "points": 1626,
+          "team": "Nemiga",
+          "roster": [
+            "KaiR0N-",
+            "khaN",
+            "robo",
+            "syph0",
+            "Xant3r"
+          ]
+        },
+        {
+          "rank": 11,
+          "points": 1600,
+          "team": "1win",
+          "roster": [
+            "ArtFr0st",
+            "Ax1Le",
+            "BELCHONOKK",
+            "fame",
+            "nafany"
+          ]
+        },
+        {
+          "rank": 12,
+          "points": 1574,
+          "team": "Ninjas in Pyjamas",
+          "roster": [
+            "adamb",
+            "Krimbo",
+            "sjuush",
+            "stavn",
+            "xKacpersky"
+          ]
+        },
+        {
+          "rank": 13,
+          "points": 1567,
+          "team": "PARIVISION",
+          "roster": [
+            "FL1T",
+            "HObbit",
+            "Jame",
+            "xiELO",
+            "zweih"
+          ]
+        },
+        {
+          "rank": 14,
+          "points": 1554,
+          "team": "Astralis",
+          "roster": [
+            "phzy",
+            "ryu",
+            "siuhy",
+            "Staehr"
+          ]
+        },
+        {
+          "rank": 15,
+          "points": 1541,
+          "team": "100 Thieves",
+          "roster": [
+            "device",
+            "Gizmy",
+            "poiii",
+            "rain",
+            "sirah"
+          ]
+        },
+        {
+          "rank": 16,
+          "points": 1503,
+          "team": "BIG",
+          "roster": [
+            "blameF",
+            "faveN",
+            "gr1ks",
+            "JDC",
+            "tabseN"
+          ]
+        },
+        {
+          "rank": 17,
+          "points": 1478,
+          "team": "fnatic",
+          "roster": [
+            "cairne",
+            "fEAR",
+            "jackasmo",
+            "jambo",
+            "mazay"
+          ]
+        },
+        {
+          "rank": 18,
+          "points": 1453,
+          "team": "B8",
+          "roster": [
+            "alex666",
+            "esenthial",
+            "kensizor",
+            "npl",
+            "s1zzi"
+          ]
+        },
+        {
+          "rank": 19,
+          "points": 1453,
+          "team": "HEROIC",
+          "roster": [
+            "Brollan",
+            "Chr1zN",
+            "MartinezSa",
+            "nilo",
+            "susp"
+          ]
+        },
+        {
+          "rank": 20,
+          "points": 1450,
+          "team": "Eternal Fire",
+          "roster": [
+            "jottAAA",
+            "Kvem",
+            "MisteM",
+            "regali",
+            "soulfly"
+          ]
+        },
+        {
+          "rank": 21,
+          "points": 1438,
+          "team": "HOTU",
+          "roster": [
+            "dwushka",
+            "frontales",
+            "kade0",
+            "mizu",
+            "n0rb3r7"
+          ]
+        },
+        {
+          "rank": 22,
+          "points": 1401,
+          "team": "SINNERS",
+          "roster": [
+            "beastik",
+            "kisserek",
+            "MoDo",
+            "SHOCK",
+            "stressarN"
+          ]
+        },
+        {
+          "rank": 23,
+          "points": 1400,
+          "team": "Luminosity",
+          "roster": [
+            "afro",
+            "AZUWU",
+            "lux",
+            "Rainwaker",
+            "yxngstxr"
+          ]
+        },
+        {
+          "rank": 24,
+          "points": 1393,
+          "team": "FaZe",
+          "roster": [
+            "frozen",
+            "JBOEN",
+            "jcobbb",
+            "Neityu",
+            "Twistzz"
+          ]
+        },
+        {
+          "rank": 25,
+          "points": 1383,
+          "team": "magic",
+          "roster": [
+            "AW",
+            "lattykk",
+            "MaSvAl",
+            "sFade8",
+            "tenzy"
+          ]
+        },
+        {
+          "rank": 26,
+          "points": 1377,
+          "team": "Virtus.pro",
+          "roster": [
+            "AquaRS",
+            "b1st",
+            "mir",
+            "Patsi",
+            "tO0RO"
+          ]
+        },
+        {
+          "rank": 27,
+          "points": 1357,
+          "team": "Sangal",
+          "roster": [
+            "adamS",
+            "bnox",
+            "Joey",
+            "puuha",
+            "R4DYX"
+          ]
+        },
+        {
+          "rank": 28,
+          "points": 1338,
+          "team": "Envy",
+          "roster": [
+            "Graviti",
+            "Kursy",
+            "Lucky",
+            "Maka",
+            "misutaaa"
+          ]
+        },
+        {
+          "rank": 29,
+          "points": 1337,
+          "team": "JiJieHao",
+          "roster": [
+            "0SAMAS",
+            "Bibu",
+            "CacaNito",
+            "m1N1",
+            "sinnopsyy"
+          ]
+        },
+        {
+          "rank": 30,
+          "points": 1328,
+          "team": "K27",
+          "roster": [
+            "clax",
+            "kashl1d",
+            "qw1nk1",
+            "X5G7V",
+            "xeedo"
+          ]
+        }
+      ]
+    },
+    "americas": {
+      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/5b543948dac4603bf1609cdf3c3a99ae45b438a2/live/2026/standings_americas_2026_12_07.md",
+      "total": 88,
+      "teams": [
+        {
+          "rank": 1,
+          "points": 1938,
           "team": "FURIA",
           "roster": [
             "FalleN",
@@ -754,7 +752,7 @@
         },
         {
           "rank": 2,
-          "points": 1662,
+          "points": 1557,
           "team": "Legacy",
           "roster": [
             "arT",
@@ -766,18 +764,6 @@
         },
         {
           "rank": 3,
-          "points": 1546,
-          "team": "MIBR",
-          "roster": [
-            "insani",
-            "LNZ",
-            "nqz",
-            "tomaszin",
-            "venomzera"
-          ]
-        },
-        {
-          "rank": 4,
           "points": 1528,
           "team": "Liquid",
           "roster": [
@@ -789,20 +775,20 @@
           ]
         },
         {
-          "rank": 5,
-          "points": 1490,
-          "team": "9z",
+          "rank": 4,
+          "points": 1488,
+          "team": "MIBR",
           "roster": [
-            "dgt",
-            "HUASOPEEK",
-            "luchov",
-            "max",
-            "meyern"
+            "insani",
+            "LNZ",
+            "nqz",
+            "tomaszin",
+            "venomzera"
           ]
         },
         {
-          "rank": 6,
-          "points": 1489,
+          "rank": 5,
+          "points": 1404,
           "team": "M80",
           "roster": [
             "JBa",
@@ -813,8 +799,8 @@
           ]
         },
         {
-          "rank": 7,
-          "points": 1466,
+          "rank": 6,
+          "points": 1363,
           "team": "DENDELE",
           "roster": [
             "doc",
@@ -825,8 +811,8 @@
           ]
         },
         {
-          "rank": 8,
-          "points": 1406,
+          "rank": 7,
+          "points": 1357,
           "team": "Imperial",
           "roster": [
             "chelo",
@@ -837,8 +823,8 @@
           ]
         },
         {
-          "rank": 9,
-          "points": 1391,
+          "rank": 8,
+          "points": 1314,
           "team": "Wildcard",
           "roster": [
             "Cxzi",
@@ -849,20 +835,20 @@
           ]
         },
         {
-          "rank": 10,
-          "points": 1322,
-          "team": "NRG",
+          "rank": 9,
+          "points": 1308,
+          "team": "9z",
           "roster": [
-            "Grim",
-            "hallzerk",
-            "Jeorge",
-            "nitr0",
-            "Sonic"
+            "dgt",
+            "HUASOPEEK",
+            "luchov",
+            "max",
+            "meyern"
           ]
         },
         {
-          "rank": 11,
-          "points": 1312,
+          "rank": 10,
+          "points": 1250,
           "team": "BESTIA",
           "roster": [
             "buda",
@@ -873,8 +859,20 @@
           ]
         },
         {
+          "rank": 11,
+          "points": 1219,
+          "team": "NRG",
+          "roster": [
+            "Grim",
+            "hallzerk",
+            "Jeorge",
+            "nitr0",
+            "Sonic"
+          ]
+        },
+        {
           "rank": 12,
-          "points": 1295,
+          "points": 1212,
           "team": "paiN",
           "roster": [
             "biguzera",
@@ -886,7 +884,7 @@
         },
         {
           "rank": 13,
-          "points": 1249,
+          "points": 1166,
           "team": "Fluxo",
           "roster": [
             "dav1deuS",
@@ -899,30 +897,6 @@
         {
           "rank": 14,
           "points": 1164,
-          "team": "SportsBetExpert",
-          "roster": [
-            "consti",
-            "Infinite",
-            "motm",
-            "Peeping",
-            "shane"
-          ]
-        },
-        {
-          "rank": 15,
-          "points": 1141,
-          "team": "BARCA",
-          "roster": [
-            "Alisson",
-            "divine",
-            "happ",
-            "pancc",
-            "zmb"
-          ]
-        },
-        {
-          "rank": 16,
-          "points": 1127,
           "team": "Voca",
           "roster": [
             "dare",
@@ -933,20 +907,20 @@
           ]
         },
         {
-          "rank": 17,
-          "points": 1096,
-          "team": "ShindeN",
+          "rank": 15,
+          "points": 1077,
+          "team": "SportsBetExpert",
           "roster": [
-            "abizz",
-            "guty",
-            "naz",
-            "reNTU",
-            "tom1jed"
+            "consti",
+            "Infinite",
+            "motm",
+            "Peeping",
+            "shane"
           ]
         },
         {
-          "rank": 18,
-          "points": 1092,
+          "rank": 16,
+          "points": 1074,
           "team": "Galorys",
           "roster": [
             "destiny",
@@ -957,32 +931,20 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 17,
           "points": 1071,
-          "team": "Without a Roof",
+          "team": "BARCA",
           "roster": [
-            "autimatic",
-            "Brehze",
-            "CeRq",
-            "FaNg",
-            "Stewie2K"
+            "Alisson",
+            "divine",
+            "happ",
+            "pancc",
+            "zmb"
           ]
         },
         {
-          "rank": 20,
-          "points": 1057,
-          "team": "Bounty Hunters",
-          "roster": [
-            "KAISER",
-            "pepe",
-            "ponter",
-            "urban0",
-            "zock"
-          ]
-        },
-        {
-          "rank": 21,
-          "points": 1041,
+          "rank": 18,
+          "points": 1028,
           "team": "LAG",
           "roster": [
             "Bwills",
@@ -993,8 +955,44 @@
           ]
         },
         {
+          "rank": 19,
+          "points": 998,
+          "team": "ShindeN",
+          "roster": [
+            "abizz",
+            "guty",
+            "naz",
+            "reNTU",
+            "tom1jed"
+          ]
+        },
+        {
+          "rank": 20,
+          "points": 997,
+          "team": "Without a Roof",
+          "roster": [
+            "autimatic",
+            "Brehze",
+            "CeRq",
+            "FaNg",
+            "Stewie2K"
+          ]
+        },
+        {
+          "rank": 21,
+          "points": 969,
+          "team": "Bounty Hunters",
+          "roster": [
+            "KAISER",
+            "pepe",
+            "ponter",
+            "urban0",
+            "zock"
+          ]
+        },
+        {
           "rank": 22,
-          "points": 989,
+          "points": 915,
           "team": "Turma do Pagode",
           "roster": [
             "matios",
@@ -1006,7 +1004,7 @@
         },
         {
           "rank": 23,
-          "points": 955,
+          "points": 906,
           "team": "Marsborne",
           "roster": [
             "freshie",
@@ -1018,7 +1016,19 @@
         },
         {
           "rank": 24,
-          "points": 905,
+          "points": 901,
+          "team": "Low Cortisol",
+          "roster": [
+            "fokiu",
+            "levi",
+            "stormzyn",
+            "t9rnay",
+            "zede"
+          ]
+        },
+        {
+          "rank": 25,
+          "points": 861,
           "team": "Procyon",
           "roster": [
             "laser",
@@ -1029,9 +1039,9 @@
           ]
         },
         {
-          "rank": 25,
-          "points": 891,
-          "team": "Tropa do KinGui",
+          "rank": 26,
+          "points": 859,
+          "team": "AXORFY",
           "roster": [
             "ALLE",
             "ckzao",
@@ -1041,20 +1051,8 @@
           ]
         },
         {
-          "rank": 26,
-          "points": 875,
-          "team": "Low Cortisol BR",
-          "roster": [
-            "fokiu",
-            "levi",
-            "stormzyn",
-            "t9rnay",
-            "zede"
-          ]
-        },
-        {
           "rank": 27,
-          "points": 846,
+          "points": 818,
           "team": "NAOCOPULAS",
           "roster": [
             "Ceruttera",
@@ -1066,7 +1064,18 @@
         },
         {
           "rank": 28,
-          "points": 822,
+          "points": 795,
+          "team": "ex-Yawara",
+          "roster": [
+            "brn$",
+            "deemO",
+            "j0w",
+            "tele"
+          ]
+        },
+        {
+          "rank": 29,
+          "points": 784,
           "team": "Overtake Sector",
           "roster": [
             "corim",
@@ -1077,37 +1086,26 @@
           ]
         },
         {
-          "rank": 29,
-          "points": 815,
-          "team": "Yawara",
-          "roster": [
-            "brn$",
-            "deemO",
-            "j0w",
-            "tele"
-          ]
-        },
-        {
           "rank": 30,
-          "points": 789,
-          "team": "Isurus",
+          "points": 753,
+          "team": "Iowa Stormboar",
           "roster": [
-            "atarax1a",
-            "deco",
-            "dott1",
-            "Hezz",
-            "rzk"
+            "aelor",
+            "H0NeST",
+            "Scorchyy",
+            "TyRa",
+            "Valter0k"
           ]
         }
       ]
     },
     "asia": {
-      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/live/2026/standings_asia_2026_11_02.md",
-      "total": 45,
+      "source_url": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/5b543948dac4603bf1609cdf3c3a99ae45b438a2/live/2026/standings_asia_2026_12_07.md",
+      "total": 42,
       "teams": [
         {
           "rank": 1,
-          "points": 1554,
+          "points": 1716,
           "team": "The MongolZ",
           "roster": [
             "910",
@@ -1119,19 +1117,7 @@
         },
         {
           "rank": 2,
-          "points": 1337,
-          "team": "BC.Game",
-          "roster": [
-            "asap",
-            "Magisk",
-            "mzinho",
-            "s1mple",
-            "Senzu"
-          ]
-        },
-        {
-          "rank": 3,
-          "points": 1318,
+          "points": 1452,
           "team": "FlyQuest",
           "roster": [
             "aliStair",
@@ -1142,20 +1128,8 @@
           ]
         },
         {
-          "rank": 4,
-          "points": 1272,
-          "team": "Chinggis Warriors",
-          "roster": [
-            "cool4st",
-            "fury5k",
-            "ROUX",
-            "sk0R",
-            "tikuak"
-          ]
-        },
-        {
-          "rank": 5,
-          "points": 1267,
+          "rank": 3,
+          "points": 1308,
           "team": "Lynn Vision",
           "roster": [
             "C4LLM3SU3",
@@ -1166,32 +1140,44 @@
           ]
         },
         {
+          "rank": 4,
+          "points": 1231,
+          "team": "BC.Game",
+          "roster": [
+            "asap",
+            "Magisk",
+            "mzinho",
+            "s1mple",
+            "Senzu"
+          ]
+        },
+        {
+          "rank": 5,
+          "points": 1214,
+          "team": "Chinggis Warriors",
+          "roster": [
+            "cool4st",
+            "fury5k",
+            "ROUX",
+            "sk0R",
+            "tikuak"
+          ]
+        },
+        {
           "rank": 6,
-          "points": 1264,
+          "points": 1204,
           "team": "TYLOO",
           "roster": [
             "JamYoung",
+            "Jee",
             "Mercury",
             "Moseyuh",
-            "Zero",
-            "zhokiNg"
+            "Zero"
           ]
         },
         {
           "rank": 7,
-          "points": 1169,
-          "team": "5star",
-          "roster": [
-            "ariucle",
-            "clouden",
-            "hoolig4n",
-            "NEUZ",
-            "rate"
-          ]
-        },
-        {
-          "rank": 8,
-          "points": 1158,
+          "points": 1127,
           "team": "NEXVOID",
           "roster": [
             "AccuracyTG",
@@ -1202,8 +1188,20 @@
           ]
         },
         {
+          "rank": 8,
+          "points": 1102,
+          "team": "5star",
+          "roster": [
+            "ariucle",
+            "clouden",
+            "hoolig4n",
+            "NEUZ",
+            "rate"
+          ]
+        },
+        {
           "rank": 9,
-          "points": 1069,
+          "points": 1029,
           "team": "Alter Ego",
           "roster": [
             "adeX",
@@ -1215,7 +1213,7 @@
         },
         {
           "rank": 10,
-          "points": 1032,
+          "points": 984,
           "team": "The Huns",
           "roster": [
             "Bart4k",
@@ -1227,7 +1225,7 @@
         },
         {
           "rank": 11,
-          "points": 1030,
+          "points": 961,
           "team": "Sashi",
           "roster": [
             "acoR",
@@ -1239,19 +1237,7 @@
         },
         {
           "rank": 12,
-          "points": 977,
-          "team": "DEPO",
-          "roster": [
-            "buster",
-            "Krad",
-            "sh1seido",
-            "shoxs",
-            "wetfy"
-          ]
-        },
-        {
-          "rank": 13,
-          "points": 956,
+          "points": 927,
           "team": "Rare Atom",
           "roster": [
             "3gl",
@@ -1262,8 +1248,8 @@
           ]
         },
         {
-          "rank": 14,
-          "points": 949,
+          "rank": 13,
+          "points": 921,
           "team": "Abyssal",
           "roster": [
             "blood",
@@ -1274,8 +1260,20 @@
           ]
         },
         {
+          "rank": 14,
+          "points": 911,
+          "team": "DEPO",
+          "roster": [
+            "buster",
+            "Krad",
+            "sh1seido",
+            "shoxs",
+            "wetfy"
+          ]
+        },
+        {
           "rank": 15,
-          "points": 935,
+          "points": 886,
           "team": "Off Chops",
           "roster": [
             "damyo",
@@ -1287,7 +1285,7 @@
         },
         {
           "rank": 16,
-          "points": 911,
+          "points": 843,
           "team": "Ground Zero",
           "roster": [
             "apocdud",
@@ -1299,7 +1297,7 @@
         },
         {
           "rank": 17,
-          "points": 844,
+          "points": 805,
           "team": "Rooster",
           "roster": [
             "chelleos",
@@ -1311,7 +1309,7 @@
         },
         {
           "rank": 18,
-          "points": 795,
+          "points": 764,
           "team": "Kaleido",
           "roster": [
             "chuzhongT",
@@ -1323,19 +1321,7 @@
         },
         {
           "rank": 19,
-          "points": 783,
-          "team": "THUNDER dOWNUNDER",
-          "roster": [
-            "aliStair",
-            "asap",
-            "dexter",
-            "Liazz",
-            "TjP"
-          ]
-        },
-        {
-          "rank": 20,
-          "points": 775,
+          "points": 734,
           "team": "Just Swing",
           "roster": [
             "Daniel",
@@ -1346,8 +1332,8 @@
           ]
         },
         {
-          "rank": 21,
-          "points": 751,
+          "rank": 20,
+          "points": 723,
           "team": "Vitalem Aerem",
           "roster": [
             "B1NGO",
@@ -1358,8 +1344,8 @@
           ]
         },
         {
-          "rank": 22,
-          "points": 735,
+          "rank": 21,
+          "points": 710,
           "team": "KZG",
           "roster": [
             "Estate",
@@ -1370,8 +1356,19 @@
           ]
         },
         {
+          "rank": 22,
+          "points": 693,
+          "team": "Morningstar",
+          "roster": [
+            "Apraki",
+            "fineshine52",
+            "Freeman",
+            "Terryyy"
+          ]
+        },
+        {
           "rank": 23,
-          "points": 708,
+          "points": 680,
           "team": "Mindfreak",
           "roster": [
             "74LOR",
@@ -1383,30 +1380,19 @@
         },
         {
           "rank": 24,
-          "points": 702,
-          "team": "Morningstar",
+          "points": 653,
+          "team": "THUNDER dOWNUNDER",
           "roster": [
-            "Apraki",
-            "fineshine52",
-            "Freeman",
-            "Terryyy"
+            "aliStair",
+            "asap",
+            "dexter",
+            "Liazz",
+            "TjP"
           ]
         },
         {
           "rank": 25,
-          "points": 659,
-          "team": "THE UNIT",
-          "roster": [
-            "ad0rfin",
-            "kyrosawa",
-            "nesh",
-            "Northwest",
-            "scarface"
-          ]
-        },
-        {
-          "rank": 26,
-          "points": 655,
+          "points": 639,
           "team": "Nas",
           "roster": [
             "Biuckmt",
@@ -1417,11 +1403,24 @@
           ]
         },
         {
+          "rank": 26,
+          "points": 634,
+          "team": "THE UNIT",
+          "roster": [
+            "ad0rfin",
+            "kyrosawa",
+            "nesh",
+            "Northwest",
+            "scarface"
+          ]
+        },
+        {
           "rank": 27,
-          "points": 646,
+          "points": 623,
           "team": "Revenge",
           "roster": [
             "aRon",
+            "Hezza",
             "imyGDx",
             "Northwest",
             "nursSSS"
@@ -1429,7 +1428,7 @@
         },
         {
           "rank": 28,
-          "points": 642,
+          "points": 622,
           "team": "5dads",
           "roster": [
             "nope",
@@ -1440,7 +1439,19 @@
         },
         {
           "rank": 29,
-          "points": 619,
+          "points": 596,
+          "team": "Legion",
+          "roster": [
+            "Bloody",
+            "BulleT",
+            "hf",
+            "HZI",
+            "SOULM8"
+          ]
+        },
+        {
+          "rank": 30,
+          "points": 596,
           "team": "MARKandLARRY",
           "roster": [
             "BRACE",
@@ -1448,18 +1459,6 @@
             "Roflko",
             "sav",
             "yourwombat"
-          ]
-        },
-        {
-          "rank": 30,
-          "points": 614,
-          "team": "Chinggis Warriors",
-          "roster": [
-            "Aceari",
-            "hasteka",
-            "ROUX",
-            "sk0R",
-            "yAmi"
           ]
         }
       ]
